@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Skadad man i bil upptäckt av förbipasserande** (Expressen, score 0.5)
+  - Mixed headline (skadad), needs a human look
+  - https://www.expressen.se/nyheter/expressen-direkt/?post=0832b674-3e25-46e0-b66a-c9a22f9a6488
 - **Netanyahus drag: Roterande ledare i Israel** (Aftonbladet, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.aftonbladet.se/nyheter/a/lME18o/netanyahus-drag-roterande-ledare-i-israel?utm_medium=rss

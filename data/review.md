@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Mike Love är död** (Feber, score 0.5)
+  - Mixed headline (död), needs a human look
+  - https://feber.se/samhalle/mike-love-ar-dod/500178/?utm_source=rss&utm_medium=feed
+- **Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85** (Euronews, score 0.5)
+  - Mixed headline (dies), needs a human look
+  - https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85
+- **Beach Boys co-founder Mike Love dies aged 85** (RTÉ News, score 0.5)
+  - Mixed headline (dies), needs a human look
+  - https://www.rte.ie/entertainment/2026/1129/1601029-mike-love-death/
 - **Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank** (Electrek, score 0.5)
   - Mixed headline (hurricane), needs a human look
   - https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/
@@ -136,6 +145,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Nigel Farage rules out deal with Restore Britain unless it disavows controversial backers** (The Guardian Europe, score 0.5)
   - Mixed headline (controversial), needs a human look
   - https://www.theguardian.com/politics/2026/nov/24/nigel-farage-rules-out-reform-uk-deal-restore-britain
-- **Koraller kan rädda varandra från döden – ”donerar” alger** (SVT Vetenskap, score 0.5)
-  - Mixed headline (döden), needs a human look
-  - https://www.svt.se/nyheter/vetenskap/koraller-kan-radda-varandra-fran-doden-donerar-alger

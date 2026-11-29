@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial** (The Guardian Science, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live
 - **Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks** (Euronews, score 0.5)
   - Mixed headline (attacks, troops), needs a human look
   - https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks

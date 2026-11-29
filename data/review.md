@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks** (Euronews, score 0.5)
+  - Mixed headline (attacks, troops), needs a human look
+  - https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks
 - **Man åtalas för hot mot sig själv – misstänks ha tagit AI-hjälp** (Expressen, score 0.5)
   - Mixed headline (misstänks, åtalas), needs a human look
   - https://www.expressen.se/nyheter/sverige/man-atalas-for-hot-mot-sig-sjalv-misstanks-ha-tagit-ai-hjalp/

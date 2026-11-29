@@ -13,7 +13,7 @@
   "modified": null
  },
  "https://feeds.expressen.se/nyheter/": {
-  "etag": "W/\"3948-qc51yhKAr3opIRhApGnyo5izjAA\"",
+  "etag": "W/\"391e-mg9CSU1gbHsX+WHYdR5lHtiOVu0\"",
   "modified": null
  },
  "https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/": {
@@ -45,11 +45,11 @@
   "modified": null
  },
  "https://www.theguardian.com/world/europe-news/rss": {
-  "etag": "W/\"hash5755460924522329966\"",
+  "etag": "W/\"hash8618316408529377527\"",
   "modified": null
  },
  "https://www.theguardian.com/science/rss": {
-  "etag": "W/\"hash7144386494339166436\"",
+  "etag": "W/\"hash-7313434216677260688\"",
   "modified": null
  },
  "https://rss.dw.com/rdf/rss-en-all": {
@@ -65,20 +65,20 @@
   "modified": "Sun, 29 Nov 2026 15:36:43 GMT"
  },
  "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS": {
-  "etag": "W/\"268f-u/bwqgYEB1fB4d2vrA4gWV3zEcs\"",
+  "etag": "W/\"268f-hVwVAaiOxSpT7QPQDyVyRsRpdUQ\"",
   "modified": null
  },
  "https://www.rte.ie/feeds/rss/?index=/news/": {
   "etag": null,
-  "modified": "Sun, 29 Nov 2026 15:55:27 GMT"
+  "modified": "Sun, 29 Nov 2026 16:47:06 GMT"
  },
  "https://news.err.ee/rss": {
   "etag": null,
   "modified": null
  },
  "https://english.radio.cz/rcz-rss/en": {
-  "etag": "\"1795966509-1\"",
-  "modified": "Sun, 29 Nov 2026 15:35:09 GMT"
+  "etag": "\"1795970114-1\"",
+  "modified": "Sun, 29 Nov 2026 16:35:14 GMT"
  },
  "https://notesfrompoland.com/feed/": {
   "etag": "\"9e08ea080d3b180d98cc9d986f90a919-gzip\"",
@@ -133,7 +133,7 @@
   "modified": null
  },
  "https://www.theguardian.com/technology/rss": {
-  "etag": "W/\"hash8363397873299720372\"",
+  "etag": "W/\"hash-594442411660336920\"",
   "modified": null
  },
  "https://www.theregister.com/headlines.atom": {
@@ -153,11 +153,11 @@
   "modified": "Sun, 29 Nov 2026 15:36:10 GMT"
  },
  "https://www.engadget.com/rss.xml": {
-  "etag": "\"8b402e1604988bba4b64c8aac5873127\"",
-  "modified": "Sun, 29 Nov 2026 15:45:00 GMT"
+  "etag": "\"98a354f1ab76ea693faa7853702b74c1\"",
+  "modified": "Sun, 29 Nov 2026 16:45:00 GMT"
  },
  "https://www.theverge.com/rss/index.xml": {
-  "etag": "W/\"ae905ed4499eea0e0e7839da64179bd2\"",
+  "etag": "W/\"2f24675a17802c9218de221c62bbc651\"",
   "modified": null
  },
  "https://spectrum.ieee.org/feeds/feed.rss": {
@@ -165,20 +165,20 @@
   "modified": "Sat, 28 Nov 2026 14:00:01 GMT"
  },
  "https://electrek.co/feed/": {
-  "etag": "W/\"dbb268a4beaae76c82da01f70896906f\"",
-  "modified": "Sun, 29 Nov 2026 15:28:51 GMT"
+  "etag": "W/\"60adb06d4f740e35406dd25a696ed792\"",
+  "modified": "Sun, 29 Nov 2026 16:57:46 GMT"
  },
  "https://hackaday.com/blog/feed/": {
-  "etag": "W/\"7c06dd92f3071856a76966666b8319c9\"",
-  "modified": "Sun, 29 Nov 2026 15:34:14 GMT"
+  "etag": "W/\"32a9aed195397272c94b4d3c75b0c701\"",
+  "modified": "Sun, 29 Nov 2026 16:44:22 GMT"
  },
  "https://newatlas.com/index.rss": {
   "etag": null,
-  "modified": "Sun, 29 Nov 2026 15:53:47 GMT"
+  "modified": "Sun, 29 Nov 2026 17:00:04 GMT"
  },
  "https://restofworld.org/feed/latest/": {
   "etag": null,
-  "modified": "Sun, 29 Nov 2026 15:56:44 GMT"
+  "modified": "Sun, 29 Nov 2026 17:00:53 GMT"
  },
  "https://techcabal.com/feed/": {
   "etag": "W/\"2e0113558d06bbdeee339406610859a9\"",
@@ -205,16 +205,16 @@
   "modified": "Sun, 29 Nov 2026 00:43:36 GMT"
  },
  "https://www.boredpanda.com/feed/": {
-  "etag": "\"ad313d241db7e961a5b13043539527ac\"",
-  "modified": "Sun, 29 Nov 2026 15:40:02 GMT"
+  "etag": "\"ee71f204303c0c31b4721f3d51dbf364\"",
+  "modified": "Sun, 29 Nov 2026 16:59:02 GMT"
  },
  "https://laughingsquid.com/feed/": {
-  "etag": "W/\"46e1ef898113715977200e8c70493582\"",
-  "modified": "Sun, 29 Nov 2026 15:55:01 GMT"
+  "etag": "W/\"bd1a97c9cc85628e1052bcb730824941\"",
+  "modified": "Sun, 29 Nov 2026 16:54:41 GMT"
  },
  "https://rss.upi.com/news/odd_news.rss": {
   "etag": null,
-  "modified": "Sun, 29 Nov 2026 15:58:52 GMT"
+  "modified": "Sun, 29 Nov 2026 17:01:14 GMT"
  },
  "https://feeds.skynews.com/feeds/rss/strange.xml": {
   "etag": "W/\"af11cc8eae0b3cc399f524eead3f9e3fe6eae2cc99547c0fa31d67d507161be6\"",

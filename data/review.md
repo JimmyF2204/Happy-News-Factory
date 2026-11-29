@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Bondi beach attack hero receives Australia's civialian bravery award** (DW, score 0.5)
+  - Mixed headline (attack), needs a human look
+  - https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civialian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf
 - **Skadad man i bil upptäckt av förbipasserande** (Expressen, score 0.5)
   - Mixed headline (skadad), needs a human look
   - https://www.expressen.se/nyheter/expressen-direkt/?post=0832b674-3e25-46e0-b66a-c9a22f9a6488

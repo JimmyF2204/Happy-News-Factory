@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Man åtalas för hot mot sig själv – misstänks ha tagit AI-hjälp** (Expressen, score 0.5)
+  - Mixed headline (misstänks, åtalas), needs a human look
+  - https://www.expressen.se/nyheter/sverige/man-atalas-for-hot-mot-sig-sjalv-misstanks-ha-tagit-ai-hjalp/
 - **Mike Love är död** (Feber, score 0.5)
   - Mixed headline (död), needs a human look
   - https://feber.se/samhalle/mike-love-ar-dod/500178/?utm_source=rss&utm_medium=feed

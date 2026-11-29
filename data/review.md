@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Beach Boys-sångaren Mike Love är död** (SVT Nyheter, score 0.5)
+  - Mixed headline (död), needs a human look
+  - https://www.svt.se/kultur/beach-boys-sangaren-mike-love-ar-dod
 - **Bondi beach attack hero receives Australia's civialian bravery award** (DW, score 0.5)
   - Mixed headline (attack), needs a human look
   - https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civialian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf

@@ -13,7 +13,7 @@
   "modified": null
  },
  "https://feeds.expressen.se/nyheter/": {
-  "etag": "W/\"356f-IW1KMkb7Bujbq2O2QmlwVzB0QMk\"",
+  "etag": "W/\"3956-0lbuvG1wrAeIhczgnzEdCBwffKQ\"",
   "modified": null
  },
  "https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/": {
@@ -45,11 +45,11 @@
   "modified": null
  },
  "https://www.theguardian.com/world/europe-news/rss": {
-  "etag": "W/\"hash-6705767482333963815\"",
+  "etag": "W/\"hash-4299764057645360759\"",
   "modified": null
  },
  "https://www.theguardian.com/science/rss": {
-  "etag": "W/\"hash-1558222060087770320\"",
+  "etag": "W/\"hash3677450734783509606\"",
   "modified": null
  },
  "https://rss.dw.com/rdf/rss-en-all": {
@@ -65,20 +65,20 @@
   "modified": "Sun, 29 Nov 2026 11:35:10 GMT"
  },
  "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS": {
-  "etag": "W/\"268f-KH+lDWtWWAvrO72EXkZwetMRE84\"",
+  "etag": "W/\"268f-XLgLXlcWUv+5we5LvU9Mu5vZCDU\"",
   "modified": null
  },
  "https://www.rte.ie/feeds/rss/?index=/news/": {
   "etag": null,
-  "modified": "Sun, 29 Nov 2026 11:58:00 GMT"
+  "modified": "Sun, 29 Nov 2026 13:12:23 GMT"
  },
  "https://news.err.ee/rss": {
   "etag": null,
   "modified": null
  },
  "https://english.radio.cz/rcz-rss/en": {
-  "etag": "\"1795952074-1\"",
-  "modified": "Sun, 29 Nov 2026 11:34:34 GMT"
+  "etag": "\"1795957489-1\"",
+  "modified": "Sun, 29 Nov 2026 13:04:49 GMT"
  },
  "https://notesfrompoland.com/feed/": {
   "etag": "\"9e08ea080d3b180d98cc9d986f90a919-gzip\"",
@@ -97,8 +97,8 @@
   "modified": "Sat, 28 Nov 2026 15:36:13 GMT"
  },
  "https://www.goodnewsnetwork.org/feed/": {
-  "etag": "W/\"458d0ee2ecfe1768e130a7e9d3eafac7\"",
-  "modified": "Sun, 29 Nov 2026 08:00:30 GMT"
+  "etag": "W/\"d42df2d23db480226efb71e9da7c22ce\"",
+  "modified": "Sun, 29 Nov 2026 13:00:42 GMT"
  },
  "https://reasonstobecheerful.world/feed/": {
   "etag": null,
@@ -133,7 +133,7 @@
   "modified": null
  },
  "https://www.theguardian.com/technology/rss": {
-  "etag": "W/\"hash5976754230775575568\"",
+  "etag": "W/\"hash679504904670375941\"",
   "modified": null
  },
  "https://www.theregister.com/headlines.atom": {
@@ -157,7 +157,7 @@
   "modified": "Sun, 29 Nov 2026 01:30:00 GMT"
  },
  "https://www.theverge.com/rss/index.xml": {
-  "etag": "W/\"8505d50a46340c752156caf29793de56\"",
+  "etag": "W/\"05f2fce61ec84255602414ec968e331f\"",
   "modified": null
  },
  "https://spectrum.ieee.org/feeds/feed.rss": {
@@ -169,24 +169,24 @@
   "modified": "Sun, 29 Nov 2026 07:00:18 GMT"
  },
  "https://hackaday.com/blog/feed/": {
-  "etag": "W/\"7d2a092f9a7f024008c7031c220c9ba5\"",
-  "modified": "Sun, 29 Nov 2026 11:09:19 GMT"
+  "etag": "W/\"c3470d1a03d20853eb055aed08661c15\"",
+  "modified": "Sun, 29 Nov 2026 12:44:20 GMT"
  },
  "https://newatlas.com/index.rss": {
   "etag": null,
-  "modified": "Sun, 29 Nov 2026 11:53:30 GMT"
+  "modified": "Sun, 29 Nov 2026 13:12:01 GMT"
  },
  "https://restofworld.org/feed/latest/": {
   "etag": null,
-  "modified": "Sun, 29 Nov 2026 11:54:45 GMT"
+  "modified": "Sun, 29 Nov 2026 13:10:03 GMT"
  },
  "https://techcabal.com/feed/": {
   "etag": "W/\"959fc51d9004da0d1e6754e4585f079a\"",
   "modified": "Sat, 28 Nov 2026 10:43:21 GMT"
  },
  "https://www.goodnewsnetwork.org/category/news/laughs/feed/": {
-  "etag": "W/\"458d0ee2ecfe1768e130a7e9d3eafac7\"",
-  "modified": "Sun, 29 Nov 2026 08:00:30 GMT"
+  "etag": "W/\"d42df2d23db480226efb71e9da7c22ce\"",
+  "modified": "Sun, 29 Nov 2026 13:00:42 GMT"
  },
  "https://feeds.feedburner.com/SunnySkyz": {
   "etag": null,
@@ -209,12 +209,12 @@
   "modified": "Sun, 29 Nov 2026 11:58:55 GMT"
  },
  "https://laughingsquid.com/feed/": {
-  "etag": "W/\"c872306914d62eb08f5e3361a09d3cb1\"",
-  "modified": "Sun, 29 Nov 2026 00:51:25 GMT"
+  "etag": "W/\"dbd6ad17d72e4119069926fdf67f3ccf\"",
+  "modified": "Sun, 29 Nov 2026 13:14:01 GMT"
  },
  "https://rss.upi.com/news/odd_news.rss": {
   "etag": null,
-  "modified": "Sun, 29 Nov 2026 11:58:53 GMT"
+  "modified": "Sun, 29 Nov 2026 13:16:30 GMT"
  },
  "https://feeds.skynews.com/feeds/rss/strange.xml": {
   "etag": "W/\"af11cc8eae0b3cc399f524eead3f9e3fe6eae2cc99547c0fa31d67d507161be6\"",

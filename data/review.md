@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank** (Electrek, score 0.5)
+  - Mixed headline (hurricane), needs a human look
+  - https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/
+- **Mike Love, Beach Boys co-founder, has died aged 85** (DW, score 0.5)
+  - Mixed headline (died), needs a human look
+  - https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf
 - **Beach Boys-sångaren Mike Love är död** (SVT Nyheter, score 0.5)
   - Mixed headline (död), needs a human look
   - https://www.svt.se/kultur/beach-boys-sangaren-mike-love-ar-dod

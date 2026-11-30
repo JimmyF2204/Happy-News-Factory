@@ -4,6 +4,108 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Anderssons hårda kritik: ”Åkessons drömscenario”** (Expressen, score 0.5)
+  - Mixed headline (kritik), needs a human look
+  - https://www.expressen.se/nyheter/expressen-direkt/?post=8d7f703c-b6e1-40c1-a710-624dc86e25ec
+- **Så ska fler olämpliga vapeninnehavare upptäckas** (Aftonbladet, score 0.5)
+  - Mixed headline (vapeninnehavare), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/OyQ34A/sa-ska-fler-olampliga-vapeninnehavare-upptackas?utm_medium=rss
+- **These 98 People Experienced Thanksgiving Disasters That No Amount Of Gravy Could Fix** (Bored Panda, score 0.5)
+  - Mixed headline (disasters), needs a human look
+  - https://www.boredpanda.com/wildest-ruinous-thanksgiving-holiday-disasters/
+- **I Lycksele utbildas civila för att hjälpa till vid olyckor: ”Kan vara först på plats”** (SVT Nyheter, score 0.5)
+  - Mixed headline (olyckor), needs a human look
+  - https://www.svt.se/nyheter/lokalt/vasterbotten/i-lycksele-utbildas-civila-for-att-hjalpa-till-vid-olyckor-kan-vara-forst-pa-plats
+- **41 Funny Autocorrect Fails That Make You Realize How Terrible It Is At Its Job** (Bored Panda, score 0.5)
+  - Mixed headline (fails), needs a human look
+  - https://www.boredpanda.com/funniest-autocorrect-fails-ruined-text-messages/
+- **After Losing Her Sister to Suicide, This Adivasi Woman Is Bringing Mental Health Support to 3 Lakh Villagers** (The Better India, score 0.5)
+  - Mixed headline (suicide, losing), needs a human look
+  - https://thebetterindia.com/health-care/sumitra-gagrai-ekjut-mental-health-support-jharkhand-12851968
+- **The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial** (The Guardian Science, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live
+- **Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks** (Euronews, score 0.5)
+  - Mixed headline (attacks, troops), needs a human look
+  - https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks
+- **Man åtalas för hot mot sig själv – misstänks ha tagit AI-hjälp** (Expressen, score 0.5)
+  - Mixed headline (misstänks, åtalas), needs a human look
+  - https://www.expressen.se/nyheter/sverige/man-atalas-for-hot-mot-sig-sjalv-misstanks-ha-tagit-ai-hjalp/
+- **Mike Love är död** (Feber, score 0.5)
+  - Mixed headline (död), needs a human look
+  - https://feber.se/samhalle/mike-love-ar-dod/500178/?utm_source=rss&utm_medium=feed
+- **Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85** (Euronews, score 0.5)
+  - Mixed headline (dies), needs a human look
+  - https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85
+- **Beach Boys co-founder Mike Love dies aged 85** (RTÉ News, score 0.5)
+  - Mixed headline (dies), needs a human look
+  - https://www.rte.ie/entertainment/2026/1129/1601029-mike-love-death/
+- **Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank** (Electrek, score 0.5)
+  - Mixed headline (hurricane), needs a human look
+  - https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/
+- **Mike Love, Beach Boys co-founder, has died aged 85** (DW, score 0.5)
+  - Mixed headline (died), needs a human look
+  - https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf
+- **Beach Boys-sångaren Mike Love är död** (SVT Nyheter, score 0.5)
+  - Mixed headline (död), needs a human look
+  - https://www.svt.se/kultur/beach-boys-sangaren-mike-love-ar-dod
+- **Bondi beach attack hero receives Australia's civialian bravery award** (DW, score 0.5)
+  - Mixed headline (attack), needs a human look
+  - https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civialian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf
+- **Skadad man i bil upptäckt av förbipasserande** (Expressen, score 0.5)
+  - Mixed headline (skadad), needs a human look
+  - https://www.expressen.se/nyheter/expressen-direkt/?post=0832b674-3e25-46e0-b66a-c9a22f9a6488
+- **Netanyahus drag: Roterande ledare i Israel** (Aftonbladet, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.aftonbladet.se/nyheter/a/lME18o/netanyahus-drag-roterande-ledare-i-israel?utm_medium=rss
+- **Över 1 100 migranter räddade i Grekland – två döda** (Aftonbladet, score 0.5)
+  - Mixed headline (döda), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/xJ3R1j/over-1100-migranter-raddade-i-grekland-tva-doda?utm_medium=rss
+- **B-21 Raider stealth bomber aces major milestone** (New Atlas, score 0.5)
+  - Mixed headline (bomber, raider), needs a human look
+  - https://newatlas.com/military/b-21-raider-bomber-drops-weapons-first-time/
+- **New York City: Macy’s 100th Thanksgiving Day Parade takes place after historic weather delay** (Euronews, score 0.5)
+  - Mixed headline (delay), needs a human look
+  - https://www.euronews.com/2026/11/28/new-york-city-macys-100th-thanksgiving-day-parade-takes-place-after-historic-weather-delay
+- **Happy Hacksgiving!*** (Hackaday, score 0.5)
+  - Mixed headline (hacksgiving), needs a human look
+  - https://hackaday.com/2026/11/28/happy-hacksgiving/
+- **More children reunited with their families amid war in Ukraine** (France 24 Europe, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine
+- **Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst** (The Guardian Europe, score 0.5)
+  - Mixed headline (theft), needs a human look
+  - https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai
+- **Storing wind: Why are we losing renewable energy?** (RTÉ News, score 0.5)
+  - Mixed headline (losing), needs a human look
+  - https://www.rte.ie/news/business/2026/1128/1600865-battery-storage-wind/
+- **Service dog bites toddler visiting inmate at Tallinn Prison** (ERR News, score 0.5)
+  - Mixed headline (prison), needs a human look
+  - https://news.err.ee/1610209138/service-dog-bites-toddler-visiting-inmate-at-tallinn-prison
+- **WHO varnar för vaccinationsglapp: ”Inte i mål”** (Aftonbladet, score 0.5)
+  - Mixed headline (varnar), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/JnJ1J4/who-varnar-for-vaccinationsglapp-inte-i-mal?utm_medium=rss
+- **Caroline vill rädda skadade igelkottar: ”Min barndomsdröm”** (SVT Nyheter, score 0.5)
+  - Mixed headline (skadade), needs a human look
+  - https://www.svt.se/nyheter/lokalt/ost/caroline-vill-radda-skadade-igelkottar-min-barndomsdrom
+- **Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon** (The Guardian Europe, score 0.5)
+  - Mixed headline (criticises, war, weapon), needs a human look
+  - https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon
+- **67 Fails, Funny Moments And Weird Takes That Might Make Scrolling Way More Enjoyable** (Bored Panda, score 0.5)
+  - Mixed headline (fails), needs a human look
+  - https://www.boredpanda.com/funny-fails-memes/
+- **“Sick Of It”: Hollywood Star Faces Fresh Backlash As Her Blunt Thanksgiving Message Resurfaces** (Bored Panda, score 0.5)
+  - Mixed headline (backlash), needs a human look
+  - https://www.boredpanda.com/shailene-woodley-thanksgiving-message-backlash/
+- **Kristen Bell’s Tribute To Dax Shepard Draws Criticism As It Goes Viral Again, And People Can’t Stop Zooming In** (Bored Panda, score 0.5)
+  - Mixed headline (criticism), needs a human look
+  - https://www.boredpanda.com/kristen-bell-tribute-dax-shepard-shoes-bed-debate/
+- **From cyberbullying to extremist content, can EU Kids Act protect minors online?** (France 24 Europe, score 0.5)
+  - Mixed headline (extremist), needs a human look
+  - https://www.france24.com/en/tv-shows/talking-europe/20261127-from-cyberbullying-to-extremist-content-can-eu-kids-act-protect-minors-online
+- **Severe Thanksgiving storms leave roads flooded and trees fallen** (BBC Science & Environment, score 0.5)
+  - Mixed headline (flooded), needs a human look
+  - https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss
 - **BAE Hägglunds säljer Stridsfordon 90 i rekordaffär** (Feber, score 0.5)
   - Mixed headline (stridsfordon), needs a human look
   - https://feber.se/samhalle/bae-hagglunds-saljer-stridsfordon-90-i-rekordaffar/500141/?utm_source=rss&utm_medium=feed
@@ -70,6 +172,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Nigel Farage rules out deal with Restore Britain unless it disavows controversial backers** (The Guardian Europe, score 0.5)
   - Mixed headline (controversial), needs a human look
   - https://www.theguardian.com/politics/2026/nov/24/nigel-farage-rules-out-reform-uk-deal-restore-britain
-- **Koraller kan rädda varandra från döden – ”donerar” alger** (SVT Vetenskap, score 0.5)
-  - Mixed headline (döden), needs a human look
-  - https://www.svt.se/nyheter/vetenskap/koraller-kan-radda-varandra-fran-doden-donerar-alger

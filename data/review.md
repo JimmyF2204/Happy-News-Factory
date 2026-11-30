@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Baby boomers flood into retirement – How to save Germany's pension system** (DW, score 0.5)
+  - Mixed headline (flood), needs a human look
+  - https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf
+- **Friend saw accused assault murder victim, court told** (RTÉ News, score 0.5)
+  - Mixed headline (murder, accused, assault, court), needs a human look
+  - https://www.rte.ie/news/ireland/2026/1130/1601164-brandon-rainey-courts/
 - **School competition in Poland criticised for alleged AI-invented versions of poems** (Notes from Poland, score 0.5)
   - Mixed headline (alleged, criticised), needs a human look
   - https://notesfrompoland.com/2026/11/30/school-competition-in-poland-criticised-for-alleged-ai-invented-versions-of-poems/
@@ -13,6 +19,9 @@ To reject one or remove a published story, add its link to `block`.
 - **UK.gov awards scandal-hit Fujitsu £9.5M to prop up 'critical' 52-year-old police tech for 1 more year** (The Register, score 0.5)
   - Mixed headline (scandal), needs a human look
   - https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286
+- **Healthcare workers go on strike in Portugal** (The Portugal News, score 0.5)
+  - Mixed headline (strike), needs a human look
+  - https://www.theportugalnews.com/news/2026-11-30/healthcare-workers-go-on-strike-in-portugal/1124244
 - **Anderssons hårda kritik: ”Åkessons drömscenario”** (Expressen, score 0.5)
   - Mixed headline (kritik), needs a human look
   - https://www.expressen.se/nyheter/expressen-direkt/?post=8d7f703c-b6e1-40c1-a710-624dc86e25ec

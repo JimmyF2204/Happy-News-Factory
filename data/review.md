@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **The College Board says SAT test taker data was breached with help from AI** (The Verge, score 0.5)
+  - Mixed headline (breached), needs a human look
+  - https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach
+- **Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks** (Ars Technica, score 0.5)
+  - Mixed headline (court), needs a human look
+  - https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/
 - **The Guardian view on Spain’s election: a dark moment for progressive forces in Europe | Editorial** (The Guardian Europe, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.theguardian.com/commentisfree/2026/nov/30/the-guardian-view-on-spains-election-a-dark-moment-for-progressive-forces-in-europe

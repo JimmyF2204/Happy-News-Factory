@@ -13,6 +13,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks** (Ars Technica, score 0.5)
   - Mixed headline (court), needs a human look
   - https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/
+- **Greece proposes global truce due to attacks on maritime shipping vessels** (The Portugal News, score 0.5)
+  - Peace news with negative words (attacks)
+  - https://www.theportugalnews.com/news/2026-11-30/greece-proposes-global-truce-due-to-attacks-on-maritime-shipping-vessels/1122607
 - **The Guardian view on Spain’s election: a dark moment for progressive forces in Europe | Editorial** (The Guardian Europe, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.theguardian.com/commentisfree/2026/nov/30/the-guardian-view-on-spains-election-a-dark-moment-for-progressive-forces-in-europe

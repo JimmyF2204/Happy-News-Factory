@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **The Guardian view on Spain’s election: a dark moment for progressive forces in Europe | Editorial** (The Guardian Europe, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.theguardian.com/commentisfree/2026/nov/30/the-guardian-view-on-spains-election-a-dark-moment-for-progressive-forces-in-europe
+- **Anthropic delays AI model training to address safety, "self improvement" concerns** (Ars Technica, score 0.5)
+  - Mixed headline (concerns, delays), needs a human look
+  - https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/
 - **Baby boomers flood into retirement – How to save Germany's pension system** (DW, score 0.5)
   - Mixed headline (flood), needs a human look
   - https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf

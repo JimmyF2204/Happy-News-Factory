@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **I Lycksele utbildas civila för att hjälpa till vid olyckor: ”Kan vara först på plats”** (SVT Nyheter, score 0.5)
+  - Mixed headline (olyckor), needs a human look
+  - https://www.svt.se/nyheter/lokalt/vasterbotten/i-lycksele-utbildas-civila-for-att-hjalpa-till-vid-olyckor-kan-vara-forst-pa-plats
+- **41 Funny Autocorrect Fails That Make You Realize How Terrible It Is At Its Job** (Bored Panda, score 0.5)
+  - Mixed headline (fails), needs a human look
+  - https://www.boredpanda.com/funniest-autocorrect-fails-ruined-text-messages/
 - **After Losing Her Sister to Suicide, This Adivasi Woman Is Bringing Mental Health Support to 3 Lakh Villagers** (The Better India, score 0.5)
   - Mixed headline (suicide, losing), needs a human look
   - https://thebetterindia.com/health-care/sumitra-gagrai-ekjut-mental-health-support-jharkhand-12851968

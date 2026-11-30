@@ -13,7 +13,7 @@
   "modified": null
  },
  "https://feeds.expressen.se/nyheter/": {
-  "etag": "W/\"34ad-bFsn62qfo14VXKLiVnb8XP1bkE0\"",
+  "etag": "W/\"36b2-u6WKqM1ywMIOEORiFGY3g49oewM\"",
   "modified": null
  },
  "https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/": {
@@ -45,11 +45,11 @@
   "modified": null
  },
  "https://www.theguardian.com/world/europe-news/rss": {
-  "etag": "W/\"hash1599582026414105334\"",
+  "etag": "W/\"hash-2445811348203018620\"",
   "modified": null
  },
  "https://www.theguardian.com/science/rss": {
-  "etag": "W/\"hash-1287071395838328885\"",
+  "etag": "W/\"hash-2230323535830443587\"",
   "modified": null
  },
  "https://rss.dw.com/rdf/rss-en-all": {
@@ -61,24 +61,24 @@
   "modified": null
  },
  "https://www.euronews.com/rss?format=mrss&level=theme&name=news": {
-  "etag": "\"4e41899ad85416901f64146f945146fa-gzip\"",
-  "modified": "Sun, 29 Nov 2026 21:18:32 GMT"
+  "etag": "\"eb5ee283d52b8698346ede89206e90f0-gzip\"",
+  "modified": "Mon, 30 Nov 2026 05:20:25 GMT"
  },
  "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS": {
-  "etag": "W/\"268f-UcyiaTUtqP7gr8t3P0Fay+rpLLQ\"",
+  "etag": "W/\"268f-uYQbPTbMq9uQHPjASWKrmAIDu+g\"",
   "modified": null
  },
  "https://www.rte.ie/feeds/rss/?index=/news/": {
   "etag": null,
-  "modified": "Mon, 30 Nov 2026 02:42:20 GMT"
+  "modified": "Mon, 30 Nov 2026 05:25:11 GMT"
  },
  "https://news.err.ee/rss": {
   "etag": null,
   "modified": null
  },
  "https://english.radio.cz/rcz-rss/en": {
-  "etag": "\"1796008006-1\"",
-  "modified": "Mon, 30 Nov 2026 03:06:46 GMT"
+  "etag": "\"1796015240-1\"",
+  "modified": "Mon, 30 Nov 2026 05:07:20 GMT"
  },
  "https://notesfrompoland.com/feed/": {
   "etag": "\"9e08ea080d3b180d98cc9d986f90a919-gzip\"",
@@ -97,20 +97,20 @@
   "modified": "Sat, 28 Nov 2026 15:36:13 GMT"
  },
  "https://www.goodnewsnetwork.org/feed/": {
-  "etag": "W/\"eae5a12290894e34296091783da6efb0\"",
-  "modified": "Thu, 26 Nov 2026 15:22:27 GMT"
+  "etag": "W/\"d07824effa9a867d406a54a97c1c3f73\"",
+  "modified": "Sun, 29 Nov 2026 23:08:14 GMT"
  },
  "https://reasonstobecheerful.world/feed/": {
   "etag": null,
   "modified": "Fri, 27 Nov 2026 14:14:49 GMT"
  },
  "https://www.optimistdaily.com/feed/": {
-  "etag": "\"7236424f68efe903a9e9bf391201bad6-gzip\"",
-  "modified": "Mon, 30 Nov 2026 01:51:26 GMT"
+  "etag": "\"d75cbd13c2442c6be5d4d26065ba00fc-gzip\"",
+  "modified": "Mon, 30 Nov 2026 02:15:32 GMT"
  },
  "https://www.thebetterindia.com/feed/": {
   "etag": null,
-  "modified": "Mon, 30 Nov 2026 02:30:54 GMT"
+  "modified": "Mon, 30 Nov 2026 02:30:55 GMT"
  },
  "https://notallnewsisbad.com/feed/": {
   "etag": null,
@@ -133,7 +133,7 @@
   "modified": null
  },
  "https://www.theguardian.com/technology/rss": {
-  "etag": "W/\"hash8181121912322132365\"",
+  "etag": "W/\"hash-985974040089628157\"",
   "modified": null
  },
  "https://www.theregister.com/headlines.atom": {
@@ -169,16 +169,16 @@
   "modified": "Mon, 30 Nov 2026 00:09:40 GMT"
  },
  "https://hackaday.com/blog/feed/": {
-  "etag": "W/\"4b19cded916a3d1259176d6dd499452d\"",
-  "modified": "Mon, 30 Nov 2026 03:00:45 GMT"
+  "etag": "W/\"3bd91f123b44c62f24d569647f7fe490\"",
+  "modified": "Mon, 30 Nov 2026 04:05:30 GMT"
  },
  "https://newatlas.com/index.rss": {
   "etag": null,
-  "modified": "Mon, 30 Nov 2026 03:15:42 GMT"
+  "modified": "Mon, 30 Nov 2026 05:27:10 GMT"
  },
  "https://restofworld.org/feed/latest/": {
   "etag": null,
-  "modified": "Mon, 30 Nov 2026 03:16:17 GMT"
+  "modified": "Mon, 30 Nov 2026 05:26:51 GMT"
  },
  "https://techcabal.com/feed/": {
   "etag": "W/\"ee622f2de5e793f8c0cf6cb8a53b1e90\"",
@@ -205,8 +205,8 @@
   "modified": "Sun, 29 Nov 2026 20:54:49 GMT"
  },
  "https://www.boredpanda.com/feed/": {
-  "etag": "\"e600865a1e7c903d6e778622cfebf66f\"",
-  "modified": "Sun, 29 Nov 2026 23:29:46 GMT"
+  "etag": "\"956f8dc48ed35bc7b80e11e8b6be7934\"",
+  "modified": "Mon, 30 Nov 2026 05:15:20 GMT"
  },
  "https://laughingsquid.com/feed/": {
   "etag": "W/\"0bcd6de843768981ab129c0d15ef312f\"",
@@ -214,7 +214,7 @@
  },
  "https://rss.upi.com/news/odd_news.rss": {
   "etag": null,
-  "modified": "Mon, 30 Nov 2026 03:17:02 GMT"
+  "modified": "Mon, 30 Nov 2026 05:27:08 GMT"
  },
  "https://feeds.skynews.com/feeds/rss/strange.xml": {
   "etag": "W/\"af11cc8eae0b3cc399f524eead3f9e3fe6eae2cc99547c0fa31d67d507161be6\"",

@@ -894,7 +894,7 @@ def render_index(published):
 SMILE_TITLE = "The Daily Grin"
 SMILE_TAGLINE = "Little stories making you smile"
 SMILE_MAX = int(CONFIG.get("smile_count", 12))
-SMILE_PER_SOURCE = 3
+SMILE_PER_SOURCE = 6
 SMILE = rx([
     "funny", "funniest", r"hilarious\w*", r"adorabl\w*", "cute", "cutest", r"giggl\w*",
     r"laugh\w*", r"prank\w*", r"toddler\w*", "heartwarming", "heart-warming", "wholesome",

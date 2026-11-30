@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Vaccine trial against deadly Ebola strain begins in DRC** (RTÉ News, score 0.5)
+  - Mixed headline (deadly), needs a human look
+  - https://www.rte.ie/news/world/2026/1130/1601223-ebola-vaccine-trial/
 - **The College Board says SAT test taker data was breached with help from AI** (The Verge, score 0.5)
   - Mixed headline (breached), needs a human look
   - https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach

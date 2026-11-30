@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **After Losing Her Sister to Suicide, This Adivasi Woman Is Bringing Mental Health Support to 3 Lakh Villagers** (The Better India, score 0.5)
+  - Mixed headline (suicide, losing), needs a human look
+  - https://thebetterindia.com/health-care/sumitra-gagrai-ekjut-mental-health-support-jharkhand-12851968
 - **The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial** (The Guardian Science, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live

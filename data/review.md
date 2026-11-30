@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **UK.gov awards scandal-hit Fujitsu £9.5M to prop up 'critical' 52-year-old police tech for 1 more year** (The Register, score 0.5)
+  - Mixed headline (scandal), needs a human look
+  - https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286
 - **Anderssons hårda kritik: ”Åkessons drömscenario”** (Expressen, score 0.5)
   - Mixed headline (kritik), needs a human look
   - https://www.expressen.se/nyheter/expressen-direkt/?post=8d7f703c-b6e1-40c1-a710-624dc86e25ec

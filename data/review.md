@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Anderssons hårda kritik: ”Åkessons drömscenario”** (Expressen, score 0.5)
+  - Mixed headline (kritik), needs a human look
+  - https://www.expressen.se/nyheter/expressen-direkt/?post=8d7f703c-b6e1-40c1-a710-624dc86e25ec
+- **Så ska fler olämpliga vapeninnehavare upptäckas** (Aftonbladet, score 0.5)
+  - Mixed headline (vapeninnehavare), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/OyQ34A/sa-ska-fler-olampliga-vapeninnehavare-upptackas?utm_medium=rss
+- **These 98 People Experienced Thanksgiving Disasters That No Amount Of Gravy Could Fix** (Bored Panda, score 0.5)
+  - Mixed headline (disasters), needs a human look
+  - https://www.boredpanda.com/wildest-ruinous-thanksgiving-holiday-disasters/
 - **I Lycksele utbildas civila för att hjälpa till vid olyckor: ”Kan vara först på plats”** (SVT Nyheter, score 0.5)
   - Mixed headline (olyckor), needs a human look
   - https://www.svt.se/nyheter/lokalt/vasterbotten/i-lycksele-utbildas-civila-for-att-hjalpa-till-vid-olyckor-kan-vara-forst-pa-plats

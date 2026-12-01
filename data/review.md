@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **77 Failed Translations From Japanese To English That Folks Can’t Stop Laughing At** (Bored Panda, score 0.5)
+  - Mixed headline (failed), needs a human look
+  - https://www.boredpanda.com/funny-japanese-translations-pics/
 - **Varnar för svag is i Lycksele – spår efter skoterförare: ”Livsfara”** (SVT Nyheter, score 0.5)
   - Mixed headline (varnar), needs a human look
   - https://www.svt.se/nyheter/lokalt/vasterbotten/varnar-for-svag-is-i-lycksele-spar-efter-skoterforare-livsfara

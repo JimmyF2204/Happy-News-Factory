@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Historic flooding swamped a Florida horse barn. Strangers answered an online plea to help bring the animals to safety.** (Upworthy, score 0.5)
+  - Mixed headline (flooding), needs a human look
+  - https://www.upworthy.com/historic-flooding-swamped-a-florida-horse-barn-strangers-answered-an-online-plea-to-help-bring-the-animals-to-safety/
 - **Vaccine trial against deadly Ebola strain begins in DRC** (RTÉ News, score 0.5)
   - Mixed headline (deadly), needs a human look
   - https://www.rte.ie/news/world/2026/1130/1601223-ebola-vaccine-trial/

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Varnar för svag is i Lycksele – spår efter skoterförare: ”Livsfara”** (SVT Nyheter, score 0.5)
+  - Mixed headline (varnar), needs a human look
+  - https://www.svt.se/nyheter/lokalt/vasterbotten/varnar-for-svag-is-i-lycksele-spar-efter-skoterforare-livsfara
 - **Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak** (Euronews, score 0.5)
   - Mixed headline (outbreak), needs a human look
   - https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak

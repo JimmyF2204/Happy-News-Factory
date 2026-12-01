@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **FBI launches Countershift to help firms fight faster AI cyberattacks** (The Next Web, score 0.5)
+  - Mixed headline (cyberattacks), needs a human look
+  - https://thenextweb.com/news/fbi-countershift-campaign-ai-cyberattacks
 - **77 Failed Translations From Japanese To English That Folks Can’t Stop Laughing At** (Bored Panda, score 0.5)
   - Mixed headline (failed), needs a human look
   - https://www.boredpanda.com/funny-japanese-translations-pics/

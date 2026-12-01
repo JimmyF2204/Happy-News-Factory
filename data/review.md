@@ -4,6 +4,21 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak** (Euronews, score 0.5)
+  - Mixed headline (outbreak), needs a human look
+  - https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak
+- **Shoppers and staff rescued from flooded retail park** (BBC Science & Environment, score 0.5)
+  - Mixed headline (flooded), needs a human look
+  - https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss
+- **These 3 Elephants Spent Years Being Exploited, Here’s How They Look 5 Years After Their Rescue** (Bored Panda, score 0.5)
+  - Mixed headline (exploited), needs a human look
+  - https://www.boredpanda.com/rescued-elephants-recovery-wildlife-sos-india/
+- **Maryland Woman Dubbed “Powerline Patty” Faces Charges After Allegedly Berating Workers Trying To Restore Power** (Bored Panda, score 0.5)
+  - Mixed headline (allegedly, charges), needs a human look
+  - https://www.boredpanda.com/maryland-karen-powerline-patty-rebecca-ruppert-berates-power-workers/
+- **38 Times This Artist Turned The Everyday Chaos Of ADHD Into Funny And Relatable Comics** (Bored Panda, score 0.5)
+  - Mixed headline (chaos), needs a human look
+  - https://www.boredpanda.com/relatable-dinosaur-comics-adhdinos/
 - **AI won't kill open source. It'll just work the maintainers into the ground** (The Register, score 0.5)
   - Mixed headline (kill), needs a human look
   - https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261
@@ -34,12 +49,18 @@ To reject one or remove a published story, add its link to `block`.
 - **Anthropic delays AI model training to address safety, "self improvement" concerns** (Ars Technica, score 0.5)
   - Mixed headline (concerns, delays), needs a human look
   - https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/
+- **Hopeful. Fearful. Spanish voters divided on poll result** (BBC News Europe, score 0.5)
+  - Mixed headline (fearful), needs a human look
+  - https://www.bbc.co.uk/news/videos/cwdd1rrzqgp6o?at_medium=RSS&at_campaign=rss
 - **Baby boomers flood into retirement – How to save Germany's pension system** (DW, score 0.5)
   - Mixed headline (flood), needs a human look
   - https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf
 - **Friend saw accused assault murder victim, court told** (RTÉ News, score 0.5)
   - Mixed headline (murder, accused, assault, court), needs a human look
   - https://www.rte.ie/news/ireland/2026/1130/1601164-brandon-rainey-courts/
+- **Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies** (DW, score 0.5)
+  - Mixed headline (sanctions), needs a human look
+  - https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-rdf
 - **School competition in Poland criticised for alleged AI-invented versions of poems** (Notes from Poland, score 0.5)
   - Mixed headline (alleged, criticised), needs a human look
   - https://notesfrompoland.com/2026/11/30/school-competition-in-poland-criticised-for-alleged-ai-invented-versions-of-poems/

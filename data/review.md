@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Itch.io announces indie game festival after Steam cancellation** (The Verge, score 0.5)
+  - Mixed headline (cancellation), needs a human look
+  - https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest
 - **FBI launches Countershift to help firms fight faster AI cyberattacks** (The Next Web, score 0.5)
   - Mixed headline (cyberattacks), needs a human look
   - https://thenextweb.com/news/fbi-countershift-campaign-ai-cyberattacks

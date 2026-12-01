@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Progress made on Shine Commission of Investigation terms** (RTÉ News, score 0.5)
+  - Mixed headline (investigation), needs a human look
+  - https://www.rte.ie/news/ireland/2026/1201/1601215-commission-michael-shine/
 - **Historic flooding swamped a Florida horse barn. Strangers answered an online plea to help bring the animals to safety.** (Upworthy, score 0.5)
   - Mixed headline (flooding), needs a human look
   - https://www.upworthy.com/historic-flooding-swamped-a-florida-horse-barn-strangers-answered-an-online-plea-to-help-bring-the-animals-to-safety/

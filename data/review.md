@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **AI won't kill open source. It'll just work the maintainers into the ground** (The Register, score 0.5)
+  - Mixed headline (kill), needs a human look
+  - https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261
+- **Czechia's citizen portals restored after cyberattack** (Radio Prague International, score 0.5)
+  - Mixed headline (cyberattack), needs a human look
+  - https://english.radio.cz/czechias-citizen-portals-restored-after-cyberattack-8904058
 - **Progress made on Shine Commission of Investigation terms** (RTÉ News, score 0.5)
   - Mixed headline (investigation), needs a human look
   - https://www.rte.ie/news/ireland/2026/1201/1601215-commission-michael-shine/

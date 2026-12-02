@@ -1283,8 +1283,10 @@ def render_feed_report(state, stories):
         lines.append(f"- {src['name']}: {counts.get(src['feed'], 0)}")
     return "\n".join(lines) + "\n"
 
-# --- Topic bar ---
+# --- Topic bar and mixed front page ---
+FRONT_SIZE = int(CONFIG.get("front_page_size", 40))  # stories in the mixed front-page stream
 TOPIC_PAGE = int(CONFIG.get("topic_page_size", 30))  # stories shown when a topic is chosen
+TECH_LEAD = CONFIG.get("tech_lead", False)           # true: a Technology story always leads
 
 
 def topic_slug(name):
@@ -1292,7 +1294,7 @@ def topic_slug(name):
 
 
 def choose(published):
-    """Pick the Daily Grin stories, the lead story and, per topic, front-page and extra stories."""
+    """Pick the Daily Grin stories, the lead story and the mixed stream, newest first."""
     smiles, per_source = [], {}
     for story in published:
         count = per_source.get(story["source"], 0)
@@ -1302,37 +1304,53 @@ def choose(published):
     main_stories = [s for s in published if not s.get("smile")]
     if not main_stories:
         return smiles, None, []
-    tech = [s for s in main_stories if s["topic"] == "Technology"] if TECH_LEAD else []
-    lead = next((s for s in tech if s.get("image")), None) or (tech[0] if tech else main_stories[0])
-    front, per_source = {}, {lead["source"]: 1}
+    pool = [s for s in main_stories if s["topic"] == "Technology"] if TECH_LEAD else []
+    pool = pool or main_stories
+    lead = next((s for s in pool[:10] if s.get("image")), pool[0])
+    front, per_source = set(), {lead["source"]: 1}
     for story in main_stories:
-        if story is lead:
-            continue
-        group = front.setdefault(story["topic"], [])
-        limit = SECTION_SIZE * 2 if story["topic"] == "Technology" else SECTION_SIZE
+        if len(front) >= FRONT_SIZE:
+            break
         count = per_source.get(story["source"], 0)
-        if len(group) >= limit or count >= PER_SOURCE:
+        if story is lead or count >= PER_SOURCE:
             continue
-        group.append(story)
+        front.add(story["id"])
         per_source[story["source"]] = count + 1
-    used = {s["id"] for s in smiles} | {lead["id"]}
-    used |= {s["id"] for group in front.values() for s in group}
-    extra = {}
+    skip = {s["id"] for s in smiles} | {lead["id"]}
+    per_topic = {lead["topic"]: 1}
+    for story in main_stories:
+        if story["id"] in front:
+            per_topic[story["topic"]] = per_topic.get(story["topic"], 0) + 1
+    stream = []
     for story in published:
-        if story["id"] in used:
+        if story["id"] in skip:
             continue
-        group = extra.setdefault(story["topic"], [])
-        if len(front.get(story["topic"], [])) + len(group) < TOPIC_PAGE:
-            group.append(story)
-    sections = [(name, front.get(name, []), extra.get(name, []))
-                for name in TOPIC_NAMES if front.get(name) or extra.get(name)]
-    return smiles, lead, sections
+        extra = story["id"] not in front
+        if extra:
+            count = per_topic.get(story["topic"], 0)
+            if count >= TOPIC_PAGE:
+                continue
+            per_topic[story["topic"]] = count + 1
+        stream.append((story, extra))
+    return smiles, lead, stream
+
+
+def stream_card(story, extra=False, lead=False):
+    e = html.escape
+    out = card(story, lead)
+    label = f'<p class="kicker">{e(story["topic"])}</p>'
+    linked = (f'<p class="kicker"><a href="#{topic_slug(story["topic"])}">'
+              f'{e(story["topic"])}</a></p>')
+    out = out.replace(label, linked, 1)
+    if extra:
+        out = out.replace('<article class="card"', '<article class="card extra" hidden', 1)
+    return out
 
 
 def render_index(published):
     e = html.escape
-    smiles, lead, sections = choose(published)
-    shown = ([lead] if lead else []) + [s for _, front, extra in sections for s in front + extra]
+    smiles, lead, stream = choose(published)
+    shown = ([lead] if lead else []) + [s for s, _ in stream]
     topics = [n for n in TOPIC_NAMES if any(s["topic"] == n for s in shown)]
     bar = '<a href="#all" data-hash="#all" class="on">All topics</a>' + "".join(
         f'<a href="#{topic_slug(n)}" data-hash="#{topic_slug(n)}" data-topic="{e(n)}">{e(n)}</a>'
@@ -1348,18 +1366,10 @@ def render_index(published):
         side += (f'<div class="grin" aria-label="{e(SMILE_TITLE)}"><div class="grin-head">'
                  f'<h2>{e(SMILE_TITLE)}</h2><p>{e(SMILE_TAGLINE)}</p></div>'
                  + "".join(grin_item(s) for s in smiles) + "</div>")
-    content = card(lead, True) if lead else ""
-    for name, front, extra in sections:
-        cards = [card(s) for s in front]
-        cards += [card(s).replace('<article class="card"', '<article class="card extra" hidden', 1)
-                  for s in extra]
-        more = ""
-        if extra:
-            more = (f'<p class="more"><a href="#{topic_slug(name)}">More {e(name)} stories '
-                    f'({len(extra)}) →</a></p>')
-        hidden = "" if front else " hidden"
-        content += (f'<section class="section"{hidden}><h2 class="section-head">{e(name)}</h2>'
-                    f'<div class="grid">' + "\n".join(cards) + f'</div>{more}</section>')
+    content = stream_card(lead, lead=True) if lead else ""
+    cards = "\n".join(stream_card(s, extra) for s, extra in stream)
+    content += f'<div class="grid">{cards}</div>'
+    content += '<p class="hint" id="hint">Looking for more? Choose a topic at the top of the page.</p>'
     empty = "hidden" if shown else ""
     body = (f'<div id="newstop"></div><nav class="topicbar" aria-label="Topics">{bar}</nav>'
             f'<div class="filters">{filters}</div><div class="layout">'
@@ -1373,6 +1383,7 @@ const selects = ['region','source'].map(id => document.getElementById(id));
 const days = document.getElementById('days');
 const topicLinks = [...document.querySelectorAll('.topicbar a')];
 const marker = document.getElementById('newstop');
+const hint = document.getElementById('hint');
 let topic = '';
 function applyFilters() {
   const cutoff = days.value ? Date.now() / 1000 - days.value * 86400 : 0;
@@ -1386,10 +1397,7 @@ function applyFilters() {
     card.hidden = !ok;
     if (ok) shown++;
   });
-  document.querySelectorAll('.section').forEach(section => {
-    section.hidden = !section.querySelector('.card:not([hidden])');
-  });
-  document.querySelectorAll('.more').forEach(more => { more.hidden = expanded; });
+  hint.hidden = expanded || shown === 0;
   topicLinks.forEach(a => a.classList.toggle('on', (a.dataset.topic || '') === topic));
   document.getElementById('empty').hidden = shown > 0;
 }
@@ -1422,21 +1430,28 @@ gap:.35rem .4rem;padding:.6rem 0;background:var(--paper);border-bottom:1px solid
 font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .topicbar a:hover{border-color:var(--ink)}
 .topicbar a.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.more{margin:-.4rem 0 1.4rem;text-align:right;font:700 12px/1.4 system-ui,sans-serif;
-letter-spacing:.06em;text-transform:uppercase}
-.more a{color:var(--accent);text-decoration:none}.more a:hover{text-decoration:underline}
+.kicker a{text-decoration:none}.kicker a:hover{text-decoration:underline}
+.hint{margin:0 0 1.4rem;text-align:center;font:italic 14px/1.5 Georgia,serif;color:var(--soft)}
 .card,.grin-item{scroll-margin-top:6rem}
 @media(max-width:900px){.topicbar{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto}}
 """
 
-_about_before_topics = render_about
+_about_before_stream = render_about
 
 
 def render_about():
-    return _about_before_topics().replace(
-        "which means not every chosen story is shown.",
-        f"but choosing a topic at the top of the page shows up to {TOPIC_PAGE} of its stories.", 1)
-# --- end Topic bar ---
+    lead = ("leads with a recent technology story" if TECH_LEAD
+            else "leads with the newest story that has a photo")
+    text = (f"The front page {lead} and then shows the newest stories from all topics in one "
+            f"stream, newest first. Each site gets at most {PER_SOURCE} of the {FRONT_SIZE} "
+            "stories there, so that no single publisher dominates. Choosing a topic at the top "
+            f"of the page shows up to {TOPIC_PAGE} of its stories. Stories are kept for "
+            f"{KEEP_DAYS} days. The region shown is the publisher's region, not necessarily "
+            "where the story happened.")
+    return re.sub(r"(<h3>How the front page is arranged</h3>\s*<p>).*?(</p>)",
+                  lambda m: m.group(1) + text + m.group(2),
+                  _about_before_stream(), count=1, flags=re.S)
+# --- end Topic bar and mixed front page ---
 
 # ---------------------------------------------------------------- main
 def main():

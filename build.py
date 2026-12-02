@@ -1283,6 +1283,160 @@ def render_feed_report(state, stories):
         lines.append(f"- {src['name']}: {counts.get(src['feed'], 0)}")
     return "\n".join(lines) + "\n"
 
+# --- Topic bar ---
+TOPIC_PAGE = int(CONFIG.get("topic_page_size", 30))  # stories shown when a topic is chosen
+
+
+def topic_slug(name):
+    return "topic-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def choose(published):
+    """Pick the Daily Grin stories, the lead story and, per topic, front-page and extra stories."""
+    smiles, per_source = [], {}
+    for story in published:
+        count = per_source.get(story["source"], 0)
+        if story.get("smile") and count < SMILE_PER_SOURCE and len(smiles) < SMILE_MAX:
+            smiles.append(story)
+            per_source[story["source"]] = count + 1
+    main_stories = [s for s in published if not s.get("smile")]
+    if not main_stories:
+        return smiles, None, []
+    tech = [s for s in main_stories if s["topic"] == "Technology"] if TECH_LEAD else []
+    lead = next((s for s in tech if s.get("image")), None) or (tech[0] if tech else main_stories[0])
+    front, per_source = {}, {lead["source"]: 1}
+    for story in main_stories:
+        if story is lead:
+            continue
+        group = front.setdefault(story["topic"], [])
+        limit = SECTION_SIZE * 2 if story["topic"] == "Technology" else SECTION_SIZE
+        count = per_source.get(story["source"], 0)
+        if len(group) >= limit or count >= PER_SOURCE:
+            continue
+        group.append(story)
+        per_source[story["source"]] = count + 1
+    used = {s["id"] for s in smiles} | {lead["id"]}
+    used |= {s["id"] for group in front.values() for s in group}
+    extra = {}
+    for story in published:
+        if story["id"] in used:
+            continue
+        group = extra.setdefault(story["topic"], [])
+        if len(front.get(story["topic"], [])) + len(group) < TOPIC_PAGE:
+            group.append(story)
+    sections = [(name, front.get(name, []), extra.get(name, []))
+                for name in TOPIC_NAMES if front.get(name) or extra.get(name)]
+    return smiles, lead, sections
+
+
+def render_index(published):
+    e = html.escape
+    smiles, lead, sections = choose(published)
+    shown = ([lead] if lead else []) + [s for _, front, extra in sections for s in front + extra]
+    topics = [n for n in TOPIC_NAMES if any(s["topic"] == n for s in shown)]
+    bar = '<a href="#all" data-hash="#all" class="on">All topics</a>' + "".join(
+        f'<a href="#{topic_slug(n)}" data-hash="#{topic_slug(n)}" data-topic="{e(n)}">{e(n)}</a>'
+        for n in topics)
+    filters = (
+        select("region", "All regions", sorted({s["region"] for s in shown}))
+        + select("source", "All sources", sorted({s["source"] for s in shown}))
+        + '<select id="days" aria-label="Any date"><option value="">Any date</option>'
+          '<option value="1">Last 24 hours</option><option value="7">Last 7 days</option></select>'
+    )
+    side = pun_box()
+    if smiles:
+        side += (f'<div class="grin" aria-label="{e(SMILE_TITLE)}"><div class="grin-head">'
+                 f'<h2>{e(SMILE_TITLE)}</h2><p>{e(SMILE_TAGLINE)}</p></div>'
+                 + "".join(grin_item(s) for s in smiles) + "</div>")
+    content = card(lead, True) if lead else ""
+    for name, front, extra in sections:
+        cards = [card(s) for s in front]
+        cards += [card(s).replace('<article class="card"', '<article class="card extra" hidden', 1)
+                  for s in extra]
+        more = ""
+        if extra:
+            more = (f'<p class="more"><a href="#{topic_slug(name)}">More {e(name)} stories '
+                    f'({len(extra)}) →</a></p>')
+        hidden = "" if front else " hidden"
+        content += (f'<section class="section"{hidden}><h2 class="section-head">{e(name)}</h2>'
+                    f'<div class="grid">' + "\n".join(cards) + f'</div>{more}</section>')
+    empty = "hidden" if shown else ""
+    body = (f'<div id="newstop"></div><nav class="topicbar" aria-label="Topics">{bar}</nav>'
+            f'<div class="filters">{filters}</div><div class="layout">'
+            f'<aside class="side">{side}</aside><div class="content">{content}'
+            f'<p id="empty" {empty}>No stories to show.</p></div></div>')
+    return page(f"{SITE_NAME}: good news from around the world", body, FILTER_SCRIPT)
+
+
+FILTER_SCRIPT = """<script>
+const selects = ['region','source'].map(id => document.getElementById(id));
+const days = document.getElementById('days');
+const topicLinks = [...document.querySelectorAll('.topicbar a')];
+const marker = document.getElementById('newstop');
+let topic = '';
+function applyFilters() {
+  const cutoff = days.value ? Date.now() / 1000 - days.value * 86400 : 0;
+  const expanded = topic !== '' || cutoff > 0 || selects.some(s => s.value);
+  let shown = 0;
+  document.querySelectorAll('.card').forEach(card => {
+    const ok = (!topic || card.dataset.topic === topic)
+      && (expanded || !card.classList.contains('extra'))
+      && selects.every(s => !s.value || card.dataset[s.id] === s.value)
+      && Number(card.dataset.ts) >= cutoff;
+    card.hidden = !ok;
+    if (ok) shown++;
+  });
+  document.querySelectorAll('.section').forEach(section => {
+    section.hidden = !section.querySelector('.card:not([hidden])');
+  });
+  document.querySelectorAll('.more').forEach(more => { more.hidden = expanded; });
+  topicLinks.forEach(a => a.classList.toggle('on', (a.dataset.topic || '') === topic));
+  document.getElementById('empty').hidden = shown > 0;
+}
+function readHash(userAction) {
+  const link = topicLinks.find(a => a.dataset.hash === location.hash);
+  let target = null;
+  if (link) {
+    topic = link.dataset.topic || '';
+  } else {
+    target = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null;
+    topic = target && target.classList.contains('extra') ? target.dataset.topic : '';
+  }
+  applyFilters();
+  if (target) {
+    target.scrollIntoView();
+  } else if (userAction) {
+    const top = marker.getBoundingClientRect().top + window.scrollY;
+    if (window.scrollY > top) window.scrollTo(0, top);
+  }
+}
+window.addEventListener('hashchange', () => readHash(true));
+[...selects, days].forEach(s => s.addEventListener('change', applyFilters));
+readHash(false);
+</script>"""
+
+CSS += """
+.topicbar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:center;
+gap:.35rem .4rem;padding:.6rem 0;background:var(--paper);border-bottom:1px solid var(--hair)}
+.topicbar a{padding:.25rem .65rem;border:1px solid var(--hair);text-decoration:none;white-space:nowrap;
+font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.topicbar a:hover{border-color:var(--ink)}
+.topicbar a.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.more{margin:-.4rem 0 1.4rem;text-align:right;font:700 12px/1.4 system-ui,sans-serif;
+letter-spacing:.06em;text-transform:uppercase}
+.more a{color:var(--accent);text-decoration:none}.more a:hover{text-decoration:underline}
+.card,.grin-item{scroll-margin-top:6rem}
+@media(max-width:900px){.topicbar{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto}}
+"""
+
+_about_before_topics = render_about
+
+
+def render_about():
+    return _about_before_topics().replace(
+        "which means not every chosen story is shown.",
+        f"but choosing a topic at the top of the page shows up to {TOPIC_PAGE} of its stories.", 1)
+# --- end Topic bar ---
 
 # ---------------------------------------------------------------- main
 def main():

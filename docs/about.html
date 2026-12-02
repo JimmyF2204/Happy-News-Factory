@@ -1,10 +1,23 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>About Smiling Times</title>
+<meta name="description" content="Good news from around the world: uplifting stories, updated every hour.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Smiling Times">
+<meta property="og:title" content="About Smiling Times">
+<meta property="og:description" content="Good news from around the world: uplifting stories, updated every hour.">
+<meta property="og:url" content="https://jimmyf2204.github.io/Happy-News-Factory/about.html">
+<meta property="og:image" content="https://jimmyf2204.github.io/Happy-News-Factory/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Smiling Times" href="feed.xml">
 <style>
-:root{--paper:#f7f3ea;--ink:#1c1b19;--soft:#5f5a52;--hair:#cfc7b8;--accent:#8a2b1e}
+:root{color-scheme:light dark;--paper:#f7f3ea;--ink:#1c1b19;--body:#33312d;--soft:#5f5a52;
+--hair:#cfc7b8;--accent:#8a2b1e;--img:#e6dfd0}
+@media(prefers-color-scheme:dark){:root{--paper:#161513;--ink:#ece6da;--body:#d2cbbe;
+--soft:#a29b8e;--hair:#3b3833;--accent:#e9967a;--img:#2a2824}}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:var(--paper);color:var(--ink);
 font:17px/1.55 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
@@ -18,39 +31,47 @@ a{color:inherit}
 border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:.45rem 0;margin-top:.9rem;
 font:12px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .dateline a{text-decoration:none;margin:0 .4rem}.dateline a:hover{text-decoration:underline}
-.filters{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;padding:.8rem 0;
-border-bottom:1px solid var(--hair)}
-select{font:13px system-ui,sans-serif;padding:.35rem .5rem;border:1px solid var(--hair);
-background:transparent;color:var(--ink);border-radius:0}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 2.2rem;padding-top:1.5rem}
-.card{padding:0 0 1.3rem;margin:0 0 1.3rem;border-bottom:1px solid var(--hair);min-width:0}
-.card.lead{grid-column:1/-1;display:grid;grid-template-columns:3fr 2fr;gap:2.2rem;
-align-items:start;border-bottom:3px double var(--ink)}
-.lead .text:only-child{grid-column:1/-1}
-.photo{margin:0 0 .7rem}
-.photo img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#e6dfd0}
-.credit{display:block;font:11px/1.6 system-ui,sans-serif;color:var(--soft);text-align:right}
-.kicker{font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;
-color:var(--accent);margin:0 0 .3rem}
-.card h2{font:700 1.3rem/1.2 Georgia,"Times New Roman",serif;margin:0 0 .45rem}
-.card h2 a{text-decoration:none}.card h2 a:hover{text-decoration:underline}
-.lead h2{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.1}
-.excerpt{margin:0 0 .5rem;color:#33312d}.lead .excerpt{font-size:1.1rem}
-.byline,.why{font:12px/1.5 system-ui,sans-serif;color:var(--soft);margin:.2rem 0}
-.why{font-style:italic}
-.prose{max-width:680px;margin:2rem auto}.prose a{color:var(--accent)}
-footer{border-top:3px double var(--ink);margin-top:1rem;padding:1rem 0 2rem;text-align:center;
-font:13px/1.5 system-ui,sans-serif;color:var(--soft)}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.grid,.card.lead{grid-template-columns:1fr}.card.lead{gap:0}}
-
 .langbar{text-align:center;padding:.7rem 0 0;font:12px/1.4 system-ui,sans-serif;
 letter-spacing:.08em;text-transform:uppercase}
 .langbar select{margin-left:.5rem}
-
-.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:0 2.2rem;align-items:start}
-.layout .grid{grid-template-columns:repeat(2,1fr)}
-.grin{padding-top:1.5rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;padding:.8rem 0;
+border-bottom:1px solid var(--hair)}
+select{font:13px system-ui,sans-serif;padding:.35rem .5rem;border:1px solid var(--hair);
+background:var(--paper);color:var(--ink);border-radius:0}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:0 2.2rem;align-items:start;
+padding-top:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2.2rem}
+.section{margin-bottom:.6rem}
+.section-head{margin:0 0 1.1rem;padding:.4rem 0;border-top:1px solid var(--ink);
+border-bottom:1px solid var(--ink);text-align:center;font:700 13px/1.4 system-ui,sans-serif;
+letter-spacing:.18em;text-transform:uppercase}
+.card{padding:0 0 1.3rem;margin:0 0 1.3rem;border-bottom:1px solid var(--hair);min-width:0}
+.card.lead{display:grid;grid-template-columns:3fr 2fr;gap:2.2rem;align-items:start;
+border-bottom:3px double var(--ink)}
+.lead .text:only-child{grid-column:1/-1}
+.photo{margin:0 0 .7rem}
+.photo img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--img)}
+.credit{display:block;font:11px/1.6 system-ui,sans-serif;color:var(--soft);text-align:right}
+.kicker{font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;
+color:var(--accent);margin:0 0 .3rem}
+.card h3{font:700 1.3rem/1.2 Georgia,"Times New Roman",serif;margin:0 0 .45rem}
+.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}
+.lead h3{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.1}
+.excerpt{margin:0 0 .5rem;color:var(--body)}.lead .excerpt{font-size:1.1rem}
+.byline,.why{font:12px/1.5 system-ui,sans-serif;color:var(--soft);margin:.2rem 0}
+.why{font-style:italic}
+.punbox{border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:3px;
+padding:.8rem .9rem .7rem;margin:3px 3px 1.5rem;text-align:center}
+.punbox h2{margin:0;font:italic 700 1.35rem/1.1 Georgia,"Times New Roman",serif}
+.pun-tag{margin:.25rem 0 .6rem;padding-bottom:.5rem;border-bottom:1px solid var(--hair);
+font:700 10px/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.pun-text{margin:0;min-height:8.2em;display:flex;align-items:center;justify-content:center;
+font:1rem/1.35 Georgia,"Times New Roman",serif;transition:opacity .4s}
+.punbox button{margin:.5rem 0 .3rem;padding:.3rem .8rem;border:1px solid var(--ink);
+background:transparent;color:var(--ink);font:700 10px/1.4 system-ui,sans-serif;
+letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.punbox button:hover{background:var(--ink);color:var(--paper)}
+.pun-credit{margin:0;font:10px/1.4 system-ui,sans-serif;color:var(--soft)}
 .grin-head{text-align:center;border-top:3px double var(--ink);border-bottom:1px solid var(--ink);
 padding:.55rem 0;margin-bottom:1rem}
 .grin-head h2{margin:0;font:italic 700 1.7rem/1.1 Georgia,"Times New Roman",serif}
@@ -58,35 +79,22 @@ padding:.55rem 0;margin-bottom:1rem}
 text-transform:uppercase;color:var(--accent)}
 .grin-item{display:flex;gap:.7rem;padding:0 0 .8rem;margin:0 0 .8rem;border-bottom:1px dotted var(--hair)}
 .grin-item .thumb{flex:0 0 72px}
-.grin-item img{display:block;width:72px;height:72px;object-fit:cover;background:#e6dfd0}
+.grin-item img{display:block;width:72px;height:72px;object-fit:cover;background:var(--img)}
 .grin-item .text{flex:1;min-width:0}
 .grin-item h3{margin:0;font:700 .95rem/1.25 Georgia,"Times New Roman",serif}
 .grin-item h3 a{text-decoration:none}.grin-item h3 a:hover{text-decoration:underline}
 .grin-item p{margin:.25rem 0 0;font:11px/1.4 system-ui,sans-serif;color:var(--soft)}
-@media(max-width:900px){.layout{grid-template-columns:1fr}.grin{order:2}}
-@media(max-width:600px){.layout .grid{grid-template-columns:1fr}}
-
-.punbox{border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:3px;
-padding:.8rem .9rem .7rem;margin:3px 3px 1.5rem;text-align:center}
-.punbox.solo{max-width:420px;margin:1.5rem auto 0}
-.punbox h2{margin:0;font:italic 700 1.35rem/1.1 Georgia,"Times New Roman",serif}
-.pun-tag{margin:.25rem 0 .6rem;padding-bottom:.5rem;border-bottom:1px solid var(--hair);
-font:700 10px/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-.pun-text{margin:0;min-height:8.2em;display:flex;align-items:center;justify-content:center;
-font:1rem/1.35 Georgia,"Times New Roman",serif;transition:opacity .4s}
-.punbox.solo .pun-text{min-height:4.5em}
-.punbox button{margin:.5rem 0 .3rem;padding:.3rem .8rem;border:1px solid var(--ink);
-background:transparent;color:var(--ink);font:700 10px/1.4 system-ui,sans-serif;
-letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
-.punbox button:hover{background:var(--ink);color:var(--paper)}
-.pun-credit{margin:0;font:10px/1.4 system-ui,sans-serif;color:var(--soft)}
-.pun-credit a{color:inherit}
+.prose{max-width:680px;margin:2rem auto}.prose a{color:var(--accent)}
+footer{border-top:3px double var(--ink);margin-top:1rem;padding:1rem 0 2rem;text-align:center;
+font:13px/1.5 system-ui,sans-serif;color:var(--soft)}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.side{order:2}}
+@media(max-width:600px){.grid,.card.lead{grid-template-columns:1fr}.card.lead{gap:0}}
 </style></head><body><div class="wrap">
 <header class="masthead"><h1><a href="index.html">Smiling Times</a></h1>
 <p class="tagline">Good news from around the world</p>
 <div class="dateline"><span>Wednesday, 02 December 2026</span>
 <nav><a href="index.html">Front page</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
-<span>Updated 09:47 UTC</span></div></header>
+<span>Updated 10:10 UTC</span></div></header>
 <div class="langbar" translate="no"><label for="lang">Language</label>
 <select id="lang" onchange="setLanguage(this.value)">
 <option value="" selected disabled>Choose…</option>
@@ -102,22 +110,37 @@ function setLanguage(code) {
 <main><div class="prose"><h2>About Smiling Times</h2>
 <p>Smiling Times collects good and hopeful news from public RSS feeds and links to the original articles.</p>
 <h3>What is included</h3>
-<p>Peace agreements, kindness, health and science progress, discoveries, nature and wildlife,
-clean energy, culture, sport, and other stories that are not bad news.</p>
+<p>Technology, peace agreements, kindness, health and science progress, discoveries, nature and
+wildlife, clean energy, culture, sport, and light-hearted stories that raise a smile. Ordinary, neutral news, such as a product launch, is shown only from the technology, light-hearted and dedicated good-news sources. From general news sites, a story needs a clearly positive side.</p>
 <h3>What is left out</h3>
-<p>Stories whose headline is about violence, death, disasters, war, crime or economic hardship,
-unless they report peace or a clearly hopeful development. Articles that are certain to need
-payment or an account are also left out.</p>
-<h3>How it works</h3>
-<p>A program checks the feeds every hour and screens each headline and summary with English and
-Swedish word lists. Articles with a clear paywall are dropped; when access is uncertain the story
-is still shown. A few mixed cases wait for a human editor. The region shown is the publisher's
-region. Summaries are short excerpts from the publisher's own feed and are not AI-generated.</p>
-<h3>Translation</h3><p>Stories in other languages are machine-translated to English by MyMemory and labelled, with the original headline shown. The language menu opens the page through Google Translate. Machine translation makes mistakes; the original article is the reliable version.</p><h3>Photos</h3>
+<p>Stories mainly about violence, death, disasters, war, crime, political conflict or economic
+hardship. Articles that are certain to need payment or an account are also left out.</p>
+<h3>How stories are chosen</h3>
+<p>A program checks the feeds every hour. An AI model (openai/gpt-4o-mini) reads each headline and feed summary and judges whether the story is positive, neutral, mixed or negative. It also suggests the topic, picks the stories for The Daily Grin and writes the short "why this story is here" note. Stories chosen this way are marked "AI-assisted selection". If the AI service is unavailable, English and Swedish word lists are used instead. Articles with a clear paywall are dropped; when
+access is uncertain the story is still shown. Mixed cases wait for a human editor, who can also
+remove any story. Summaries are short excerpts from the publisher's own feed.</p>
+<h3>How the front page is arranged</h3>
+<p>The front page normally leads with a recent technology story and groups the rest by topic, with Technology first and given the most
+space. Each site gets at most 6 stories on the page, so that no single publisher
+dominates, which means not every chosen story is shown. Stories are kept for 14 days.
+The region shown is the publisher's region, not necessarily where the story happened.</p>
+<h3>The Daily Grin</h3>
+<p>The side column shows up to 35 funny, cute or heart-warming stories, with at most
+3 from the same site. They come from light-hearted sources and from other
+sources when a story fits.</p>
+<h3>The PunZone</h3>
+<p>The jokes come from <a href="https://icanhazdadjoke.com/" rel="noopener noreferrer">icanhazdadjoke.com</a>
+and change every 30 seconds. They are not written or hand-picked by Smiling Times;
+they are only screened automatically for length and for words about death or violence.</p>
+<h3>Translation</h3>
+<p>Stories in other languages are machine-translated to English by MyMemory and labelled, with the
+original headline shown. The language menu opens the page through Google Translate. Machine
+translation makes mistakes; the original article is the reliable version.</p>
+<h3>Photos</h3>
 <p>Photos are the publishers' own preview images, loaded from their websites and credited to them.
 Publishers who want a photo or story removed can write to the address below.</p>
 <h3>Limitations</h3>
-<p>Automatic filtering makes mistakes, and this site is neither complete nor perfectly objective.
+<p>Automatic selection makes mistakes, and this site is neither complete nor perfectly objective.
 Facts are not independently verified; please rely on the original publisher.</p>
 <h3>Sources</h3><ul><li>Good News Network: Laughs (Global)</li><li>Sunny Skyz (Global)</li><li>InspireMore (Global)</li><li>Tank&#x27;s Good News (Global)</li><li>Upworthy (Global)</li><li>Bored Panda (Global)</li><li>Laughing Squid (Global)</li><li>UPI Odd News (Global)</li><li>Sky News Offbeat (Global)</li><li>Talent Recap (Global)</li><li>Feber (Sweden)</li><li>SweClockers (Sweden)</li><li>Ny Teknik (Sweden)</li><li>M3 (Sweden)</li><li>BBC Technology (Europe)</li><li>The Guardian Technology (Europe)</li><li>The Register (Europe)</li><li>The Next Web (Europe)</li><li>Ars Technica (North America)</li><li>TechCrunch (North America)</li><li>Engadget (North America)</li><li>The Verge (North America)</li><li>IEEE Spectrum (North America)</li><li>Electrek (North America)</li><li>Hackaday (North America)</li><li>New Atlas (Global)</li><li>Rest of World (Global)</li><li>Gadgets 360 (Asia)</li><li>TechCabal (Africa)</li><li>SVT Nyheter (Sweden)</li><li>SVT Vetenskap (Sweden)</li><li>SVT Kultur (Sweden)</li><li>Expressen (Sweden)</li><li>Aftonbladet (Sweden)</li><li>Sveriges Radio Ekot (Sweden)</li><li>Radio Sweden (Sweden)</li><li>Forskning.se (Sweden)</li><li>Sveriges Natur (Sweden)</li><li>Warp News (Sweden)</li><li>BBC News Europe (Europe)</li><li>BBC Science &amp; Environment (Europe)</li><li>The Guardian Europe (Europe)</li><li>The Guardian Science (Europe)</li><li>DW (Europe)</li><li>France 24 Europe (Europe)</li><li>Euronews (Europe)</li><li>Yle News (Europe)</li><li>RTÉ News (Europe)</li><li>ERR News (Europe)</li><li>Radio Prague International (Europe)</li><li>Notes from Poland (Europe)</li><li>DutchNews.nl (Europe)</li><li>The Brussels Times (Europe)</li><li>The Portugal News (Europe)</li><li>Positive News (Europe)</li><li>Squirrel News (Europe)</li><li>Good News from Finland (Europe)</li><li>Good News Network (Global)</li><li>Reasons to be Cheerful (Global)</li><li>The Optimist Daily (Global)</li><li>The Better India (Asia)</li><li>Not All News Is Bad (Global)</li></ul>
 <h3>Funding</h3><p>Smiling Times is a non-commercial personal project with no sponsors, just for fun and learning.</p>

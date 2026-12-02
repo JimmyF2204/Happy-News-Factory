@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **'Gnarly' storm causes flash flooding and rescues across southern California** (BBC Science & Environment, score 0.5)
+  - Mixed headline (flooding), needs a human look
+  - https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss
+- **Donald Trump Jr:s vän Kremlev fick medalj efter invasionen av Krim** (Expressen, score 0.5)
+  - Mixed headline (invasionen), needs a human look
+  - https://www.expressen.se/nyheter/varlden/donald-trump-jrs-van-kremlev-fick-medalj-efter-invasionen-av-krim/
 - **Itch.io announces indie game festival after Steam cancellation** (The Verge, score 0.5)
   - Mixed headline (cancellation), needs a human look
   - https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest

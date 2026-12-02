@@ -8,6 +8,7 @@ on:
     paths-ignore: ["docs/**", "data/**"]
 permissions:
   contents: write
+  models: read
 concurrency:
   group: update
   cancel-in-progress: false
@@ -15,16 +16,22 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python build.py
+        env:
+          AI_API_KEY: ${{ secrets.GITHUB_TOKEN }}
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
       - name: Save results
         run: |
           git config user.name "smiling-times-bot"
           git config user.email "actions@users.noreply.github.com"
           git add docs data
           git diff --cached --quiet || git commit -m "Update stories"
+          git pull --rebase origin main
           git push

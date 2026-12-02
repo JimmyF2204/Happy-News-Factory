@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Kollegan bad Vilma Andersson söka hjälp dagarna före mordet** (Aftonbladet, score 0.5)
+  - Mixed headline (mordet), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/dJlLEo/kollegan-bad-vilma-andersson-soka-hjalp-dagarna-fore-mordet?utm_medium=rss
+- **Hundreds Turn Out to Honor Army Veteran Who Died Without Relatives** (Good News Network, score 0.5)
+  - Mixed headline (died, army), needs a human look
+  - https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/
+- **Historic pond to be restored after protest** (BBC Science & Environment, score 0.5)
+  - Mixed headline (protest), needs a human look
+  - https://www.bbc.co.uk/news/articles/cm9d79484y4go?at_medium=RSS&at_campaign=rss
 - **UK restores Universal Credit online service after cyberattack** (The Next Web, score 0.5)
   - Mixed headline (cyberattack), needs a human look
   - https://thenextweb.com/news/uk-dwp-universal-credit-back-online

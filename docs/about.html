@@ -89,12 +89,24 @@ footer{border-top:3px double var(--ink);margin-top:1rem;padding:1rem 0 2rem;text
 font:13px/1.5 system-ui,sans-serif;color:var(--soft)}
 @media(max-width:900px){.layout{grid-template-columns:1fr}.side{order:2}}
 @media(max-width:600px){.grid,.card.lead{grid-template-columns:1fr}.card.lead{gap:0}}
+
+.topicbar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:center;
+gap:.35rem .4rem;padding:.6rem 0;background:var(--paper);border-bottom:1px solid var(--hair)}
+.topicbar a{padding:.25rem .65rem;border:1px solid var(--hair);text-decoration:none;white-space:nowrap;
+font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.topicbar a:hover{border-color:var(--ink)}
+.topicbar a.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.more{margin:-.4rem 0 1.4rem;text-align:right;font:700 12px/1.4 system-ui,sans-serif;
+letter-spacing:.06em;text-transform:uppercase}
+.more a{color:var(--accent);text-decoration:none}.more a:hover{text-decoration:underline}
+.card,.grin-item{scroll-margin-top:6rem}
+@media(max-width:900px){.topicbar{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto}}
 </style></head><body><div class="wrap">
 <header class="masthead"><h1><a href="index.html">Smiling Times</a></h1>
 <p class="tagline">Good news from around the world</p>
 <div class="dateline"><span>Wednesday, 02 December 2026</span>
 <nav><a href="index.html">Front page</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
-<span>Updated 10:10 UTC</span></div></header>
+<span>Updated 10:35 UTC</span></div></header>
 <div class="langbar" translate="no"><label for="lang">Language</label>
 <select id="lang" onchange="setLanguage(this.value)">
 <option value="" selected disabled>Choose…</option>
@@ -122,7 +134,7 @@ remove any story. Summaries are short excerpts from the publisher's own feed.</p
 <h3>How the front page is arranged</h3>
 <p>The front page normally leads with a recent technology story and groups the rest by topic, with Technology first and given the most
 space. Each site gets at most 6 stories on the page, so that no single publisher
-dominates, which means not every chosen story is shown. Stories are kept for 14 days.
+dominates, but choosing a topic at the top of the page shows up to 30 of its stories. Stories are kept for 14 days.
 The region shown is the publisher's region, not necessarily where the story happened.</p>
 <h3>The Daily Grin</h3>
 <p>The side column shows up to 35 funny, cute or heart-warming stories, with at most

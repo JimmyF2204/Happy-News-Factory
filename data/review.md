@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Finland's health and social sector NGOs face uncertain future as funding cuts imminent** (Yle News, score 0.5)
+  - Mixed headline (cuts), needs a human look
+  - https://yle.fi/a/74-20260171?origin=rss
 - **'Gnarly' storm causes flash flooding and rescues across southern California** (BBC Science & Environment, score 0.5)
   - Mixed headline (flooding), needs a human look
   - https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss

@@ -617,34 +617,66 @@ def render_index(published):
 
 def render_about():
     e = html.escape
-    email = e(CONFIG.get("contact_email", ""))
+    email = e(EMAIL)
     sources = "".join(f"<li>{e(s['name'])} ({e(s.get('region', 'Global'))})</li>" for s in SOURCES)
-    body = f"""<div class="prose"><h2>About Smiling Times</h2>
-<p>Smiling Times collects good and hopeful news from public RSS feeds and links to the original articles.</p>
+    if AI_KEY:
+        how = (f"An AI model ({e(AI_MODEL)}) reads each headline and feed summary and judges "
+               "whether the story is positive, neutral, mixed or negative. It also suggests the "
+               f"topic, picks the stories for {e(SMILE_TITLE)} and writes the short "
+               "\"why this story is here\" note. Stories chosen this way are marked "
+               "\"AI-assisted selection\". If the AI service is unavailable, English and Swedish "
+               "word lists are used instead.")
+    else:
+        how = ("Each headline and feed summary is screened with English and Swedish word lists, "
+               "which also choose the topic.")
+    if PUBLISH_NEUTRAL:
+        neutral = "Ordinary, neutral news is shown too, as long as it is not bad news."
+    else:
+        neutral = ("Ordinary, neutral news, such as a product launch, is shown only from the "
+                   "technology, light-hearted and dedicated good-news sources. From general news "
+                   "sites, a story needs a clearly positive side.")
+    lead = "normally leads with a recent technology story" if TECH_LEAD else "leads with the newest story"
+    engine = "DeepL, or MyMemory as a fallback," if DEEPL_KEY else "MyMemory"
+    body = f"""<div class="prose"><h2>About {e(SITE_NAME)}</h2>
+<p>{e(SITE_NAME)} collects good and hopeful news from public RSS feeds and links to the original articles.</p>
 <h3>What is included</h3>
-<p>Peace agreements, kindness, health and science progress, discoveries, nature and wildlife,
-clean energy, culture, sport, and other stories that are not bad news.</p>
+<p>Technology, peace agreements, kindness, health and science progress, discoveries, nature and
+wildlife, clean energy, culture, sport, and light-hearted stories that raise a smile. {neutral}</p>
 <h3>What is left out</h3>
-<p>Stories whose headline is about violence, death, disasters, war, crime or economic hardship,
-unless they report peace or a clearly hopeful development. Articles that are certain to need
-payment or an account are also left out.</p>
-<h3>How it works</h3>
-<p>A program checks the feeds every hour and screens each headline and summary with English and
-Swedish word lists. Articles with a clear paywall are dropped; when access is uncertain the story
-is still shown. A few mixed cases wait for a human editor. The region shown is the publisher's
-region. Summaries are short excerpts from the publisher's own feed and are not AI-generated.</p>
+<p>Stories mainly about violence, death, disasters, war, crime, political conflict or economic
+hardship. Articles that are certain to need payment or an account are also left out.</p>
+<h3>How stories are chosen</h3>
+<p>A program checks the feeds every hour. {how} Articles with a clear paywall are dropped; when
+access is uncertain the story is still shown. Mixed cases wait for a human editor, who can also
+remove any story. Summaries are short excerpts from the publisher's own feed.</p>
+<h3>How the front page is arranged</h3>
+<p>The front page {lead} and groups the rest by topic, with Technology first and given the most
+space. Each site gets at most {PER_SOURCE} stories on the page, so that no single publisher
+dominates, which means not every chosen story is shown. Stories are kept for {KEEP_DAYS} days.
+The region shown is the publisher's region, not necessarily where the story happened.</p>
+<h3>{e(SMILE_TITLE)}</h3>
+<p>The side column shows up to {SMILE_MAX} funny, cute or heart-warming stories, with at most
+{SMILE_PER_SOURCE} from the same site. They come from light-hearted sources and from other
+sources when a story fits.</p>
+<h3>{e(PUN_TITLE)}</h3>
+<p>The jokes come from <a href="https://icanhazdadjoke.com/" rel="noopener noreferrer">icanhazdadjoke.com</a>
+and change every {int(PUN_SECONDS)} seconds. They are not written or hand-picked by {e(SITE_NAME)};
+they are only screened automatically for length and for words about death or violence.</p>
+<h3>Translation</h3>
+<p>Stories in other languages are machine-translated to English by {engine} and labelled, with the
+original headline shown. The language menu opens the page through Google Translate. Machine
+translation makes mistakes; the original article is the reliable version.</p>
 <h3>Photos</h3>
 <p>Photos are the publishers' own preview images, loaded from their websites and credited to them.
 Publishers who want a photo or story removed can write to the address below.</p>
 <h3>Limitations</h3>
-<p>Automatic filtering makes mistakes, and this site is neither complete nor perfectly objective.
+<p>Automatic selection makes mistakes, and this site is neither complete nor perfectly objective.
 Facts are not independently verified; please rely on the original publisher.</p>
 <h3>Sources</h3><ul>{sources}</ul>
 <h3>Funding</h3><p>{e(CONFIG.get("funding_note", ""))}</p>
 <h3>Corrections and contact</h3>
 <p>Spotted a problem or want something removed? Write to <a href="mailto:{email}">{email}</a>.</p></div>"""
-    return page("About Smiling Times", body)
-
+    return page(f"About {SITE_NAME}", body, filename="about.html")
 
 def render_rss(published):
     e = html.escape

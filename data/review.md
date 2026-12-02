@@ -10,12 +10,18 @@ To reject one or remove a published story, add its link to `block`.
 - **Donald Trump Jr:s vän Kremlev fick medalj efter invasionen av Krim** (Expressen, score 0.5)
   - Mixed headline (invasionen), needs a human look
   - https://www.expressen.se/nyheter/varlden/donald-trump-jrs-van-kremlev-fick-medalj-efter-invasionen-av-krim/
+- **Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine** (BBC News Europe, score 0.5)
+  - Mixed headline (crisis, fears, strikes), needs a human look
+  - https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss
 - **Itch.io announces indie game festival after Steam cancellation** (The Verge, score 0.5)
   - Mixed headline (cancellation), needs a human look
   - https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest
 - **FBI launches Countershift to help firms fight faster AI cyberattacks** (The Next Web, score 0.5)
   - Mixed headline (cyberattacks), needs a human look
   - https://thenextweb.com/news/fbi-countershift-campaign-ai-cyberattacks
+- **The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial** (The Guardian Technology, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down
 - **77 Failed Translations From Japanese To English That Folks Can’t Stop Laughing At** (Bored Panda, score 0.5)
   - Mixed headline (failed), needs a human look
   - https://www.boredpanda.com/funny-japanese-translations-pics/

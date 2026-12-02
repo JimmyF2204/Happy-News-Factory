@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Baptist crisis car battles freezing weather to save homeless, asks public to call for help** (Euronews, score 0.5)
+  - Mixed headline (crisis), needs a human look
+  - https://www.euronews.com/2026/12/02/baptist-crisis-car-battles-freezing-weather-to-save-homeless-asks-public-to-call-for-help
+- **New York wins court order blocking Kalshi for users under 21** (Engadget, score 0.5)
+  - Mixed headline (court), needs a human look
+  - https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/
 - **Hollywood Actress, 54, Joins Scandalous Subscription Platform Amid Financial Struggles And Health Issues** (Bored Panda, score 0.5)
   - Mixed headline (scandalous), needs a human look
   - https://www.boredpanda.com/nicole-eggert-turns-to-subscription-site-financial-struggles/

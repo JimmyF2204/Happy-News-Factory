@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Hollywood Actress, 54, Joins Scandalous Subscription Platform Amid Financial Struggles And Health Issues** (Bored Panda, score 0.5)
+  - Mixed headline (scandalous), needs a human look
+  - https://www.boredpanda.com/nicole-eggert-turns-to-subscription-site-financial-struggles/
+- **Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress** (The Verge, score 0.5)
+  - Mixed headline (crash), needs a human look
+  - https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress
 - **Kollegan bad Vilma Andersson söka hjälp dagarna före mordet** (Aftonbladet, score 0.5)
   - Mixed headline (mordet), needs a human look
   - https://www.aftonbladet.se/nyheter/a/dJlLEo/kollegan-bad-vilma-andersson-soka-hjalp-dagarna-fore-mordet?utm_medium=rss

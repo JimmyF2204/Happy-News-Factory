@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **UK restores Universal Credit online service after cyberattack** (The Next Web, score 0.5)
+  - Mixed headline (cyberattack), needs a human look
+  - https://thenextweb.com/news/uk-dwp-universal-credit-back-online
 - **Finland's health and social sector NGOs face uncertain future as funding cuts imminent** (Yle News, score 0.5)
   - Mixed headline (cuts), needs a human look
   - https://yle.fi/a/74-20260171?origin=rss

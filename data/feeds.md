@@ -2,15 +2,10 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
-- **The Register**: no entries found (SAXParseException) (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **SVT Nyheter**: HTTP 403 (https://www.svt.se/nyheter/rss.xml)
-- **SVT Vetenskap**: HTTP 403 (https://www.svt.se/nyheter/vetenskap/rss.xml)
-- **SVT Kultur**: HTTP 403 (https://www.svt.se/kultur/rss.xml)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
+- **ERR News**: HTTP 403 (https://news.err.ee/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
@@ -22,19 +17,19 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 13
-- Bored Panda: 27
+- Bored Panda: 33
 - Laughing Squid: 21
 - UPI Odd News: 25
 - Sky News Offbeat: 0
 - Talent Recap: 11
-- Feber: 42
-- SweClockers: 26
+- Feber: 44
+- SweClockers: 27
 - Ny Teknik: 0
-- M3: 17
+- M3: 18
 - BBC Technology: 7
 - The Guardian Technology: 9
-- The Register: 29
-- The Next Web: 27
+- The Register: 31
+- The Next Web: 28
 - Ars Technica: 0
 - TechCrunch: 33
 - Engadget: 26
@@ -42,33 +37,33 @@
 - IEEE Spectrum: 7
 - Electrek: 35
 - Hackaday: 9
-- New Atlas: 20
+- New Atlas: 21
 - Rest of World: 3
 - Gadgets 360: 0
 - TechCabal: 12
-- SVT Nyheter: 3
+- SVT Nyheter: 5
 - SVT Vetenskap: 1
 - SVT Kultur: 3
 - Expressen: 0
-- Aftonbladet: 6
+- Aftonbladet: 7
 - Sveriges Radio Ekot: 0
 - Radio Sweden: 4
 - Forskning.se: 0
 - Sveriges Natur: 1
 - Warp News: 0
-- BBC News Europe: 2
+- BBC News Europe: 3
 - BBC Science & Environment: 5
 - The Guardian Europe: 4
-- The Guardian Science: 3
+- The Guardian Science: 4
 - DW: 3
 - France 24 Europe: 2
-- Euronews: 4
+- Euronews: 5
 - Yle News: 5
-- RTÉ News: 4
+- RTÉ News: 8
 - ERR News: 8
-- Radio Prague International: 5
+- Radio Prague International: 6
 - Notes from Poland: 0
-- DutchNews.nl: 2
+- DutchNews.nl: 3
 - The Brussels Times: 0
 - The Portugal News: 9
 - Positive News: 0
@@ -77,5 +72,5 @@
 - Good News Network: 40
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 10
-- The Better India: 29
+- The Better India: 31
 - Not All News Is Bad: 11

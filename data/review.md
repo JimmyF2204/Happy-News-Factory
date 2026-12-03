@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **‘American Idol’ Alums to Compete on ‘Celebrity Family Feud’** (Talent Recap, score 0.5)
+  - Mixed headline (feud), needs a human look
+  - https://talentrecap.com/american-idol-alums-compete-celebrity-family-feud/
+- **EU accuses Meta of failing to protect users of its sites from scam ads** (The Guardian Technology, score 0.5)
+  - Mixed headline (accuses, failing, scam), needs a human look
+  - https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads
+- **Schiermonnikoog residents angry over nature protection plan** (DutchNews.nl, score 0.5)
+  - Mixed headline (angry), needs a human look
+  - https://www.dutchnews.nl/2026/12/schiermonnikoog-residents-angry-over-nature-protection-plan/
 - **Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women along for the joyride** (The Guardian Technology, score 0.5)
   - Mixed headline (theft), needs a human look
   - https://www.theguardian.com/games/2026/dec/03/grand-theft-auto-vi-has-divided-the-american-right-but-not-on-reactionary-sexual-politics

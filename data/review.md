@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Mackenzie Shirilla Is Reportedly Living Like A Queen In Prison Thanks To Netflix Fans, Fellow Inmate Says: “She Definitely Doesn’t Have Remorse”** (Bored Panda, score 0.5)
+  - Mixed headline (prison), needs a human look
+  - https://www.boredpanda.com/mackenzie-shirilla-prison-life-netflix-fans-remorse/
+- **Etiopiens kontroversielle ledare kan få mer makt** (Aftonbladet, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.aftonbladet.se/nyheter/a/9BOXXr/etiopiens-kontroversielle-ledare-kan-fa-mer-makt?utm_medium=rss
 - **Performance expert’s ‘small table’ exercise can save you from fearing other people’s opinions** (Upworthy, score 0.5)
   - Mixed headline (fearing), needs a human look
   - https://www.upworthy.com/performance-experts-small-table-exercise-can-save-you-from-fearing-other-peoples-opinions/

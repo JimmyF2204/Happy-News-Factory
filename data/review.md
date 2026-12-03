@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women along for the joyride** (The Guardian Technology, score 0.5)
+  - Mixed headline (theft), needs a human look
+  - https://www.theguardian.com/games/2026/dec/03/grand-theft-auto-vi-has-divided-the-american-right-but-not-on-reactionary-sexual-politics
+- **UK social security system restores Universal Credit, but cyberattack recovery drags on** (The Register, score 0.5)
+  - Mixed headline (cyberattack), needs a human look
+  - https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203
 - **Genombrott i 44 år gamla utredningen i Florida** (Expressen, score 0.5)
   - Mixed headline (utredningen), needs a human look
   - https://www.expressen.se/nyheter/varlden/genombrott-i-44-ar-gamla-utredningen-i-florida/

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Performance expert’s ‘small table’ exercise can save you from fearing other people’s opinions** (Upworthy, score 0.5)
+  - Mixed headline (fearing), needs a human look
+  - https://www.upworthy.com/performance-experts-small-table-exercise-can-save-you-from-fearing-other-peoples-opinions/
 - **S-veteranen hyllar avgående utrikesministern** (Aftonbladet, score 0.5)
   - Mixed headline (avgående), needs a human look
   - https://www.aftonbladet.se/nyheter/a/nLAV8o/s-veteranen-hyllar-avgaende-utrikesministern?utm_medium=rss

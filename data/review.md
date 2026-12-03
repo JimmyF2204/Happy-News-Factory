@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **S-veteranen hyllar avgående utrikesministern** (Aftonbladet, score 0.5)
+  - Mixed headline (avgående), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/nLAV8o/s-veteranen-hyllar-avgaende-utrikesministern?utm_medium=rss
 - **‘American Idol’ Alums to Compete on ‘Celebrity Family Feud’** (Talent Recap, score 0.5)
   - Mixed headline (feud), needs a human look
   - https://talentrecap.com/american-idol-alums-compete-celebrity-family-feud/

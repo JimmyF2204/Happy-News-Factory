@@ -2,6 +2,7 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
@@ -17,28 +18,28 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 13
-- Bored Panda: 33
+- Bored Panda: 37
 - Laughing Squid: 21
 - UPI Odd News: 25
 - Sky News Offbeat: 0
 - Talent Recap: 11
-- Feber: 44
-- SweClockers: 27
+- Feber: 51
+- SweClockers: 28
 - Ny Teknik: 0
-- M3: 18
+- M3: 19
 - BBC Technology: 7
-- The Guardian Technology: 9
-- The Register: 31
-- The Next Web: 28
+- The Guardian Technology: 11
+- The Register: 35
+- The Next Web: 32
 - Ars Technica: 0
-- TechCrunch: 33
-- Engadget: 26
+- TechCrunch: 34
+- Engadget: 28
 - The Verge: 4
 - IEEE Spectrum: 7
-- Electrek: 35
-- Hackaday: 9
-- New Atlas: 21
-- Rest of World: 3
+- Electrek: 36
+- Hackaday: 10
+- New Atlas: 22
+- Rest of World: 2
 - Gadgets 360: 0
 - TechCabal: 12
 - SVT Nyheter: 5
@@ -46,7 +47,7 @@
 - SVT Kultur: 3
 - Expressen: 0
 - Aftonbladet: 7
-- Sveriges Radio Ekot: 0
+- Sveriges Radio Ekot: 1
 - Radio Sweden: 4
 - Forskning.se: 0
 - Sveriges Natur: 1
@@ -55,11 +56,11 @@
 - BBC Science & Environment: 5
 - The Guardian Europe: 4
 - The Guardian Science: 4
-- DW: 3
+- DW: 5
 - France 24 Europe: 2
 - Euronews: 5
 - Yle News: 5
-- RTÉ News: 8
+- RTÉ News: 9
 - ERR News: 8
 - Radio Prague International: 6
 - Notes from Poland: 0
@@ -72,5 +73,5 @@
 - Good News Network: 40
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 10
-- The Better India: 31
+- The Better India: 32
 - Not All News Is Bad: 11

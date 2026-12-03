@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Genombrott i 44 år gamla utredningen i Florida** (Expressen, score 0.5)
+  - Mixed headline (utredningen), needs a human look
+  - https://www.expressen.se/nyheter/varlden/genombrott-i-44-ar-gamla-utredningen-i-florida/
+- **Crackdown on freelance working has not improved job security** (DutchNews.nl, score 0.5)
+  - Mixed headline (crackdown), needs a human look
+  - https://www.dutchnews.nl/2026/12/crackdown-on-freelance-working-has-not-improved-job-security/
 - **Stora efterfrågan har skapat brist på vaccin hos företagshälsan** (SVT Nyheter, score 0.5)
   - Mixed headline (brist), needs a human look
   - https://www.svt.se/nyheter/lokalt/smaland/stora-efterfragan-har-skapat-brist-pa-vaccin-hos-foretagshalsan

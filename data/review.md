@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Gardaí recover stolen data following credit union breach** (RTÉ News, score 0.5)
+  - Mixed headline (breach, stolen), needs a human look
+  - https://www.rte.ie/news/2026/1204/1601740-credit-union-data/
+- **Man dömd för mord inspirerat av tv-serie** (Aftonbladet, score 0.5)
+  - Mixed headline (mord, dömd), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/qOAXLg/man-domd-for-mord-inspirerat-av-tv-serie?utm_medium=rss
 - **Two people and dog rescued from fast moving floodwaters in Arizona** (BBC Science & Environment, score 0.5)
   - Mixed headline (floodwaters), needs a human look
   - https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss

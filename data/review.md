@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **At least 60 Narva residents need home help after Russian border closure** (ERR News, score 0.5)
+  - Mixed headline (closure), needs a human look
+  - https://news.err.ee/1610214271/at-least-60-narva-residents-need-home-help-after-russian-border-closure
+- **The survivor who still can't go home 100 days after Nepal flood** (BBC Science & Environment, score 0.5)
+  - Mixed headline (flood), needs a human look
+  - https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss
 - **More needed to protect customers from fraud - report** (RTÉ News, score 0.5)
   - Mixed headline (fraud), needs a human look
   - https://www.rte.ie/news/business/2026/1204/1601640-fraud-central-bank/

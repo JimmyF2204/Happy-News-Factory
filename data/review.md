@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Robot dogs and drones win DARPA's disaster triage challenge** (Ars Technica, score 0.5)
+  - Mixed headline (disaster), needs a human look
+  - https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/
 - **Gardaí recover stolen data following credit union breach** (RTÉ News, score 0.5)
   - Mixed headline (breach, stolen), needs a human look
   - https://www.rte.ie/news/2026/1204/1601740-credit-union-data/

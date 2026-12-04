@@ -2,6 +2,7 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
@@ -21,13 +22,13 @@
 - UPI Odd News: 31
 - Sky News Offbeat: 0
 - Talent Recap: 12
-- Feber: 67
+- Feber: 68
 - SweClockers: 32
 - Ny Teknik: 0
 - M3: 20
 - BBC Technology: 9
 - The Guardian Technology: 14
-- The Register: 50
+- The Register: 51
 - The Next Web: 49
 - Ars Technica: 0
 - TechCrunch: 52
@@ -58,7 +59,7 @@
 - France 24 Europe: 2
 - Euronews: 5
 - Yle News: 6
-- RTÉ News: 10
+- RTÉ News: 11
 - ERR News: 10
 - Radio Prague International: 9
 - Notes from Poland: 0

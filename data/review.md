@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Two people and dog rescued from fast moving floodwaters in Arizona** (BBC Science & Environment, score 0.5)
+  - Mixed headline (floodwaters), needs a human look
+  - https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss
 - **Accreditation lapse damages TUD graduates' job prospects** (RTÉ News, score 0.5)
   - Mixed headline (damages), needs a human look
   - https://www.rte.ie/news/primetime/2026/1204/1601707-accreditation-lapse-damages-tud-graduates-job-prospects/

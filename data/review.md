@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **'I can't go home', Nepal flood survivor recalls** (BBC Science & Environment, score 0.5)
+  - Mixed headline (flood, recalls), needs a human look
+  - https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss
+- **Estonian-born man sentenced to life in Russia after fighting for Ukraine** (ERR News, score 0.5)
+  - Mixed headline (sentenced), needs a human look
+  - https://news.err.ee/1610215633/estonian-born-man-sentenced-to-life-in-russia-after-fighting-for-ukraine
 - **Influencer Hit With Instant Karma After Dangerous Social Media Stunt In LA River Resulted In 100-Person Helicopter Rescue: “Absolute Moron”** (Bored Panda, score 0.5)
   - Mixed headline (dangerous), needs a human look
   - https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/

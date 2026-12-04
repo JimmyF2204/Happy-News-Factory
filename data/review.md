@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Paramount sued for allegedly failing to protect employees from a data breach** (Engadget, score 0.5)
+  - Mixed headline (allegedly, breach, failing, sued), needs a human look
+  - https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/
 - **US Supreme Court won't halt Fort Hood shooter's execution** (RTÉ News, score 0.5)
   - Mixed headline (execution, shooter, court), needs a human look
   - https://www.rte.ie/news/us/2026/1204/1601761-us-execution/

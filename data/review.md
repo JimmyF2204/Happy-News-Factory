@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Accreditation lapse damages TUD graduates' job prospects** (RTÉ News, score 0.5)
+  - Mixed headline (damages), needs a human look
+  - https://www.rte.ie/news/primetime/2026/1204/1601707-accreditation-lapse-damages-tud-graduates-job-prospects/
+- **Shiamuslimsk ledare samlar folkmassor i Bagdad** (Aftonbladet, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.aftonbladet.se/nyheter/a/Qrmqa4/shiamuslimsk-ledare-samlar-folkmassor-i-bagdad?utm_medium=rss
+- **Minister: Estonia would help close Baltic Sea if Russia attacked EU, NATO** (ERR News, score 0.5)
+  - Mixed headline (attacked), needs a human look
+  - https://news.err.ee/1610215852/minister-estonia-would-help-close-baltic-sea-if-russia-attacked-eu-nato
 - **'I can't go home', Nepal flood survivor recalls** (BBC Science & Environment, score 0.5)
   - Mixed headline (flood, recalls), needs a human look
   - https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Influencer Hit With Instant Karma After Dangerous Social Media Stunt In LA River Resulted In 100-Person Helicopter Rescue: “Absolute Moron”** (Bored Panda, score 0.5)
+  - Mixed headline (dangerous), needs a human look
+  - https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/
 - **At least 60 Narva residents need home help after Russian border closure** (ERR News, score 0.5)
   - Mixed headline (closure), needs a human look
   - https://news.err.ee/1610214271/at-least-60-narva-residents-need-home-help-after-russian-border-closure

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **More needed to protect customers from fraud - report** (RTÉ News, score 0.5)
+  - Mixed headline (fraud), needs a human look
+  - https://www.rte.ie/news/business/2026/1204/1601640-fraud-central-bank/
 - **Mackenzie Shirilla Is Reportedly Living Like A Queen In Prison Thanks To Netflix Fans, Fellow Inmate Says: “She Definitely Doesn’t Have Remorse”** (Bored Panda, score 0.5)
   - Mixed headline (prison), needs a human look
   - https://www.boredpanda.com/mackenzie-shirilla-prison-life-netflix-fans-remorse/

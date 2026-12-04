@@ -2,8 +2,10 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
@@ -25,16 +27,16 @@
 - SweClockers: 31
 - Ny Teknik: 0
 - M3: 19
-- BBC Technology: 8
+- BBC Technology: 9
 - The Guardian Technology: 14
-- The Register: 47
+- The Register: 48
 - The Next Web: 49
 - Ars Technica: 0
-- TechCrunch: 51
+- TechCrunch: 52
 - Engadget: 36
 - The Verge: 8
 - IEEE Spectrum: 7
-- Electrek: 46
+- Electrek: 47
 - Hackaday: 13
 - New Atlas: 26
 - Rest of World: 2
@@ -54,7 +56,7 @@
 - BBC Science & Environment: 5
 - The Guardian Europe: 6
 - The Guardian Science: 4
-- DW: 6
+- DW: 7
 - France 24 Europe: 2
 - Euronews: 5
 - Yle News: 6

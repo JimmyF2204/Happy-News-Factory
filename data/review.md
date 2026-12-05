@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Germany news: Wadephul urges Pakistan, China to help end Ukraine war** (DW, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf
 - **The ousting of Spain’s socialists must alert the left in France and Italy to lessons of success and failure | Steve Bloomfield** (The Guardian Europe, score 0.5)
   - Mixed headline (failure), needs a human look
   - https://www.theguardian.com/commentisfree/2026/dec/05/spain-socialists-france-italy-progressives-pedro-sanchez

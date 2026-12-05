@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Europe pushes for Ukraine peace talks as Russia fuels new controversy** (France 24 Europe, score 0.5)
+  - Peace news with negative words (controversy)
+  - https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy
 - **‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US** (The Guardian Technology, score 0.5)
   - Mixed headline (fail, scandals), needs a human look
   - https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences

@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Lula: Glad att Trump och Netanyahu förlorade** (Aftonbladet, score 0.5)
+  - Mixed headline (förlorade), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/wdeXWP/lula-glad-att-trump-och-netanyahu-forlorade?utm_medium=rss
+- **Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours** (The Guardian Europe, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours
 - **Paramount sued for allegedly failing to protect employees from a data breach** (Engadget, score 0.5)
   - Mixed headline (allegedly, breach, failing, sued), needs a human look
   - https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/

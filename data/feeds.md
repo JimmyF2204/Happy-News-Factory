@@ -2,9 +2,9 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
@@ -36,7 +36,7 @@
 - The Verge: 11
 - IEEE Spectrum: 7
 - Electrek: 54
-- Hackaday: 22
+- Hackaday: 23
 - New Atlas: 35
 - Rest of World: 3
 - Gadgets 360: 0
@@ -52,12 +52,12 @@
 - Sveriges Natur: 1
 - Warp News: 0
 - BBC News Europe: 3
-- BBC Science & Environment: 6
+- BBC Science & Environment: 7
 - The Guardian Europe: 7
 - The Guardian Science: 4
 - DW: 13
 - France 24 Europe: 2
-- Euronews: 7
+- Euronews: 8
 - Yle News: 6
 - RTÉ News: 16
 - ERR News: 15

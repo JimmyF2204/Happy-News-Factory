@@ -2,10 +2,9 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **TechCabal**: could not be read (TimeoutError) (https://techcabal.com/feed/)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
@@ -33,16 +32,16 @@
 - The Next Web: 67
 - Ars Technica: 0
 - TechCrunch: 65
-- Engadget: 70
+- Engadget: 73
 - The Verge: 13
 - IEEE Spectrum: 8
-- Electrek: 57
-- Hackaday: 25
+- Electrek: 58
+- Hackaday: 26
 - New Atlas: 37
 - Rest of World: 3
 - Gadgets 360: 0
 - TechCabal: 18
-- SVT Nyheter: 10
+- SVT Nyheter: 11
 - SVT Vetenskap: 1
 - SVT Kultur: 3
 - Expressen: 3

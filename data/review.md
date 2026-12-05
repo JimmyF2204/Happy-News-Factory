@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Alleged Macron-Burnham call: What is Moscow trying to achieve?** (France 24 Europe, score 0.5)
+  - Mixed headline (alleged), needs a human look
+  - https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve
+- **Baltic states and France agree to boost cooperation against hybrid threats** (ERR News, score 0.5)
+  - Mixed headline (threats), needs a human look
+  - https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats
 - **More than 100 Estonian-born men killed fighting for Russia in Ukraine** (ERR News, score 0.5)
   - Mixed headline (killed), needs a human look
   - https://news.err.ee/1610216533/more-than-100-estonian-born-men-killed-fighting-for-russia-in-ukraine

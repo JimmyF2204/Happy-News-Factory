@@ -4,8 +4,8 @@
 
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
+- **ERR News**: HTTP 403 (https://news.err.ee/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
@@ -16,8 +16,8 @@
 - Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 34
-- Bored Panda: 77
+- Upworthy: 38
+- Bored Panda: 79
 - Laughing Squid: 27
 - UPI Odd News: 34
 - Sky News Offbeat: 0
@@ -35,7 +35,7 @@
 - Engadget: 42
 - The Verge: 11
 - IEEE Spectrum: 7
-- Electrek: 53
+- Electrek: 54
 - Hackaday: 18
 - New Atlas: 31
 - Rest of World: 3
@@ -59,7 +59,7 @@
 - France 24 Europe: 2
 - Euronews: 6
 - Yle News: 6
-- RTÉ News: 13
+- RTÉ News: 14
 - ERR News: 15
 - Radio Prague International: 10
 - Notes from Poland: 0

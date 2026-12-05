@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **OpenAI and Anthropic say their discovery prompted US encryption warning** (BBC Technology, score 0.5)
+  - Mixed headline (warning), needs a human look
+  - https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss
+- **US official: China tested a new kind of space weapon nobody else has** (Ars Technica, score 0.5)
+  - Mixed headline (weapon), needs a human look
+  - https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/
 - **Alleged Macron-Burnham call: What is Moscow trying to achieve?** (France 24 Europe, score 0.5)
   - Mixed headline (alleged), needs a human look
   - https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve

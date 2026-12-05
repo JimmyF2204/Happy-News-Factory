@@ -2,22 +2,22 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **TechCabal**: could not be read (TimeoutError) (https://techcabal.com/feed/)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
-- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
-- Good News Network: Laughs: 1
+- Good News Network: Laughs: 2
 - Sunny Skyz: 9
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 38
+- Upworthy: 42
 - Bored Panda: 88
 - Laughing Squid: 28
 - UPI Odd News: 34
@@ -33,7 +33,7 @@
 - The Next Web: 67
 - Ars Technica: 0
 - TechCrunch: 65
-- Engadget: 68
+- Engadget: 70
 - The Verge: 13
 - IEEE Spectrum: 8
 - Electrek: 57

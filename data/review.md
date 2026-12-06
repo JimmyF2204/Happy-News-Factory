@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Rescuers saved a baby walrus from certain death. Here’s why they can’t return him to the wild** (Upworthy, score 0.5)
+  - Mixed headline (death), needs a human look
+  - https://www.upworthy.com/rescuers-saved-a-baby-walrus-from-certain-death-heres-why-they-cant-return-him-to-the-wild/
 - **Government considering banning kratom sales, health minister says** (Radio Prague International, score 0.5)
   - Mixed headline (banning), needs a human look
   - https://english.radio.cz/government-considering-banning-kratom-sales-health-minister-says-8904528

@@ -2,8 +2,11 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **TechCabal**: could not be read (TimeoutError) (https://techcabal.com/feed/)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
@@ -27,7 +30,7 @@
 - M3: 24
 - BBC Technology: 13
 - The Guardian Technology: 20
-- The Register: 64
+- The Register: 65
 - The Next Web: 67
 - Ars Technica: 0
 - TechCrunch: 65
@@ -43,7 +46,7 @@
 - SVT Nyheter: 11
 - SVT Vetenskap: 1
 - SVT Kultur: 3
-- Expressen: 3
+- Expressen: 4
 - Aftonbladet: 16
 - Sveriges Radio Ekot: 6
 - Radio Sweden: 4
@@ -58,7 +61,7 @@
 - France 24 Europe: 3
 - Euronews: 10
 - Yle News: 6
-- RTÉ News: 20
+- RTÉ News: 21
 - ERR News: 16
 - Radio Prague International: 10
 - Notes from Poland: 0

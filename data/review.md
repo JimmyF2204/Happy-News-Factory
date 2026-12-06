@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Steam's canceled Next Fest leaves indie developers scrambling to survive** (Ars Technica, score 0.5)
+  - Mixed headline (canceled), needs a human look
+  - https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/
 - **Serbiens förre ledare uppmanar till bojkott av presidentvalet** (Sveriges Radio Ekot, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.sverigesradio.se/artikel/9356899

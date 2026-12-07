@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **The Beatles gave Ringo a little help on a song. The last note was the part he feared.** (Upworthy, score 0.5)
+  - Mixed headline (feared), needs a human look
+  - https://www.upworthy.com/the-beatles-gave-ringo-a-little-help-on-a-song-the-last-note-was-the-part-he-feared/
+- **Buschs ord om intrånget: ”Lyckades få ut honom”** (Expressen, score 0.5)
+  - Mixed headline (intrånget), needs a human look
+  - https://www.expressen.se/nyheter/politik/buschs-ord-om-intranget--lyckades-fa-ut-honom/
 - **Unga har mindre sex – larmet om lyckan** (Aftonbladet, score 0.5)
   - Mixed headline (larmet), needs a human look
   - https://www.aftonbladet.se/nyheter/a/8P6oLr/micael-dahlen-lyckoprofessor-om-att-unga-har-sex-senare-uppenbar-risk?utm_medium=rss

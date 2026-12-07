@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Historisk utbyggnad av svenska fängelser – ska byggas mitt i bostadsområdet** (SVT Nyheter, score 0.5)
+  - Mixed headline (fängelser), needs a human look
+  - https://www.svt.se/nyheter/lokalt/smaland/historisk-utbyggnad-av-svenska-fangelser-ska-byggas-mitt-i-bostadsomradet
 - **Sipri: Rekordår för världens vapenjättar** (Aftonbladet, score 0.5)
   - Mixed headline (vapenjättar), needs a human look
   - https://www.aftonbladet.se/nyheter/a/0vKJG0/sipri-rekordar-for-varldens-vapenjattar?utm_medium=rss

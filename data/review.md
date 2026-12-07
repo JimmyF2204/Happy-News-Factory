@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Feyenoord slump to sixth with defeat at Willem II, PSV win late** (DutchNews.nl, score 0.5)
+  - Mixed headline (slump), needs a human look
+  - https://www.dutchnews.nl/2026/12/feyenoord-slump-to-sixth-with-defeat-at-willem-ii-psv-stride-on/
+- **Court support service demand up as volunteers sought** (RTÉ News, score 0.5)
+  - Mixed headline (court), needs a human look
+  - https://www.rte.ie/news/2026/1207/1601912-victim-support-courts/
 - **Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon** (Euronews, score 0.5)
   - Mixed headline (epidemics, fears, outbreak), needs a human look
   - https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon

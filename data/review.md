@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Smugglade kokain till Malmö – hjälpte polisen** (Aftonbladet, score 0.5)
+  - Mixed headline (smugglade), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/dJl81O/smugglade-kokain-till-malmo-hjalpte-polisen?utm_medium=rss
 - **The Beatles gave Ringo a little help on a song. The last note was the part he feared.** (Upworthy, score 0.5)
   - Mixed headline (feared), needs a human look
   - https://www.upworthy.com/the-beatles-gave-ringo-a-little-help-on-a-song-the-last-note-was-the-part-he-feared/

@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon** (Euronews, score 0.5)
+  - Mixed headline (epidemics, fears, outbreak), needs a human look
+  - https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon
+- **80 Wild Wedding Fails That Definitely Didn’t Make The Highlight Reel** (Bored Panda, score 0.5)
+  - Mixed headline (fails), needs a human look
+  - https://www.boredpanda.com/embarrassing-wedding-moments/
+- **‘No one is helping them’: parents fear for children’s future as French school protests continue** (The Guardian Europe, score 0.5)
+  - Mixed headline (fear, protests), needs a human look
+  - https://www.theguardian.com/world/2026/dec/07/parents-fear-children-future-french-school-protests
 - **Historisk utbyggnad av svenska fängelser – ska byggas mitt i bostadsområdet** (SVT Nyheter, score 0.5)
   - Mixed headline (fängelser), needs a human look
   - https://www.svt.se/nyheter/lokalt/smaland/historisk-utbyggnad-av-svenska-fangelser-ska-byggas-mitt-i-bostadsomradet

@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **40 Darkly Funny Comics By ‘War And Peas’ That Take Unexpected Turns (New Pics)** (Bored Panda, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.boredpanda.com/dark-funny-comics-unexpected-twists-war-and-peas-part-12/
+- **LG Energy Solution restarts seven US battery plants after cyberattack** (The Next Web, score 0.5)
+  - Mixed headline (cyberattack), needs a human look
+  - https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart
 - **Feyenoord slump to sixth with defeat at Willem II, PSV win late** (DutchNews.nl, score 0.5)
   - Mixed headline (slump), needs a human look
   - https://www.dutchnews.nl/2026/12/feyenoord-slump-to-sixth-with-defeat-at-willem-ii-psv-stride-on/

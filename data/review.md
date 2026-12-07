@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine: Facial prostheses help soldiers and civilians rebuild their lives** (Euronews, score 0.5)
+  - Mixed headline (soldiers), needs a human look
+  - https://www.euronews.com/video/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives
 - **40 Darkly Funny Comics By ‘War And Peas’ That Take Unexpected Turns (New Pics)** (Bored Panda, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.boredpanda.com/dark-funny-comics-unexpected-twists-war-and-peas-part-12/

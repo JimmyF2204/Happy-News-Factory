@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Pro Pickleball Player Loses His Backside Anatomy But Finds Love In The Process** (Bored Panda, score 0.5)
+  - Mixed headline (loses), needs a human look
+  - https://www.boredpanda.com/pro-pickleball-player-finds-love-after-trauma/
+- **The Guardian view on Le Pen’s meeting with Meloni: another wake-up call for Brussels | Editorial** (The Guardian Europe, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.theguardian.com/commentisfree/2026/dec/07/the-guardian-view-on-le-pens-meeting-with-meloni-another-wake-up-call-for-brussels
 - **Smugglade kokain till Malmö – hjälpte polisen** (Aftonbladet, score 0.5)
   - Mixed headline (smugglade), needs a human look
   - https://www.aftonbladet.se/nyheter/a/dJl81O/smugglade-kokain-till-malmo-hjalpte-polisen?utm_medium=rss

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Unga har mindre sex – larmet om lyckan** (Aftonbladet, score 0.5)
+  - Mixed headline (larmet), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/8P6oLr/micael-dahlen-lyckoprofessor-om-att-unga-har-sex-senare-uppenbar-risk?utm_medium=rss
 - **Ukraine: Facial prostheses help soldiers and civilians rebuild their lives** (Euronews, score 0.5)
   - Mixed headline (soldiers), needs a human look
   - https://www.euronews.com/video/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives

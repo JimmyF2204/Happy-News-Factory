@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers** (TechCrunch, score 0.5)
+  - Mixed headline (dangers), needs a human look
+  - https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
 - **Protests in Magdeburg as AfD's Siegmund wins Saxony-Anhalt state premiership** (France 24 Europe, score 0.5)
   - Mixed headline (protests), needs a human look
   - https://www.france24.com/en/protests-in-magdeburg-as-afd-s-siegmund-wins-saxony-anhalt-state-premiership

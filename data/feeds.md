@@ -2,7 +2,6 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
@@ -17,19 +16,19 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 67
-- Bored Panda: 135
+- Bored Panda: 136
 - Laughing Squid: 31
 - UPI Odd News: 32
 - Sky News Offbeat: 0
 - Talent Recap: 18
-- Feber: 136
+- Feber: 139
 - SweClockers: 44
 - Ny Teknik: 0
-- M3: 29
+- M3: 30
 - BBC Technology: 18
 - The Guardian Technology: 21
 - The Register: 78
-- The Next Web: 108
+- The Next Web: 110
 - Ars Technica: 0
 - TechCrunch: 81
 - Engadget: 153
@@ -37,13 +36,13 @@
 - IEEE Spectrum: 9
 - Electrek: 73
 - Hackaday: 42
-- New Atlas: 49
+- New Atlas: 50
 - Rest of World: 3
 - Gadgets 360: 0
-- TechCabal: 24
+- TechCabal: 25
 - SVT Nyheter: 12
 - SVT Vetenskap: 1
-- SVT Kultur: 3
+- SVT Kultur: 4
 - Expressen: 7
 - Aftonbladet: 20
 - Sveriges Radio Ekot: 8
@@ -60,17 +59,17 @@
 - Euronews: 13
 - Yle News: 8
 - RTÉ News: 32
-- ERR News: 17
+- ERR News: 18
 - Radio Prague International: 13
 - Notes from Poland: 1
 - DutchNews.nl: 5
 - The Brussels Times: 0
-- The Portugal News: 28
+- The Portugal News: 29
 - Positive News: 0
 - Squirrel News: 5
 - Good News from Finland: 0
 - Good News Network: 50
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 16
-- The Better India: 55
+- The Better India: 56
 - Not All News Is Bad: 13

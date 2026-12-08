@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **After Pisa slump — Stressed Swedish students to get maths help via TikTok** (Radio Sweden, score 0.5)
+  - Mixed headline (slump), needs a human look
+  - https://www.sverigesradio.se/artikel/9358188
+- **Review: Swedish healthcare services misjudge suicide risks** (Radio Sweden, score 0.5)
+  - Mixed headline (suicide), needs a human look
+  - https://www.sverigesradio.se/artikel/9358185
+- **President Donald Trump memo gives agencies 12 months to boost cyber threat sharing** (The Next Web, score 0.5)
+  - Mixed headline (threat), needs a human look
+  - https://thenextweb.com/news/trump-safe-harbor-cyber-memo
 - **The hidden and deadly obstacle to Syria's recovery** (Euronews, score 0.5)
   - Mixed headline (deadly), needs a human look
   - https://www.euronews.com/2026/12/08/the-hidden-and-deadly-obstacle-to-syrias-recovery

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **The hidden and deadly obstacle to Syria's recovery** (Euronews, score 0.5)
+  - Mixed headline (deadly), needs a human look
+  - https://www.euronews.com/2026/12/08/the-hidden-and-deadly-obstacle-to-syrias-recovery
 - **Pro Pickleball Player Loses His Backside Anatomy But Finds Love In The Process** (Bored Panda, score 0.5)
   - Mixed headline (loses), needs a human look
   - https://www.boredpanda.com/pro-pickleball-player-finds-love-after-trauma/

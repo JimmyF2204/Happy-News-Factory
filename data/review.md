@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Protests in Magdeburg as AfD's Siegmund wins Saxony-Anhalt state premiership** (France 24 Europe, score 0.5)
+  - Mixed headline (protests), needs a human look
+  - https://www.france24.com/en/protests-in-magdeburg-as-afd-s-siegmund-wins-saxony-anhalt-state-premiership
 - **Ulrich Siegmund: new far-right German state leader’s smiling image masks extremist agenda** (The Guardian Europe, score 0.5)
   - Mixed headline (extremist), needs a human look
   - https://www.theguardian.com/world/2026/dec/08/ulrich-siegmund-far-right-german-state-leader-afd-masks-extremist-agenda

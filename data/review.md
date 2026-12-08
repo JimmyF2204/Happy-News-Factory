@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ulrich Siegmund: new far-right German state leader’s smiling image masks extremist agenda** (The Guardian Europe, score 0.5)
+  - Mixed headline (extremist), needs a human look
+  - https://www.theguardian.com/world/2026/dec/08/ulrich-siegmund-far-right-german-state-leader-afd-masks-extremist-agenda
+- **Herd of bison freed from swampy prison after heroic rescue mission in Poland** (The Guardian Europe, score 0.5)
+  - Mixed headline (prison), needs a human look
+  - https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland
 - **Czechia on the brink of flu epidemic, health institute warns** (Radio Prague International, score 0.5)
   - Mixed headline (epidemic, warns), needs a human look
   - https://english.radio.cz/czechia-brink-flu-epidemic-health-institute-warns-8904698

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Czechia on the brink of flu epidemic, health institute warns** (Radio Prague International, score 0.5)
+  - Mixed headline (epidemic, warns), needs a human look
+  - https://english.radio.cz/czechia-brink-flu-epidemic-health-institute-warns-8904698
 - **After Pisa slump — Stressed Swedish students to get maths help via TikTok** (Radio Sweden, score 0.5)
   - Mixed headline (slump), needs a human look
   - https://www.sverigesradio.se/artikel/9358188

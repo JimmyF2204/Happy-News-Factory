@@ -4,9 +4,18 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **White House does not want Ukraine to win war, suggests Zelenskyy – Europe live** (The Guardian Europe, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates
 - **68 Medical DIY Disasters That Made Doctors Wonder What People Were Thinking** (Bored Panda, score 0.5)
   - Mixed headline (disasters), needs a human look
   - https://www.boredpanda.com/bizarre-home-remedies-doctors-stories/
+- **Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself** (The Guardian Technology, score 0.5)
+  - Mixed headline (attacks, hacked), needs a human look
+  - https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost
+- **Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine** (BBC News Europe, score 0.5)
+  - Mixed headline (killed, attack), needs a human look
+  - https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss
 - **Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers** (TechCrunch, score 0.5)
   - Mixed headline (dangers), needs a human look
   - https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/

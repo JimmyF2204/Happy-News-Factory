@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Rekordmånga cyberattacker mot Australien: Kopplas till AI** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (cyberattacker), needs a human look
+  - https://www.sverigesradio.se/artikel/9358956
 - **White House does not want Ukraine to win war, suggests Zelenskyy – Europe live** (The Guardian Europe, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **‘I can’t believe you fell for that’: how to protect a vulnerable loved one from scams** (The Guardian Technology, score 0.5)
+  - Mixed headline (scams), needs a human look
+  - https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams
 - **Rekordmånga cyberattacker mot Australien: Kopplas till AI** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (cyberattacker), needs a human look
   - https://www.sverigesradio.se/artikel/9358956

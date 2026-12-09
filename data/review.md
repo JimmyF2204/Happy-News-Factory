@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Woolworths has no timeline to restore online shopping after new cyberattack** (The Next Web, score 0.5)
+  - Mixed headline (cyberattack), needs a human look
+  - https://thenextweb.com/news/woolworths-cyberattack-online-shopping-offline-no-timeline
+- **The Guardian view on Germany’s far-right breakthrough: a broken firewall is a political gamechanger | Editorial** (The Guardian Europe, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.theguardian.com/commentisfree/2026/dec/09/the-guardian-view-on-germany-far-right-breakthrough-a-broken-firewall-is-a-political-gamechanger
 - **Squirrels blamed for stealing Christmas lights from Alberta festival** (UPI Odd News, score 0.5)
   - Mixed headline (blamed), needs a human look
   - https://www.upi.com/Odd_News/2026/12/09/canada-Airdrie-alberta-squirrels-christmas-lights/6211796839210/

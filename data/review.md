@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **68 Medical DIY Disasters That Made Doctors Wonder What People Were Thinking** (Bored Panda, score 0.5)
+  - Mixed headline (disasters), needs a human look
+  - https://www.boredpanda.com/bizarre-home-remedies-doctors-stories/
 - **Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers** (TechCrunch, score 0.5)
   - Mixed headline (dangers), needs a human look
   - https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Squirrels blamed for stealing Christmas lights from Alberta festival** (UPI Odd News, score 0.5)
+  - Mixed headline (blamed), needs a human look
+  - https://www.upi.com/Odd_News/2026/12/09/canada-Airdrie-alberta-squirrels-christmas-lights/6211796839210/
 - **‘I can’t believe you fell for that’: how to protect a vulnerable loved one from scams** (The Guardian Technology, score 0.5)
   - Mixed headline (scams), needs a human look
   - https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams

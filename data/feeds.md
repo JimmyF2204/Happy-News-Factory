@@ -4,10 +4,15 @@
 
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **SVT Nyheter**: HTTP 403 (https://www.svt.se/nyheter/rss.xml)
+- **SVT Vetenskap**: HTTP 403 (https://www.svt.se/nyheter/vetenskap/rss.xml)
+- **SVT Kultur**: HTTP 403 (https://www.svt.se/kultur/rss.xml)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -15,7 +20,7 @@
 - Sunny Skyz: 9
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 84
+- Upworthy: 88
 - Bored Panda: 170
 - Laughing Squid: 36
 - UPI Odd News: 35
@@ -30,13 +35,13 @@
 - The Register: 105
 - The Next Web: 153
 - Ars Technica: 0
-- TechCrunch: 108
+- TechCrunch: 113
 - Engadget: 187
 - The Verge: 23
 - IEEE Spectrum: 9
-- Electrek: 93
-- Hackaday: 56
-- New Atlas: 59
+- Electrek: 95
+- Hackaday: 57
+- New Atlas: 60
 - Rest of World: 2
 - Gadgets 360: 0
 - TechCabal: 33

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Three lions have the most beautiful reaction to a man singing a Guns N’ Roses song to them** (Upworthy, score 0.5)
+  - Mixed headline (guns), needs a human look
+  - https://www.upworthy.com/lions-reaction-listen-to-guns-n-roses-ex1/
 - **Woolworths has no timeline to restore online shopping after new cyberattack** (The Next Web, score 0.5)
   - Mixed headline (cyberattack), needs a human look
   - https://thenextweb.com/news/woolworths-cyberattack-online-shopping-offline-no-timeline

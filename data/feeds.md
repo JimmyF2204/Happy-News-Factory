@@ -7,12 +7,10 @@
 - **SVT Nyheter**: HTTP 403 (https://www.svt.se/nyheter/rss.xml)
 - **SVT Vetenskap**: HTTP 403 (https://www.svt.se/nyheter/vetenskap/rss.xml)
 - **SVT Kultur**: HTTP 403 (https://www.svt.se/kultur/rss.xml)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
-- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -20,27 +18,27 @@
 - Sunny Skyz: 9
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 88
+- Upworthy: 89
 - Bored Panda: 170
 - Laughing Squid: 36
 - UPI Odd News: 35
 - Sky News Offbeat: 0
-- Talent Recap: 21
+- Talent Recap: 22
 - Feber: 205
 - SweClockers: 53
 - Ny Teknik: 0
 - M3: 37
 - BBC Technology: 19
-- The Guardian Technology: 31
+- The Guardian Technology: 32
 - The Register: 105
 - The Next Web: 153
 - Ars Technica: 0
 - TechCrunch: 113
-- Engadget: 187
+- Engadget: 188
 - The Verge: 23
 - IEEE Spectrum: 9
-- Electrek: 95
-- Hackaday: 57
+- Electrek: 96
+- Hackaday: 58
 - New Atlas: 60
 - Rest of World: 2
 - Gadgets 360: 0
@@ -48,7 +46,7 @@
 - SVT Nyheter: 14
 - SVT Vetenskap: 1
 - SVT Kultur: 6
-- Expressen: 16
+- Expressen: 17
 - Aftonbladet: 27
 - Sveriges Radio Ekot: 13
 - Radio Sweden: 5
@@ -73,7 +71,7 @@
 - Positive News: 0
 - Squirrel News: 5
 - Good News from Finland: 0
-- Good News Network: 47
+- Good News Network: 50
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 15
 - The Better India: 65

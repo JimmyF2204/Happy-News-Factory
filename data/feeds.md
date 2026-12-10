@@ -2,9 +2,11 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
+- **ERR News**: HTTP 403 (https://news.err.ee/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
@@ -12,41 +14,41 @@
 ## Published stories per feed
 
 - Good News Network: Laughs: 2
-- Sunny Skyz: 9
+- Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 92
-- Bored Panda: 184
+- Bored Panda: 187
 - Laughing Squid: 36
 - UPI Odd News: 35
 - Sky News Offbeat: 1
 - Talent Recap: 22
-- Feber: 216
-- SweClockers: 55
+- Feber: 222
+- SweClockers: 57
 - Ny Teknik: 0
 - M3: 40
 - BBC Technology: 21
 - The Guardian Technology: 32
-- The Register: 108
-- The Next Web: 159
+- The Register: 110
+- The Next Web: 164
 - Ars Technica: 0
-- TechCrunch: 114
-- Engadget: 188
+- TechCrunch: 118
+- Engadget: 189
 - The Verge: 23
 - IEEE Spectrum: 9
-- Electrek: 96
+- Electrek: 98
 - Hackaday: 61
 - New Atlas: 63
 - Rest of World: 3
 - Gadgets 360: 0
-- TechCabal: 34
+- TechCabal: 35
 - SVT Nyheter: 16
 - SVT Vetenskap: 1
 - SVT Kultur: 6
 - Expressen: 18
-- Aftonbladet: 30
+- Aftonbladet: 31
 - Sveriges Radio Ekot: 13
-- Radio Sweden: 5
+- Radio Sweden: 6
 - Forskning.se: 1
 - Sveriges Natur: 0
 - Warp News: 0
@@ -56,7 +58,7 @@
 - The Guardian Science: 9
 - DW: 22
 - France 24 Europe: 7
-- Euronews: 17
+- Euronews: 18
 - Yle News: 9
 - RTÉ News: 40
 - ERR News: 25
@@ -68,8 +70,8 @@
 - Positive News: 0
 - Squirrel News: 5
 - Good News from Finland: 0
-- Good News Network: 48
+- Good News Network: 46
 - Reasons to be Cheerful: 8
 - The Optimist Daily: 17
-- The Better India: 69
+- The Better India: 70
 - Not All News Is Bad: 12

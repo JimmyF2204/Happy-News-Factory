@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Billionaire Heiress Nicky Hilton’s Former Nanny Hilariously Trolls Her Over Lobster Salad Scandal** (Bored Panda, score 0.5)
+  - Mixed headline (scandal), needs a human look
+  - https://www.boredpanda.com/nicky-hilton-former-nanny-bethenny-frankel-trolls-lobster-salad-scandal/
+- **Health minister threatens cuts to immigrant-focused and LGBTQ+ organisations** (Yle News, score 0.5)
+  - Mixed headline (cuts, threatens), needs a human look
+  - https://yle.fi/a/74-20261681?origin=rss
+- **Trump honours Israeli passenger who helped stop cockpit attack on Flydubai plane** (Euronews, score 0.5)
+  - Mixed headline (attack), needs a human look
+  - https://www.euronews.com/2026/12/10/trump-honours-israeli-passenger-who-helped-stop-cockpit-attack-on-flydubai-plane
 - **I look at the changes in my face and I wonder: has time done this, or four winters of war? | Diana Berg** (The Guardian Europe, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.theguardian.com/commentisfree/2026/dec/10/i-look-at-the-changes-in-my-face-and-i-wonder-has-time-done-this-or-four-winters-of-war

@@ -2,14 +2,14 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
-- **ERR News**: HTTP 403 (https://news.err.ee/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -18,10 +18,10 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 92
-- Bored Panda: 170
+- Bored Panda: 175
 - Laughing Squid: 36
 - UPI Odd News: 35
-- Sky News Offbeat: 0
+- Sky News Offbeat: 1
 - Talent Recap: 22
 - Feber: 205
 - SweClockers: 53
@@ -42,11 +42,11 @@
 - Rest of World: 2
 - Gadgets 360: 0
 - TechCabal: 33
-- SVT Nyheter: 14
+- SVT Nyheter: 15
 - SVT Vetenskap: 1
 - SVT Kultur: 6
 - Expressen: 17
-- Aftonbladet: 27
+- Aftonbladet: 28
 - Sveriges Radio Ekot: 13
 - Radio Sweden: 5
 - Forskning.se: 1

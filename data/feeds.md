@@ -15,61 +15,61 @@
 - Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 108
-- Bored Panda: 208
+- Upworthy: 109
+- Bored Panda: 213
 - Laughing Squid: 36
 - UPI Odd News: 39
 - Sky News Offbeat: 1
 - Talent Recap: 23
-- Feber: 254
-- SweClockers: 61
+- Feber: 263
+- SweClockers: 59
 - Ny Teknik: 0
-- M3: 37
+- M3: 39
 - BBC Technology: 22
 - The Guardian Technology: 38
-- The Register: 120
-- The Next Web: 194
+- The Register: 121
+- The Next Web: 199
 - Ars Technica: 0
 - TechCrunch: 130
-- Engadget: 203
-- The Verge: 27
-- IEEE Spectrum: 9
+- Engadget: 205
+- The Verge: 29
+- IEEE Spectrum: 8
 - Electrek: 110
-- Hackaday: 70
+- Hackaday: 71
 - New Atlas: 71
 - Rest of World: 3
 - Gadgets 360: 0
 - TechCabal: 39
-- SVT Nyheter: 18
+- SVT Nyheter: 19
 - SVT Vetenskap: 1
 - SVT Kultur: 6
 - Expressen: 21
-- Aftonbladet: 33
+- Aftonbladet: 32
 - Sveriges Radio Ekot: 16
 - Radio Sweden: 6
 - Forskning.se: 1
 - Sveriges Natur: 0
 - Warp News: 0
-- BBC News Europe: 3
+- BBC News Europe: 4
 - BBC Science & Environment: 10
 - The Guardian Europe: 22
-- The Guardian Science: 10
-- DW: 23
+- The Guardian Science: 11
+- DW: 24
 - France 24 Europe: 7
 - Euronews: 25
 - Yle News: 8
 - RTÉ News: 46
-- ERR News: 26
+- ERR News: 27
 - Radio Prague International: 18
 - Notes from Poland: 3
 - DutchNews.nl: 7
 - The Brussels Times: 0
 - The Portugal News: 40
 - Positive News: 0
-- Squirrel News: 5
+- Squirrel News: 6
 - Good News from Finland: 0
 - Good News Network: 51
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 19
-- The Better India: 75
+- The Better India: 76
 - Not All News Is Bad: 12

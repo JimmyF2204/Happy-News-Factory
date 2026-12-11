@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Live: French FM calls on China to help avoid Ukraine war escalation** (France 24 Europe, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation
 - **Auschwitz survivor Ginette Kolinka dies aged 101** (BBC News Europe, score 0.5)
   - Mixed headline (dies), needs a human look
   - https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss

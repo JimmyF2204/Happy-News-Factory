@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Man acquitted of murder of his friend in Dublin in 2022** (RTÉ News, score 0.5)
+  - Mixed headline (murder), needs a human look
+  - https://www.rte.ie/news/courts/2026/1211/1602635-murder-acquitted/
 - **Oil price falls to lowest since August on US-Iran war peace hopes** (BBC Technology, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss

@@ -2,11 +2,10 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **TechCabal**: could not be read (TimeoutError) (https://techcabal.com/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
-- **France 24 Europe**: HTTP 403 (https://www.france24.com/en/europe/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
@@ -18,18 +17,18 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 108
-- Bored Panda: 204
+- Bored Panda: 205
 - Laughing Squid: 35
 - UPI Odd News: 39
 - Sky News Offbeat: 1
 - Talent Recap: 23
-- Feber: 238
-- SweClockers: 61
+- Feber: 244
+- SweClockers: 60
 - Ny Teknik: 0
-- M3: 40
+- M3: 38
 - BBC Technology: 22
 - The Guardian Technology: 34
-- The Register: 116
+- The Register: 118
 - The Next Web: 185
 - Ars Technica: 0
 - TechCrunch: 130
@@ -37,8 +36,8 @@
 - The Verge: 27
 - IEEE Spectrum: 9
 - Electrek: 107
-- Hackaday: 68
-- New Atlas: 68
+- Hackaday: 69
+- New Atlas: 69
 - Rest of World: 3
 - Gadgets 360: 0
 - TechCabal: 36
@@ -53,14 +52,14 @@
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 3
-- BBC Science & Environment: 9
-- The Guardian Europe: 21
-- The Guardian Science: 9
+- BBC Science & Environment: 10
+- The Guardian Europe: 22
+- The Guardian Science: 10
 - DW: 22
 - France 24 Europe: 7
-- Euronews: 22
+- Euronews: 23
 - Yle News: 9
-- RTÉ News: 44
+- RTÉ News: 45
 - ERR News: 26
 - Radio Prague International: 18
 - Notes from Poland: 3
@@ -71,7 +70,7 @@
 - Squirrel News: 5
 - Good News from Finland: 0
 - Good News Network: 50
-- Reasons to be Cheerful: 8
+- Reasons to be Cheerful: 9
 - The Optimist Daily: 19
 - The Better India: 73
 - Not All News Is Bad: 12

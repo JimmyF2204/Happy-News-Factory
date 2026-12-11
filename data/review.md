@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **The Guardian view on extending human embryo research: consensus is unlikely, but there is a way forward | Editorial** (The Guardian Science, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-extending-human-embryo-research-consensus-is-unlikely-but-there-is-a-way-forward
+- **SVT slutar sända Guldbaggegalan – ”En följd av SVT:s besparingar”** (SVT Kultur, score 0.5)
+  - Mixed headline (besparingar), needs a human look
+  - https://www.svt.se/kultur/svt-slutar-sanda-guldbaggegalan-en-foljd-av-svts-besparingar
 - **Man acquitted of murder of his friend in Dublin in 2022** (RTÉ News, score 0.5)
   - Mixed headline (murder), needs a human look
   - https://www.rte.ie/news/courts/2026/1211/1602635-murder-acquitted/
@@ -13,6 +19,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Frank West gör comeback i Dead Rising Wreckoning** (Feber, score 0.5)
   - Mixed headline (dead), needs a human look
   - https://feber.se/spel/frank-west-gor-comeback-i-dead-rising-wreckoning/500721/?utm_source=rss&utm_medium=feed
+- **Council of Europe urges Portugal to improve anti-corruption measures** (The Portugal News, score 0.5)
+  - Mixed headline (corruption), needs a human look
+  - https://www.theportugalnews.com/news/2026-12-11/council-of-europe-urges-portugal-to-improve-anti-corruption-measures/1129359
 - **“What Do You Mean You’re Not Paying For This?”: Cake Decorator Shares The Wedding-Day Dispute That Left A Bride Furious** (Bored Panda, score 0.5)
   - Mixed headline (dispute, furious), needs a human look
   - https://www.boredpanda.com/cake-decorator-manila-bride-refuses-pay-wedding-cake-calls-security/

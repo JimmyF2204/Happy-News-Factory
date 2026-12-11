@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Kinesisk robot hoppas kunna ersätta soldater** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (soldater), needs a human look
+  - https://www.sverigesradio.se/artikel/9360557
 - **Live: French FM calls on China to help avoid Ukraine war escalation** (France 24 Europe, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation

@@ -2,10 +2,11 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
+- **France 24 Europe**: HTTP 403 (https://www.france24.com/en/europe/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
@@ -17,35 +18,35 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 108
-- Bored Panda: 201
+- Bored Panda: 204
 - Laughing Squid: 35
 - UPI Odd News: 39
 - Sky News Offbeat: 1
 - Talent Recap: 23
-- Feber: 235
+- Feber: 238
 - SweClockers: 61
 - Ny Teknik: 0
-- M3: 41
+- M3: 40
 - BBC Technology: 22
 - The Guardian Technology: 34
-- The Register: 115
-- The Next Web: 184
+- The Register: 116
+- The Next Web: 185
 - Ars Technica: 0
-- TechCrunch: 129
+- TechCrunch: 130
 - Engadget: 201
 - The Verge: 27
 - IEEE Spectrum: 9
 - Electrek: 107
-- Hackaday: 67
+- Hackaday: 68
 - New Atlas: 68
 - Rest of World: 3
 - Gadgets 360: 0
-- TechCabal: 35
+- TechCabal: 36
 - SVT Nyheter: 16
 - SVT Vetenskap: 1
 - SVT Kultur: 6
 - Expressen: 21
-- Aftonbladet: 31
+- Aftonbladet: 32
 - Sveriges Radio Ekot: 15
 - Radio Sweden: 6
 - Forskning.se: 1
@@ -57,9 +58,9 @@
 - The Guardian Science: 9
 - DW: 22
 - France 24 Europe: 7
-- Euronews: 20
+- Euronews: 22
 - Yle News: 9
-- RTÉ News: 43
+- RTÉ News: 44
 - ERR News: 26
 - Radio Prague International: 18
 - Notes from Poland: 3
@@ -70,7 +71,7 @@
 - Squirrel News: 5
 - Good News from Finland: 0
 - Good News Network: 50
-- Reasons to be Cheerful: 9
+- Reasons to be Cheerful: 8
 - The Optimist Daily: 19
-- The Better India: 72
+- The Better India: 73
 - Not All News Is Bad: 12

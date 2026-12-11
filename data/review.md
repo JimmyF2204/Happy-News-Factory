@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Oil price falls to lowest since August on US-Iran war peace hopes** (BBC Technology, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss
+- **Frank West gör comeback i Dead Rising Wreckoning** (Feber, score 0.5)
+  - Mixed headline (dead), needs a human look
+  - https://feber.se/spel/frank-west-gor-comeback-i-dead-rising-wreckoning/500721/?utm_source=rss&utm_medium=feed
 - **“What Do You Mean You’re Not Paying For This?”: Cake Decorator Shares The Wedding-Day Dispute That Left A Bride Furious** (Bored Panda, score 0.5)
   - Mixed headline (dispute, furious), needs a human look
   - https://www.boredpanda.com/cake-decorator-manila-bride-refuses-pay-wedding-cake-calls-security/

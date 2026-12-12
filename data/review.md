@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call** (The Guardian Europe, score 0.5)
+  - Peace news with negative words (prisoner, war)
+  - https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call
+- **59 Times People Received Such Pathetic Scam Messages, They Just Had To Laugh (New Pics)** (Bored Panda, score 0.5)
+  - Mixed headline (scam), needs a human look
+  - https://www.boredpanda.com/scam-texts-messages/
 - **The Guardian view on extending human embryo research: consensus is unlikely, but there is a way forward | Editorial** (The Guardian Science, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-extending-human-embryo-research-consensus-is-unlikely-but-there-is-a-way-forward

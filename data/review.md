@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Genombrottet – kan lösa mordgåtan efter 35 år** (Expressen, score 0.5)
+  - Mixed headline (mordgåtan), needs a human look
+  - https://www.expressen.se/nyheter/varlden/genombrottet-kan-losa-mordgatan-efter-35-ar/
 - **These settings can help stop your smart TV from spying on you** (Engadget, score 0.5)
   - Mixed headline (spying), needs a human look
   - https://www.engadget.com/2337944/settings-stop-smart-tv-spying-guide/

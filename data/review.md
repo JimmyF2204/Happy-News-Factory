@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Trumps attack: Putin vill ha fred mer än Zelenskyj** (Aftonbladet, score 0.5)
+  - Mixed headline (attack), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/Lony5V/trumps-attack-putin-vill-ha-fred-mer-an-zelenskyj?utm_medium=rss
+- **Israel to reopen Dublin embassy two years on from closure** (RTÉ News, score 0.5)
+  - Mixed headline (closure), needs a human look
+  - https://www.rte.ie/news/ireland/2026/1213/1602750-israel-dublin-embassy/
 - **Hård debatt om BBC:s framtid i Storbritannien** (Sveriges Radio Ekot, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.sverigesradio.se/artikel/9361621

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Hård debatt om BBC:s framtid i Storbritannien** (Sveriges Radio Ekot, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.sverigesradio.se/artikel/9361621
 - **NHL: Czech goaltender Dobeš helps Montreal end losing streak** (Radio Prague International, score 0.5)
   - Mixed headline (losing), needs a human look
   - https://english.radio.cz/nhl-czech-goaltender-dobes-helps-montreal-end-losing-streak-8905104

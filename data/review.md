@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Serbia: Volunteer vets care for dogs rescued after deadly factory blasts** (Euronews, score 0.5)
+  - Mixed headline (deadly, blasts), needs a human look
+  - https://www.euronews.com/video/2026/12/13/serbia-volunteer-vets-care-for-dogs-rescued-after-deadly-factory-blasts
 - **Trumps attack: Putin vill ha fred mer än Zelenskyj** (Aftonbladet, score 0.5)
   - Mixed headline (attack), needs a human look
   - https://www.aftonbladet.se/nyheter/a/Lony5V/trumps-attack-putin-vill-ha-fred-mer-an-zelenskyj?utm_medium=rss

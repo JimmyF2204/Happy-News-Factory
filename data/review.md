@@ -4,12 +4,18 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **NHL: Czech goaltender Dobeš helps Montreal end losing streak** (Radio Prague International, score 0.5)
+  - Mixed headline (losing), needs a human look
+  - https://english.radio.cz/nhl-czech-goaltender-dobes-helps-montreal-end-losing-streak-8905104
 - **Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’** (The Guardian Technology, score 0.5)
   - Mixed headline (attacks), needs a human look
   - https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant
 - **Two dead, three critical after Sydney music festival** (RTÉ News, score 0.5)
   - Mixed headline (dead), needs a human look
   - https://www.rte.ie/news/world/2026/1213/1602732-australia-festival-deaths/
+- **Volunteers give mattresses and food to those displaced by Serbian blast** (BBC News Europe, score 0.5)
+  - Mixed headline (blast), needs a human look
+  - https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss
 - **Pennsylvania Man Accused Of Exposing Himself To Women Goes Viral Because Of His Unfortunately Fitting Name** (Bored Panda, score 0.5)
   - Mixed headline (accused), needs a human look
   - https://www.boredpanda.com/pennsylvania-man-accused-expose-self-women-viral-name/

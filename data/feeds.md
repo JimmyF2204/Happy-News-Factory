@@ -2,14 +2,13 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
-- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -19,33 +18,33 @@
 - Tank's Good News: 0
 - Upworthy: 117
 - Bored Panda: 244
-- Laughing Squid: 35
+- Laughing Squid: 36
 - UPI Odd News: 42
 - Sky News Offbeat: 1
 - Talent Recap: 23
-- Feber: 287
+- Feber: 288
 - SweClockers: 58
 - Ny Teknik: 0
-- M3: 41
+- M3: 40
 - BBC Technology: 22
 - The Guardian Technology: 40
 - The Register: 128
 - The Next Web: 215
 - Ars Technica: 0
-- TechCrunch: 140
-- Engadget: 264
-- The Verge: 35
+- TechCrunch: 142
+- Engadget: 273
+- The Verge: 36
 - IEEE Spectrum: 8
 - Electrek: 120
 - Hackaday: 84
-- New Atlas: 80
+- New Atlas: 79
 - Rest of World: 3
 - Gadgets 360: 0
 - TechCabal: 41
 - SVT Nyheter: 20
 - SVT Vetenskap: 1
 - SVT Kultur: 6
-- Expressen: 25
+- Expressen: 26
 - Aftonbladet: 36
 - Sveriges Radio Ekot: 19
 - Radio Sweden: 6
@@ -58,11 +57,11 @@
 - The Guardian Science: 11
 - DW: 25
 - France 24 Europe: 8
-- Euronews: 27
+- Euronews: 28
 - Yle News: 7
-- RTÉ News: 55
+- RTÉ News: 56
 - ERR News: 27
-- Radio Prague International: 20
+- Radio Prague International: 21
 - Notes from Poland: 3
 - DutchNews.nl: 7
 - The Brussels Times: 0
@@ -70,8 +69,8 @@
 - Positive News: 0
 - Squirrel News: 6
 - Good News from Finland: 0
-- Good News Network: 57
+- Good News Network: 56
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 20
-- The Better India: 80
+- The Better India: 79
 - Not All News Is Bad: 11

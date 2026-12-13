@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’** (The Guardian Technology, score 0.5)
+  - Mixed headline (attacks), needs a human look
+  - https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant
 - **Two dead, three critical after Sydney music festival** (RTÉ News, score 0.5)
   - Mixed headline (dead), needs a human look
   - https://www.rte.ie/news/world/2026/1213/1602732-australia-festival-deaths/
@@ -397,6 +400,3 @@ To reject one or remove a published story, add its link to `block`.
 - **The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial** (The Guardian Science, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live
-- **Beach Boys-sångaren Mike Love är död** (SVT Kultur, score 0.5)
-  - Mixed headline (död), needs a human look
-  - https://www.svt.se/kultur/beach-boys-sangaren-mike-love-ar-dod

@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Kritiken mot regeringens elbeslut: ”Hjälper inte”** (Expressen, score 0.5)
+  - Mixed headline (kritiken), needs a human look
+  - https://www.expressen.se/ekonomi/kritiken-mot-regeringens-elbeslut-hjalper-inte/
+- **Christmas tree recovered after theft from Co Down village** (RTÉ News, score 0.5)
+  - Mixed headline (theft), needs a human look
+  - https://www.rte.ie/news/2026/1214/1602827-down-christmas-tree-recovered/
+- **Kodak revives microfilm that hackers can't touch – and can last 500 years** (New Atlas, score 0.5)
+  - Mixed headline (hackers), needs a human look
+  - https://newatlas.com/technology/kodak-microfilm-genus-archival-storage/
 - **Germany news: Merz calls on Xi to help end Ukraine conflict** (DW, score 0.5)
   - Mixed headline (conflict), needs a human look
   - https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf

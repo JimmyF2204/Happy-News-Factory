@@ -4,6 +4,18 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Trolls exploit Xbox moderation to get players suspended over GTA VI achievement** (Ars Technica, score 0.5)
+  - Mixed headline (exploit), needs a human look
+  - https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/
+- **Rescuers race to reach more than 50 workers feared trapped after India mine blast** (Euronews, score 0.5)
+  - Mixed headline (blast, feared), needs a human look
+  - https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast
+- **Lyckad polisjakt i Piteå efter brott i Finland – tre gripna** (SVT Nyheter, score 0.5)
+  - Mixed headline (brott), needs a human look
+  - https://www.svt.se/nyheter/lokalt/norrbotten/lyckad-polisjakt-i-pitea-efter-brott-i-finland-tre-gripna
+- **China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions** (Euronews, score 0.5)
+  - Mixed headline (kills, earthquake), needs a human look
+  - https://www.euronews.com/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi
 - **S hoppas på SD-stöd för åtgärd mot våldsamma män** (Expressen, score 0.5)
   - Mixed headline (våldsamma), needs a human look
   - https://www.expressen.se/nyheter/politik/s-hoppas-pa-sd-stod-for-atgard-mot-valdsamma-man/

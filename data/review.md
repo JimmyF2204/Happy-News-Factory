@@ -4,12 +4,24 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Suing the Baltics could still deliver Russia a win even if it loses in court** (ERR News, score 0.5)
+  - Mixed headline (court, loses), needs a human look
+  - https://news.err.ee/1610224054/suing-the-baltics-could-still-deliver-russia-a-win-even-if-it-loses-in-court
+- **Rysslands militär bekräftar vapenvila i jul** (Aftonbladet, score 0.5)
+  - Peace news with negative words (militär, vapenvila)
+  - https://www.aftonbladet.se/nyheter/a/KLp3Py/rysslands-militar-bekraftar-vapenvila-i-jul?utm_medium=rss
+- **A Squirrel’s Unexpected Attack On An Owl Wins The 2026 Nikon Comedy Wildlife Awards (34 Pics)** (Bored Panda, score 0.5)
+  - Mixed headline (attack), needs a human look
+  - https://www.boredpanda.com/2026-winners-awards-comedywildlifephoto/
 - **Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan** (DW, score 0.5)
   - Mixed headline (gunmen, kill), needs a human look
   - https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf
 - **‘The Odyssey’ Sparks Fury After John Leguizamo Reveals He Threw Real Puppies Off A Cliff For Scene** (Bored Panda, score 0.5)
   - Mixed headline (fury), needs a human look
   - https://www.boredpanda.com/actor-john-leguizamo-threw-real-puppies-off-cliff-odyssey/
+- **AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20** (The Guardian Technology, score 0.5)
+  - Mixed headline (attacks), needs a human look
+  - https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
 - **Kritiken mot regeringens elbeslut: ”Hjälper inte”** (Expressen, score 0.5)
   - Mixed headline (kritiken), needs a human look
   - https://www.expressen.se/ekonomi/kritiken-mot-regeringens-elbeslut-hjalper-inte/

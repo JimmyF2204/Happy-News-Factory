@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan** (DW, score 0.5)
+  - Mixed headline (gunmen, kill), needs a human look
+  - https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf
+- **‘The Odyssey’ Sparks Fury After John Leguizamo Reveals He Threw Real Puppies Off A Cliff For Scene** (Bored Panda, score 0.5)
+  - Mixed headline (fury), needs a human look
+  - https://www.boredpanda.com/actor-john-leguizamo-threw-real-puppies-off-cliff-odyssey/
 - **Kritiken mot regeringens elbeslut: ”Hjälper inte”** (Expressen, score 0.5)
   - Mixed headline (kritiken), needs a human look
   - https://www.expressen.se/ekonomi/kritiken-mot-regeringens-elbeslut-hjalper-inte/
@@ -436,6 +442,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Hopeful. Fearful. Spanish voters divided on poll result** (BBC News Europe, score 0.5)
   - Mixed headline (fearful), needs a human look
   - https://www.bbc.co.uk/news/videos/cwdd1rrzqgp6o?at_medium=RSS&at_campaign=rss
-- **School competition in Poland criticised for alleged AI-invented versions of poems** (Notes from Poland, score 0.5)
-  - Mixed headline (alleged, criticised), needs a human look
-  - https://notesfrompoland.com/2026/11/30/school-competition-in-poland-criticised-for-alleged-ai-invented-versions-of-poems/

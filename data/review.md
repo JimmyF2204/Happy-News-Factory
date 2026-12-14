@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Germany news: Merz calls on Xi to help end Ukraine conflict** (DW, score 0.5)
+  - Mixed headline (conflict), needs a human look
+  - https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf
+- **Australian PM asks AI companies to help fight AI-driven cyberattacks** (The Next Web, score 0.5)
+  - Mixed headline (cyberattacks), needs a human look
+  - https://thenextweb.com/news/albanese-ai-chiefs-human-control-australia-cyberattacks
+- **87 Funny Pregnancy Fails And Struggles That Might Remind Parents Of Their Own Experience** (Bored Panda, score 0.5)
+  - Mixed headline (fails), needs a human look
+  - https://www.boredpanda.com/funny-pregnancy-struggle-humor/
 - **Beyond FIR: An IPS Officer’s Warmth Helped a 21-YO Abuse Survivor Heal. Her System Backs 17,000+** (The Better India, score 0.5)
   - Mixed headline (abuse), needs a human look
   - https://thebetterindia.com/governance/telangana-bharosa-centres-sexual-abuse-survivor-support-12899938

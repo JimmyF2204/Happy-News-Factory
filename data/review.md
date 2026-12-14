@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Beyond FIR: An IPS Officer’s Warmth Helped a 21-YO Abuse Survivor Heal. Her System Backs 17,000+** (The Better India, score 0.5)
+  - Mixed headline (abuse), needs a human look
+  - https://thebetterindia.com/governance/telangana-bharosa-centres-sexual-abuse-survivor-support-12899938
 - **Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold** (The Guardian Europe, score 0.5)
   - Mixed headline (war, warns), needs a human look
   - https://www.theguardian.com/world/2026/dec/14/ukraine-war-briefing-zelenskyy-warns-g20-leaders-against-welcoming-putin-back-into-the-fold
@@ -418,6 +421,3 @@ To reject one or remove a published story, add its link to `block`.
 - **School competition in Poland criticised for alleged AI-invented versions of poems** (Notes from Poland, score 0.5)
   - Mixed headline (alleged, criticised), needs a human look
   - https://notesfrompoland.com/2026/11/30/school-competition-in-poland-criticised-for-alleged-ai-invented-versions-of-poems/
-- **After Losing Her Sister to Suicide, This Adivasi Woman Is Bringing Mental Health Support to 3 Lakh Villagers** (The Better India, score 0.5)
-  - Mixed headline (suicide, losing), needs a human look
-  - https://thebetterindia.com/health-care/sumitra-gagrai-ekjut-mental-health-support-jharkhand-12851968

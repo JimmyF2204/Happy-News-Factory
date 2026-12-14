@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **S hoppas på SD-stöd för åtgärd mot våldsamma män** (Expressen, score 0.5)
+  - Mixed headline (våldsamma), needs a human look
+  - https://www.expressen.se/nyheter/politik/s-hoppas-pa-sd-stod-for-atgard-mot-valdsamma-man/
 - **Suing the Baltics could still deliver Russia a win even if it loses in court** (ERR News, score 0.5)
   - Mixed headline (court, loses), needs a human look
   - https://news.err.ee/1610224054/suing-the-baltics-could-still-deliver-russia-a-win-even-if-it-loses-in-court
@@ -451,6 +454,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks** (Ars Technica, score 0.5)
   - Mixed headline (court), needs a human look
   - https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/
-- **Hopeful. Fearful. Spanish voters divided on poll result** (BBC News Europe, score 0.5)
-  - Mixed headline (fearful), needs a human look
-  - https://www.bbc.co.uk/news/videos/cwdd1rrzqgp6o?at_medium=RSS&at_campaign=rss

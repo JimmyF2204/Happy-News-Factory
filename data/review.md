@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Lucid (LCID) recalls nearly 28,000 Air EVs, and a software update won’t fix this one** (Electrek, score 0.5)
+  - Mixed headline (recalls), needs a human look
+  - https://electrek.co/2026/12/14/lucid-lcid-recalls-nearly-28000-air-evs-software-update-wont-fix-this-one/
+- **The Guardian view on Europe’s youthful far-right voters: mainstream political leaders must wake up | Editorial** (The Guardian Europe, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.theguardian.com/commentisfree/2026/dec/14/the-guardian-view-on-europes-youthful-far-right-voters-mainstream-political-leaders-must-wake-up
 - **Trolls exploit Xbox moderation to get players suspended over GTA VI achievement** (Ars Technica, score 0.5)
   - Mixed headline (exploit), needs a human look
   - https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/
@@ -463,6 +469,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Czechia's citizen portals restored after cyberattack** (Radio Prague International, score 0.5)
   - Mixed headline (cyberattack), needs a human look
   - https://english.radio.cz/czechias-citizen-portals-restored-after-cyberattack-8904058
-- **Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks** (Ars Technica, score 0.5)
-  - Mixed headline (court), needs a human look
-  - https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/

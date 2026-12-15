@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Will the Nvidia scandal help rival chip makers?** (BBC Technology, score 0.5)
+  - Mixed headline (scandal), needs a human look
+  - https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss
 - **Lucid (LCID) recalls nearly 28,000 Air EVs, and a software update won’t fix this one** (Electrek, score 0.5)
   - Mixed headline (recalls), needs a human look
   - https://electrek.co/2026/12/14/lucid-lcid-recalls-nearly-28000-air-evs-software-update-wont-fix-this-one/

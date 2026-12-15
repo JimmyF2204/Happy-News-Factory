@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **A new kind of cyberattack is targeting coding agents** (TechCrunch, score 0.5)
+  - Mixed headline (cyberattack), needs a human look
+  - https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
 - **Michigan man with 'time to kill' wins $500,000 lottery prize** (UPI Odd News, score 0.5)
   - Mixed headline (kill), needs a human look
   - https://www.upi.com/Odd_News/2026/12/15/lotto-Michigan-lottery-time-to-kill/5931797350621/
@@ -475,6 +478,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine** (BBC News Europe, score 0.5)
   - Mixed headline (crisis, fears, strikes), needs a human look
   - https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss
-- **Itch.io announces indie game festival after Steam cancellation** (The Verge, score 0.5)
-  - Mixed headline (cancellation), needs a human look
-  - https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest

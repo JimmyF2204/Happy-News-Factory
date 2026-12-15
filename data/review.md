@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Fujifilm issues warning as vibe-coded firmware goes viral** (The Verge, score 0.5)
+  - Mixed headline (warning), needs a human look
+  - https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software
 - **China: Earthquake survivors struggle to stay warm in emergency shelters** (Euronews, score 0.5)
   - Mixed headline (earthquake, emergency), needs a human look
   - https://www.euronews.com/video/2026/12/15/china-earthquake-survivors-struggle-to-stay-warm-in-emergency-shelters
@@ -472,6 +475,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak** (Euronews, score 0.5)
   - Mixed headline (outbreak), needs a human look
   - https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak
-- **Shoppers and staff rescued from flooded retail park** (BBC Science & Environment, score 0.5)
-  - Mixed headline (flooded), needs a human look
-  - https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss

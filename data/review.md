@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **👨🏿‍🚀TechCabal Daily – A second opinion on Builders’ List** (TechCabal, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://techcabal.com/2026/12/15/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-second-opinion-on-builders-list/
 - **Hjälpen när allt rasar: ”Elin hade inte levt”** (Expressen, score 0.5)
   - Mixed headline (rasar), needs a human look
   - https://www.expressen.se/nyheter/sverige/hjalpen-nar-allt-rasar-elin-hade-inte-levt/

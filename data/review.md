@@ -4,9 +4,21 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Michigan man with 'time to kill' wins $500,000 lottery prize** (UPI Odd News, score 0.5)
+  - Mixed headline (kill), needs a human look
+  - https://www.upi.com/Odd_News/2026/12/15/lotto-Michigan-lottery-time-to-kill/5931797350621/
+- **More than 50 injured in explosion during village festival in Colombia** (Euronews, score 0.5)
+  - Mixed headline (explosion, injured), needs a human look
+  - https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia
+- **'Time to act is now': ICC urges EU to take action to protect it against US sanctions** (Euronews, score 0.5)
+  - Mixed headline (sanctions), needs a human look
+  - https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions
 - **International Criminal Court receives EU's Sakharov Prize** (DW, score 0.5)
   - Mixed headline (court, criminal), needs a human look
   - https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf
+- **ICC urges EU to act 'now' and protect it from looming US sanctions** (France 24 Europe, score 0.5)
+  - Mixed headline (sanctions), needs a human look
+  - https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions
 - **Fujifilm issues warning as vibe-coded firmware goes viral** (The Verge, score 0.5)
   - Mixed headline (warning), needs a human look
   - https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software
@@ -472,6 +484,3 @@ To reject one or remove a published story, add its link to `block`.
 - **The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial** (The Guardian Technology, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down
-- **Varnar för svag is i Lycksele – spår efter skoterförare: ”Livsfara”** (SVT Nyheter, score 0.5)
-  - Mixed headline (varnar), needs a human look
-  - https://www.svt.se/nyheter/lokalt/vasterbotten/varnar-for-svag-is-i-lycksele-spar-efter-skoterforare-livsfara

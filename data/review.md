@@ -481,6 +481,3 @@ To reject one or remove a published story, add its link to `block`.
 - **FBI launches Countershift to help firms fight faster AI cyberattacks** (The Next Web, score 0.5)
   - Mixed headline (cyberattacks), needs a human look
   - https://thenextweb.com/news/fbi-countershift-campaign-ai-cyberattacks
-- **The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial** (The Guardian Technology, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down

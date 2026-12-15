@@ -2,14 +2,13 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -17,31 +16,31 @@
 - Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 143
-- Bored Panda: 279
-- Laughing Squid: 33
-- UPI Odd News: 47
+- Upworthy: 148
+- Bored Panda: 283
+- Laughing Squid: 34
+- UPI Odd News: 46
 - Sky News Offbeat: 1
 - Talent Recap: 23
-- Feber: 344
+- Feber: 343
 - SweClockers: 58
 - Ny Teknik: 0
 - M3: 39
-- BBC Technology: 22
+- BBC Technology: 23
 - The Guardian Technology: 39
 - The Register: 135
-- The Next Web: 259
+- The Next Web: 263
 - Ars Technica: 0
-- TechCrunch: 160
-- Engadget: 327
-- The Verge: 38
+- TechCrunch: 159
+- Engadget: 326
+- The Verge: 39
 - IEEE Spectrum: 8
-- Electrek: 119
-- Hackaday: 93
+- Electrek: 118
+- Hackaday: 94
 - New Atlas: 77
 - Rest of World: 4
 - Gadgets 360: 0
-- TechCabal: 45
+- TechCabal: 46
 - SVT Nyheter: 21
 - SVT Vetenskap: 0
 - SVT Kultur: 6
@@ -58,9 +57,9 @@
 - The Guardian Science: 10
 - DW: 25
 - France 24 Europe: 7
-- Euronews: 30
+- Euronews: 31
 - Yle News: 4
-- RTÉ News: 60
+- RTÉ News: 59
 - ERR News: 27
 - Radio Prague International: 23
 - Notes from Poland: 4

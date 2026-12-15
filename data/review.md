@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **International Criminal Court receives EU's Sakharov Prize** (DW, score 0.5)
+  - Mixed headline (court, criminal), needs a human look
+  - https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf
 - **Fujifilm issues warning as vibe-coded firmware goes viral** (The Verge, score 0.5)
   - Mixed headline (warning), needs a human look
   - https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software
@@ -472,6 +475,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Varnar för svag is i Lycksele – spår efter skoterförare: ”Livsfara”** (SVT Nyheter, score 0.5)
   - Mixed headline (varnar), needs a human look
   - https://www.svt.se/nyheter/lokalt/vasterbotten/varnar-for-svag-is-i-lycksele-spar-efter-skoterforare-livsfara
-- **Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak** (Euronews, score 0.5)
-  - Mixed headline (outbreak), needs a human look
-  - https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak

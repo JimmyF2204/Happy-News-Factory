@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Hjälpen när allt rasar: ”Elin hade inte levt”** (Expressen, score 0.5)
+  - Mixed headline (rasar), needs a human look
+  - https://www.expressen.se/nyheter/sverige/hjalpen-nar-allt-rasar-elin-hade-inte-levt/
 - **Will the Nvidia scandal help rival chip makers?** (BBC Technology, score 0.5)
   - Mixed headline (scandal), needs a human look
   - https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss

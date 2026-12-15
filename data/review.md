@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **China: Earthquake survivors struggle to stay warm in emergency shelters** (Euronews, score 0.5)
+  - Mixed headline (earthquake, emergency), needs a human look
+  - https://www.euronews.com/video/2026/12/15/china-earthquake-survivors-struggle-to-stay-warm-in-emergency-shelters
+- **EU-ledare till Serbien efter fabriksexplosion** (Aftonbladet, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.aftonbladet.se/nyheter/a/bkzzV5/eu-ledare-till-serbien-efter-fabriksexplosion?utm_medium=rss
 - **👨🏿‍🚀TechCabal Daily – A second opinion on Builders’ List** (TechCabal, score 0.5)
   - Possible opinion or sponsored piece
   - https://techcabal.com/2026/12/15/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-second-opinion-on-builders-list/
@@ -469,12 +475,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Shoppers and staff rescued from flooded retail park** (BBC Science & Environment, score 0.5)
   - Mixed headline (flooded), needs a human look
   - https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss
-- **Nearly 200 rescued from flooded retail park as rain disruption continues** (BBC Science & Environment, score 0.5)
-  - Mixed headline (flooded), needs a human look
-  - https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss
-- **AI won't kill open source. It'll just work the maintainers into the ground** (The Register, score 0.5)
-  - Mixed headline (kill), needs a human look
-  - https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261
-- **Czechia's citizen portals restored after cyberattack** (Radio Prague International, score 0.5)
-  - Mixed headline (cyberattack), needs a human look
-  - https://english.radio.cz/czechias-citizen-portals-restored-after-cyberattack-8904058

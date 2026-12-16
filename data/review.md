@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Poland launches website to help public identify and report disinformation** (Notes from Poland, score 0.5)
+  - Mixed headline (disinformation), needs a human look
+  - https://notesfrompoland.com/2026/12/16/poland-launches-website-to-help-public-identify-and-report-disinformation/
 - **East India mine blast death toll rises to 18, as hopes fade for finding those missing** (Euronews, score 0.5)
   - Mixed headline (death, blast, missing), needs a human look
   - https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing

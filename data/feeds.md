@@ -2,12 +2,14 @@
 
 ## Feeds with problems
 
-- **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
+- **Ny Teknik**: HTTP 403 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -21,14 +23,14 @@
 - UPI Odd News: 43
 - Sky News Offbeat: 1
 - Talent Recap: 22
-- Feber: 346
+- Feber: 344
 - SweClockers: 57
 - Ny Teknik: 0
-- M3: 41
+- M3: 40
 - BBC Technology: 22
 - The Guardian Technology: 41
-- The Register: 131
-- The Next Web: 260
+- The Register: 130
+- The Next Web: 257
 - Ars Technica: 0
 - TechCrunch: 161
 - Engadget: 328
@@ -39,14 +41,14 @@
 - New Atlas: 78
 - Rest of World: 4
 - Gadgets 360: 0
-- TechCabal: 46
-- SVT Nyheter: 22
+- TechCabal: 48
+- SVT Nyheter: 21
 - SVT Vetenskap: 0
 - SVT Kultur: 5
 - Expressen: 31
 - Aftonbladet: 38
 - Sveriges Radio Ekot: 22
-- Radio Sweden: 6
+- Radio Sweden: 5
 - Forskning.se: 1
 - Sveriges Natur: 0
 - Warp News: 0
@@ -64,7 +66,7 @@
 - Notes from Poland: 4
 - DutchNews.nl: 5
 - The Brussels Times: 0
-- The Portugal News: 54
+- The Portugal News: 53
 - Positive News: 0
 - Squirrel News: 6
 - Good News from Finland: 0

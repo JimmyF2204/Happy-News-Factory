@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Two UN peacekeepers killed in Syria after Israeli strike** (RTÉ News, score 0.5)
+  - Mixed headline (killed, strike), needs a human look
+  - https://www.rte.ie/news/world/2026/1216/1603162-un-syria-peacekeepers/
+- **UN peacekeepers from Nepal killed in Israeli strike in Syria** (DW, score 0.5)
+  - Mixed headline (killed, strike), needs a human look
+  - https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf
 - **Lycksele kommun räddar djurparken – skjuter till en miljon kronor** (SVT Nyheter, score 0.5)
   - Mixed headline (skjuter), needs a human look
   - https://www.svt.se/nyheter/lokalt/vasterbotten/lycksele-kommun-raddar-djurparken-skjuter-till-en-miljon-kronor
@@ -484,9 +490,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Kollegan bad Vilma Andersson söka hjälp dagarna före mordet** (Aftonbladet, score 0.5)
   - Mixed headline (mordet), needs a human look
   - https://www.aftonbladet.se/nyheter/a/dJlLEo/kollegan-bad-vilma-andersson-soka-hjalp-dagarna-fore-mordet?utm_medium=rss
-- **Hundreds Turn Out to Honor Army Veteran Who Died Without Relatives** (Good News Network, score 0.5)
-  - Mixed headline (died, army), needs a human look
-  - https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/
-- **Historic pond to be restored after protest** (BBC Science & Environment, score 0.5)
-  - Mixed headline (protest), needs a human look
-  - https://www.bbc.co.uk/news/articles/cm9d79484y4go?at_medium=RSS&at_campaign=rss

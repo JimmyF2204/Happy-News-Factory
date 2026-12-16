@@ -490,6 +490,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Datacenter är dåligt skyddade – har blivit militära mål** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (militära), needs a human look
   - https://www.sverigesradio.se/artikel/9354420
-- **Baptist crisis car battles freezing weather to save homeless, asks public to call for help** (Euronews, score 0.5)
-  - Mixed headline (crisis), needs a human look
-  - https://www.euronews.com/2026/12/02/baptist-crisis-car-battles-freezing-weather-to-save-homeless-asks-public-to-call-for-help

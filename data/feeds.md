@@ -2,14 +2,16 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
+- **The Register**: no entries found (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
+- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
-- **ERR News**: HTTP 403 (https://news.err.ee/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -29,16 +31,16 @@
 - M3: 39
 - BBC Technology: 26
 - The Guardian Technology: 43
-- The Register: 128
+- The Register: 127
 - The Next Web: 259
 - Ars Technica: 0
-- TechCrunch: 155
+- TechCrunch: 157
 - Engadget: 327
 - The Verge: 40
 - IEEE Spectrum: 8
 - Electrek: 117
 - Hackaday: 96
-- New Atlas: 78
+- New Atlas: 79
 - Rest of World: 4
 - Gadgets 360: 0
 - TechCabal: 45
@@ -60,7 +62,7 @@
 - France 24 Europe: 10
 - Euronews: 30
 - Yle News: 5
-- RTÉ News: 63
+- RTÉ News: 62
 - ERR News: 27
 - Radio Prague International: 20
 - Notes from Poland: 4

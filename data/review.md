@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Lycksele kommun räddar djurparken – skjuter till en miljon kronor** (SVT Nyheter, score 0.5)
+  - Mixed headline (skjuter), needs a human look
+  - https://www.svt.se/nyheter/lokalt/vasterbotten/lycksele-kommun-raddar-djurparken-skjuter-till-en-miljon-kronor
+- **Over $200 million of stolen Nvidia chips recovered from cargo heist** (The Verge, score 0.5)
+  - Mixed headline (stolen), needs a human look
+  - https://www.theverge.com/tech/1057430/nvidia-chip-theft-california
 - **Shield AI Andrew Reiter says the real win is a war that never starts** (The Next Web, score 0.5)
   - Mixed headline (war), needs a human look
   - https://thenextweb.com/news/shield-ai-andrew-reiter-interview-war-never-starts

@@ -4,9 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Serbia: Rescuers comb through shattered homes after deadly factory blasts** (Euronews, score 0.5)
+  - Mixed headline (deadly, blasts), needs a human look
+  - https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts
 - **Israeli strike on UN site in Syria kills two Nepalese peacekeepers and injures a dozen others** (Euronews, score 0.5)
   - Mixed headline (kills, injures, strike), needs a human look
   - https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth
+- **Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered** (The Register, score 0.5)
+  - Mixed headline (stolen, theft), needs a human look
+  - https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105
 - **"People need reliable information to make their own opinion based on facts"** (France 24 Europe, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.france24.com/en/europe/20261216-people-need-reliable-information-to-make-their-own-opinion-based-on-facts
@@ -487,6 +493,3 @@ To reject one or remove a published story, add its link to `block`.
 - **New York wins court order blocking Kalshi for users under 21** (Engadget, score 0.5)
   - Mixed headline (court), needs a human look
   - https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/
-- **Hollywood Actress, 54, Joins Scandalous Subscription Platform Amid Financial Struggles And Health Issues** (Bored Panda, score 0.5)
-  - Mixed headline (scandalous), needs a human look
-  - https://www.boredpanda.com/nicole-eggert-turns-to-subscription-site-financial-struggles/

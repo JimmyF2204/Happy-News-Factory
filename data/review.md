@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Anger after French far-right party says it will attend tribute to Holocaust survivor** (The Guardian Europe, score 0.5)
+  - Mixed headline (anger), needs a human look
+  - https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka
 - **Poland launches website to help public identify and report disinformation** (Notes from Poland, score 0.5)
   - Mixed headline (disinformation), needs a human look
   - https://notesfrompoland.com/2026/12/16/poland-launches-website-to-help-public-identify-and-report-disinformation/

@@ -484,6 +484,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Historic pond to be restored after protest** (BBC Science & Environment, score 0.5)
   - Mixed headline (protest), needs a human look
   - https://www.bbc.co.uk/news/articles/cm9d79484y4go?at_medium=RSS&at_campaign=rss
-- **UK restores Universal Credit online service after cyberattack** (The Next Web, score 0.5)
-  - Mixed headline (cyberattack), needs a human look
-  - https://thenextweb.com/news/uk-dwp-universal-credit-back-online

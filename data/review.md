@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine wants to boost mobilization despite war fatigue** (DW, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf
 - **Serbia: Rescuers comb through shattered homes after deadly factory blasts** (Euronews, score 0.5)
   - Mixed headline (deadly, blasts), needs a human look
   - https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts
@@ -490,6 +493,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Baptist crisis car battles freezing weather to save homeless, asks public to call for help** (Euronews, score 0.5)
   - Mixed headline (crisis), needs a human look
   - https://www.euronews.com/2026/12/02/baptist-crisis-car-battles-freezing-weather-to-save-homeless-asks-public-to-call-for-help
-- **New York wins court order blocking Kalshi for users under 21** (Engadget, score 0.5)
-  - Mixed headline (court), needs a human look
-  - https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/

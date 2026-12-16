@@ -475,6 +475,3 @@ To reject one or remove a published story, add its link to `block`.
 - **'Gnarly' storm causes flash flooding and rescues across southern California** (BBC Science & Environment, score 0.5)
   - Mixed headline (flooding), needs a human look
   - https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss
-- **Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine** (BBC News Europe, score 0.5)
-  - Mixed headline (crisis, fears, strikes), needs a human look
-  - https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss

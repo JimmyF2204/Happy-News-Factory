@@ -3,12 +3,16 @@
 ## Feeds with problems
 
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
+- **The Register**: no entries found (SAXParseException) (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **SVT Nyheter**: HTTP 403 (https://www.svt.se/nyheter/rss.xml)
+- **SVT Vetenskap**: HTTP 403 (https://www.svt.se/nyheter/vetenskap/rss.xml)
+- **SVT Kultur**: HTTP 403 (https://www.svt.se/kultur/rss.xml)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
-- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -16,23 +20,23 @@
 - Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 153
-- Bored Panda: 284
+- Upworthy: 148
+- Bored Panda: 285
 - Laughing Squid: 34
 - UPI Odd News: 43
 - Sky News Offbeat: 1
-- Talent Recap: 23
+- Talent Recap: 22
 - Feber: 344
 - SweClockers: 57
 - Ny Teknik: 0
 - M3: 39
-- BBC Technology: 22
-- The Guardian Technology: 39
-- The Register: 134
+- BBC Technology: 23
+- The Guardian Technology: 40
+- The Register: 131
 - The Next Web: 262
 - Ars Technica: 0
 - TechCrunch: 158
-- Engadget: 327
+- Engadget: 326
 - The Verge: 40
 - IEEE Spectrum: 7
 - Electrek: 121
@@ -59,7 +63,7 @@
 - France 24 Europe: 8
 - Euronews: 32
 - Yle News: 4
-- RTÉ News: 60
+- RTÉ News: 59
 - ERR News: 27
 - Radio Prague International: 24
 - Notes from Poland: 4
@@ -71,6 +75,6 @@
 - Good News from Finland: 0
 - Good News Network: 56
 - Reasons to be Cheerful: 9
-- The Optimist Daily: 20
+- The Optimist Daily: 19
 - The Better India: 72
 - Not All News Is Bad: 10

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Zelenskyj varnar Trump om Putin: ”Enormt historiskt misstag”** (Expressen, score 0.5)
+  - Mixed headline (varnar), needs a human look
+  - https://www.expressen.se/nyheter/varlden/zelenskyj-varnar-trump-om-putin-enormt-historiskt-misstag/
 - **A new kind of cyberattack is targeting coding agents** (TechCrunch, score 0.5)
   - Mixed headline (cyberattack), needs a human look
   - https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/

@@ -8,6 +8,7 @@
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -15,60 +16,60 @@
 - Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 150
+- Upworthy: 152
 - Bored Panda: 286
 - Laughing Squid: 34
-- UPI Odd News: 45
+- UPI Odd News: 44
 - Sky News Offbeat: 1
 - Talent Recap: 22
-- Feber: 341
+- Feber: 342
 - SweClockers: 58
 - Ny Teknik: 0
 - M3: 39
 - BBC Technology: 24
 - The Guardian Technology: 43
-- The Register: 130
-- The Next Web: 263
+- The Register: 129
+- The Next Web: 261
 - Ars Technica: 0
 - TechCrunch: 155
-- Engadget: 323
+- Engadget: 325
 - The Verge: 40
 - IEEE Spectrum: 7
-- Electrek: 118
-- Hackaday: 95
-- New Atlas: 78
+- Electrek: 116
+- Hackaday: 94
+- New Atlas: 79
 - Rest of World: 4
 - Gadgets 360: 0
-- TechCabal: 46
+- TechCabal: 45
 - SVT Nyheter: 19
 - SVT Vetenskap: 0
 - SVT Kultur: 5
-- Expressen: 31
+- Expressen: 32
 - Aftonbladet: 37
 - Sveriges Radio Ekot: 22
 - Radio Sweden: 5
-- Forskning.se: 1
+- Forskning.se: 2
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 4
 - BBC Science & Environment: 9
-- The Guardian Europe: 23
+- The Guardian Europe: 24
 - The Guardian Science: 12
 - DW: 27
 - France 24 Europe: 10
 - Euronews: 30
 - Yle News: 5
-- RTÉ News: 61
+- RTÉ News: 63
 - ERR News: 27
 - Radio Prague International: 20
 - Notes from Poland: 4
 - DutchNews.nl: 7
 - The Brussels Times: 0
-- The Portugal News: 49
+- The Portugal News: 48
 - Positive News: 0
 - Squirrel News: 6
 - Good News from Finland: 0
-- Good News Network: 56
+- Good News Network: 55
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 21
 - The Better India: 70

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Israeli strike on UN site in Syria kills two Nepalese peacekeepers and injures a dozen others** (Euronews, score 0.5)
+  - Mixed headline (kills, injures, strike), needs a human look
+  - https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth
 - **"People need reliable information to make their own opinion based on facts"** (France 24 Europe, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.france24.com/en/europe/20261216-people-need-reliable-information-to-make-their-own-opinion-based-on-facts
@@ -487,6 +490,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Hollywood Actress, 54, Joins Scandalous Subscription Platform Amid Financial Struggles And Health Issues** (Bored Panda, score 0.5)
   - Mixed headline (scandalous), needs a human look
   - https://www.boredpanda.com/nicole-eggert-turns-to-subscription-site-financial-struggles/
-- **Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress** (The Verge, score 0.5)
-  - Mixed headline (crash), needs a human look
-  - https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress

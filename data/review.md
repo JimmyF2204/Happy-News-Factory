@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Why Europe’s protected areas are increasingly at risk of wildfire** (The Guardian Europe, score 0.5)
+  - Mixed headline (wildfire), needs a human look
+  - https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk
 - **Zelenskyj varnar Trump om Putin: ”Enormt historiskt misstag”** (Expressen, score 0.5)
   - Mixed headline (varnar), needs a human look
   - https://www.expressen.se/nyheter/varlden/zelenskyj-varnar-trump-om-putin-enormt-historiskt-misstag/

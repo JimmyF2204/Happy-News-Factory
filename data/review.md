@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **"People need reliable information to make their own opinion based on facts"** (France 24 Europe, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.france24.com/en/europe/20261216-people-need-reliable-information-to-make-their-own-opinion-based-on-facts
 - **Two UN peacekeepers killed in Syria after Israeli strike** (RTÉ News, score 0.5)
   - Mixed headline (killed, strike), needs a human look
   - https://www.rte.ie/news/world/2026/1216/1603162-un-syria-peacekeepers/
@@ -487,6 +490,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress** (The Verge, score 0.5)
   - Mixed headline (crash), needs a human look
   - https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress
-- **Kollegan bad Vilma Andersson söka hjälp dagarna före mordet** (Aftonbladet, score 0.5)
-  - Mixed headline (mordet), needs a human look
-  - https://www.aftonbladet.se/nyheter/a/dJlLEo/kollegan-bad-vilma-andersson-soka-hjalp-dagarna-fore-mordet?utm_medium=rss

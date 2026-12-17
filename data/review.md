@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Emily Blunt teared up explaining how John Krasinski helped her overcome panic attacks** (Upworthy, score 0.5)
+  - Mixed headline (attacks, panic), needs a human look
+  - https://www.upworthy.com/emily-blunt-teared-up-explaining-how-john-krasinski-helped-her-overcome-panic-attacks/
 - **Ukraine wants to boost mobilization despite war fatigue** (DW, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf

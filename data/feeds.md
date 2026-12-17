@@ -4,7 +4,6 @@
 
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **ERR News**: HTTP 403 (https://news.err.ee/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
@@ -27,18 +26,18 @@
 - SweClockers: 58
 - Ny Teknik: 0
 - M3: 39
-- BBC Technology: 26
+- BBC Technology: 25
 - The Guardian Technology: 43
-- The Register: 128
+- The Register: 127
 - The Next Web: 259
 - Ars Technica: 0
-- TechCrunch: 157
-- Engadget: 326
+- TechCrunch: 158
+- Engadget: 327
 - The Verge: 40
 - IEEE Spectrum: 8
 - Electrek: 117
-- Hackaday: 96
-- New Atlas: 79
+- Hackaday: 97
+- New Atlas: 80
 - Rest of World: 4
 - Gadgets 360: 0
 - TechCabal: 45
@@ -53,14 +52,14 @@
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 4
-- BBC Science & Environment: 9
+- BBC Science & Environment: 8
 - The Guardian Europe: 23
 - The Guardian Science: 13
 - DW: 27
 - France 24 Europe: 10
 - Euronews: 30
 - Yle News: 5
-- RTÉ News: 62
+- RTÉ News: 61
 - ERR News: 27
 - Radio Prague International: 20
 - Notes from Poland: 4
@@ -72,6 +71,6 @@
 - Good News from Finland: 0
 - Good News Network: 55
 - Reasons to be Cheerful: 9
-- The Optimist Daily: 21
+- The Optimist Daily: 19
 - The Better India: 70
 - Not All News Is Bad: 10

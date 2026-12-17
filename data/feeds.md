@@ -2,13 +2,9 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
-- **Ars Technica**: no entries found (URLError) (https://feeds.arstechnica.com/arstechnica/index)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
-- **ERR News**: HTTP 403 (https://news.err.ee/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
@@ -16,52 +12,52 @@
 ## Published stories per feed
 
 - Good News Network: Laughs: 2
-- Sunny Skyz: 10
+- Sunny Skyz: 9
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 157
-- Bored Panda: 285
+- Bored Panda: 286
 - Laughing Squid: 34
 - UPI Odd News: 44
 - Sky News Offbeat: 1
 - Talent Recap: 22
 - Feber: 337
-- SweClockers: 58
+- SweClockers: 57
 - Ny Teknik: 0
 - M3: 39
-- BBC Technology: 25
+- BBC Technology: 26
 - The Guardian Technology: 40
-- The Register: 123
-- The Next Web: 262
+- The Register: 124
+- The Next Web: 261
 - Ars Technica: 0
-- TechCrunch: 155
+- TechCrunch: 154
 - Engadget: 326
 - The Verge: 40
 - IEEE Spectrum: 8
 - Electrek: 117
 - Hackaday: 98
-- New Atlas: 80
+- New Atlas: 79
 - Rest of World: 5
 - Gadgets 360: 0
-- TechCabal: 46
+- TechCabal: 47
 - SVT Nyheter: 21
 - SVT Vetenskap: 0
 - SVT Kultur: 6
 - Expressen: 32
-- Aftonbladet: 37
+- Aftonbladet: 36
 - Sveriges Radio Ekot: 23
 - Radio Sweden: 7
 - Forskning.se: 2
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 4
-- BBC Science & Environment: 8
+- BBC Science & Environment: 9
 - The Guardian Europe: 23
 - The Guardian Science: 12
-- DW: 27
+- DW: 28
 - France 24 Europe: 10
 - Euronews: 29
-- Yle News: 5
+- Yle News: 4
 - RTÉ News: 63
 - ERR News: 28
 - Radio Prague International: 20

@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote** (Euronews, score 0.5)
+  - Mixed headline (fails), needs a human look
+  - https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-
+- **Redis recovering after attackers creamed creds, boosted backups** (The Register, score 0.5)
+  - Mixed headline (attackers), needs a human look
+  - https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186
 - **Emily Blunt teared up explaining how John Krasinski helped her overcome panic attacks** (Upworthy, score 0.5)
   - Mixed headline (attacks, panic), needs a human look
   - https://www.upworthy.com/emily-blunt-teared-up-explaining-how-john-krasinski-helped-her-overcome-panic-attacks/
@@ -487,6 +493,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Crackdown on freelance working has not improved job security** (DutchNews.nl, score 0.5)
   - Mixed headline (crackdown), needs a human look
   - https://www.dutchnews.nl/2026/12/crackdown-on-freelance-working-has-not-improved-job-security/
-- **Stora efterfrågan har skapat brist på vaccin hos företagshälsan** (SVT Nyheter, score 0.5)
-  - Mixed headline (brist), needs a human look
-  - https://www.svt.se/nyheter/lokalt/smaland/stora-efterfragan-har-skapat-brist-pa-vaccin-hos-foretagshalsan

@@ -496,6 +496,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Schiermonnikoog residents angry over nature protection plan** (DutchNews.nl, score 0.5)
   - Mixed headline (angry), needs a human look
   - https://www.dutchnews.nl/2026/12/schiermonnikoog-residents-angry-over-nature-protection-plan/
-- **Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women along for the joyride** (The Guardian Technology, score 0.5)
-  - Mixed headline (theft), needs a human look
-  - https://www.theguardian.com/games/2026/dec/03/grand-theft-auto-vi-has-divided-the-american-right-but-not-on-reactionary-sexual-politics

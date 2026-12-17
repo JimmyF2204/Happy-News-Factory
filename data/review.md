@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **India coal mine explosion kills at least 33 as rescuers hunt for missing workers** (Euronews, score 0.5)
+  - Mixed headline (kills, explosion, missing), needs a human look
+  - https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers
+- **British survivor of Kraków terror shooting seeks heroic Polish man who saved his life** (Notes from Poland, score 0.5)
+  - Mixed headline (shooting, terror), needs a human look
+  - https://notesfrompoland.com/2026/12/17/british-survivor-of-krakow-terror-shooting-seeks-heroic-polish-man-who-saved-his-life/
 - **Criminal Code overhaul would expand scope of self-defence in home protection, introduce other changes** (Radio Prague International, score 0.5)
   - Mixed headline (criminal), needs a human look
   - https://english.radio.cz/criminal-code-overhaul-would-expand-scope-self-defence-home-protection-introduce-8905526
@@ -490,6 +496,3 @@ To reject one or remove a published story, add its link to `block`.
 - **‘American Idol’ Alums to Compete on ‘Celebrity Family Feud’** (Talent Recap, score 0.5)
   - Mixed headline (feud), needs a human look
   - https://talentrecap.com/american-idol-alums-compete-celebrity-family-feud/
-- **EU accuses Meta of failing to protect users of its sites from scam ads** (The Guardian Technology, score 0.5)
-  - Mixed headline (accuses, failing, scam), needs a human look
-  - https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads

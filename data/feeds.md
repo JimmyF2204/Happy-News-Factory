@@ -2,46 +2,46 @@
 
 ## Feeds with problems
 
-- **Good News Network: Laughs**: could not be read (TimeoutError) (https://www.goodnewsnetwork.org/category/news/laughs/feed/)
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
 - Good News Network: Laughs: 2
-- Sunny Skyz: 9
+- Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 157
-- Bored Panda: 283
+- Bored Panda: 284
 - Laughing Squid: 35
-- UPI Odd News: 45
+- UPI Odd News: 47
 - Sky News Offbeat: 1
 - Talent Recap: 22
-- Feber: 342
+- Feber: 343
 - SweClockers: 58
 - Ny Teknik: 0
-- M3: 39
+- M3: 40
 - BBC Technology: 26
 - The Guardian Technology: 40
-- The Register: 125
-- The Next Web: 263
+- The Register: 124
+- The Next Web: 264
 - Ars Technica: 0
 - TechCrunch: 152
 - Engadget: 327
-- The Verge: 40
+- The Verge: 39
 - IEEE Spectrum: 8
-- Electrek: 119
-- Hackaday: 98
+- Electrek: 118
+- Hackaday: 97
 - New Atlas: 79
 - Rest of World: 5
 - Gadgets 360: 0
-- TechCabal: 50
+- TechCabal: 49
 - SVT Nyheter: 21
 - SVT Vetenskap: 0
 - SVT Kultur: 6
@@ -56,12 +56,12 @@
 - BBC Science & Environment: 9
 - The Guardian Europe: 23
 - The Guardian Science: 12
-- DW: 28
+- DW: 29
 - France 24 Europe: 10
 - Euronews: 29
 - Yle News: 4
 - RTÉ News: 64
-- ERR News: 30
+- ERR News: 31
 - Radio Prague International: 21
 - Notes from Poland: 4
 - DutchNews.nl: 6
@@ -74,4 +74,4 @@
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 21
 - The Better India: 70
-- Not All News Is Bad: 10
+- Not All News Is Bad: 11

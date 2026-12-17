@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Lost in Wilma: Foreign parents turn to AI for help** (Yle News, score 0.5)
+  - Mixed headline (lost), needs a human look
+  - https://yle.fi/a/74-20262731?origin=rss
+- **‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war** (The Guardian Europe, score 0.5)
+  - Mixed headline (death, died, war), needs a human look
+  - https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war
 - **UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote** (Euronews, score 0.5)
   - Mixed headline (fails), needs a human look
   - https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-

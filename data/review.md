@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **People are going viral turning GPT-6.3 Astra into a surveillance machine** (The Verge, score 0.5)
+  - Mixed headline (surveillance), needs a human look
+  - https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
 - **The Guardian view on the final demise of the Paris Métro ticket: a thin strip of slimline chic that will be missed | Editorial** (The Guardian Europe, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-the-final-demise-of-the-paris-metro-ticket-a-thin-strip-of-slimline-chic-that-will-be-missed
@@ -496,6 +499,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Etiopiens kontroversielle ledare kan få mer makt** (Aftonbladet, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.aftonbladet.se/nyheter/a/9BOXXr/etiopiens-kontroversielle-ledare-kan-fa-mer-makt?utm_medium=rss
-- **Performance expert’s ‘small table’ exercise can save you from fearing other people’s opinions** (Upworthy, score 0.5)
-  - Mixed headline (fearing), needs a human look
-  - https://www.upworthy.com/performance-experts-small-table-exercise-can-save-you-from-fearing-other-peoples-opinions/

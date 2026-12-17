@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Criminal Code overhaul would expand scope of self-defence in home protection, introduce other changes** (Radio Prague International, score 0.5)
+  - Mixed headline (criminal), needs a human look
+  - https://english.radio.cz/criminal-code-overhaul-would-expand-scope-self-defence-home-protection-introduce-8905526
 - **Strike on UN peacekeepers 'unacceptable' - Nepali PM** (RTÉ News, score 0.5)
   - Mixed headline (strike), needs a human look
   - https://www.rte.ie/news/world/2026/1217/1603214-nepal-un-israel-syria/
@@ -502,6 +505,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Genombrott i 44 år gamla utredningen i Florida** (Expressen, score 0.5)
   - Mixed headline (utredningen), needs a human look
   - https://www.expressen.se/nyheter/varlden/genombrott-i-44-ar-gamla-utredningen-i-florida/
-- **Crackdown on freelance working has not improved job security** (DutchNews.nl, score 0.5)
-  - Mixed headline (crackdown), needs a human look
-  - https://www.dutchnews.nl/2026/12/crackdown-on-freelance-working-has-not-improved-job-security/

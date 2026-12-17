@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Strike on UN peacekeepers 'unacceptable' - Nepali PM** (RTÉ News, score 0.5)
+  - Mixed headline (strike), needs a human look
+  - https://www.rte.ie/news/world/2026/1217/1603214-nepal-un-israel-syria/
 - **Russian attack on Ukrainian museum destroys three priceless 18th-century warships** (The Guardian Europe, score 0.5)
   - Mixed headline (attack, destroys), needs a human look
   - https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships

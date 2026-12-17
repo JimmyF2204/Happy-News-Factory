@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **The Kinks’ joyous 1982 hit ‘Come Dancing’ was inspired by a heartbreaking death 25 years earlier** (Upworthy, score 0.5)
+  - Mixed headline (death), needs a human look
+  - https://www.upworthy.com/the-kinks-joyous-1982-hit-come-dancing-was-inspired-by-a-heartbreaking-death-25-years-earlier/
 - **People are going viral turning GPT-6.3 Astra into a surveillance machine** (The Verge, score 0.5)
   - Mixed headline (surveillance), needs a human look
   - https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine

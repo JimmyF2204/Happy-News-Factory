@@ -490,6 +490,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Stora efterfrågan har skapat brist på vaccin hos företagshälsan** (SVT Nyheter, score 0.5)
   - Mixed headline (brist), needs a human look
   - https://www.svt.se/nyheter/lokalt/smaland/stora-efterfragan-har-skapat-brist-pa-vaccin-hos-foretagshalsan
-- **Datacenter är dåligt skyddade – har blivit militära mål** (Sveriges Radio Ekot, score 0.5)
-  - Mixed headline (militära), needs a human look
-  - https://www.sverigesradio.se/artikel/9354420

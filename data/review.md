@@ -7,6 +7,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Luigi Mangione gets 35 years in prison over healthcare CEO killing** (DW, score 0.5)
   - Mixed headline (killing, prison), needs a human look
   - https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf
+- **Luigi Mangione sentenced to 35 years over healthcare CEO killing** (DW, score 0.5)
+  - Mixed headline (killing, sentenced), needs a human look
+  - https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf
 - **Rekordbeslag av pyroteknik – kan kopplas till hemmagjorda bomber** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (bomber), needs a human look
   - https://www.sverigesradio.se/artikel/9368416

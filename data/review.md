@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause** (Euronews, score 0.5)
+  - Mixed headline (death, blast), needs a human look
+  - https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause
+- **FDA clears cancer blood test, but survival proof is missing** (DW, score 0.5)
+  - Mixed headline (missing), needs a human look
+  - https://www.dw.com/en/fda-clears-cancer-blood-test-but-survival-proof-is-missing/a-80255380?maca=en-rss-en-all-1573-rdf
+- **Innate expression or a trick for treats? Study investigates when ‘puppy-dog eyes’ develop** (The Guardian Science, score 0.5)
+  - Mixed headline (investigates), needs a human look
+  - https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes
 - **Block to pay $964M after Cash App executives called fraud a ‘boost’** (The Next Web, score 0.5)
   - Mixed headline (fraud), needs a human look
   - https://thenextweb.com/news/block-cash-app-settlement-964m-doj-money-laundering

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Block to pay $964M after Cash App executives called fraud a ‘boost’** (The Next Web, score 0.5)
+  - Mixed headline (fraud), needs a human look
+  - https://thenextweb.com/news/block-cash-app-settlement-964m-doj-money-laundering
 - **Förlöste trots förbud – polariserad debatt** (Aftonbladet, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.aftonbladet.se/nyheter/a/53nWVE/forloste-trots-forbud-polariserad-debatt?utm_medium=rss
@@ -499,12 +502,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Two people and dog rescued from fast moving floodwaters in Arizona** (BBC Science & Environment, score 0.5)
   - Mixed headline (floodwaters), needs a human look
   - https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss
-- **Accreditation lapse damages TUD graduates' job prospects** (RTÉ News, score 0.5)
-  - Mixed headline (damages), needs a human look
-  - https://www.rte.ie/news/primetime/2026/1204/1601707-accreditation-lapse-damages-tud-graduates-job-prospects/
-- **Shiamuslimsk ledare samlar folkmassor i Bagdad** (Aftonbladet, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://www.aftonbladet.se/nyheter/a/Qrmqa4/shiamuslimsk-ledare-samlar-folkmassor-i-bagdad?utm_medium=rss
-- **Minister: Estonia would help close Baltic Sea if Russia attacked EU, NATO** (ERR News, score 0.5)
-  - Mixed headline (attacked), needs a human look
-  - https://news.err.ee/1610215852/minister-estonia-would-help-close-baltic-sea-if-russia-attacked-eu-nato

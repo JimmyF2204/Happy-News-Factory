@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **GPT-6.3 Astra helped find a theoretical attack on elliptic curve encryption** (The Next Web, score 0.5)
+  - Mixed headline (attack), needs a human look
+  - https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang
+- **AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’** (TechCrunch, score 0.5)
+  - Mixed headline (concern), needs a human look
+  - https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/
+- **Kelly Clarkson shares honest advice on helping her kids grieve the loss of their dad during Christmas** (Upworthy, score 0.5)
+  - Mixed headline (loss), needs a human look
+  - https://www.upworthy.com/kelly-clarkson-shares-honest-advice-on-helping-her-kids-grieve-the-loss-of-their-dad-during-christmas/
 - **Poland recovers first edition of groundbreaking Copernicus book stolen in 1998** (Notes from Poland, score 0.5)
   - Mixed headline (stolen), needs a human look
   - https://notesfrompoland.com/2026/12/18/poland-recovers-first-edition-of-groundbreaking-copernicus-book-stolen-in-1998/
@@ -505,9 +514,3 @@ To reject one or remove a published story, add its link to `block`.
 - **US Supreme Court won't halt Fort Hood shooter's execution** (RTÉ News, score 0.5)
   - Mixed headline (execution, shooter, court), needs a human look
   - https://www.rte.ie/news/us/2026/1204/1601761-us-execution/
-- **Robot dogs and drones win DARPA's disaster triage challenge** (Ars Technica, score 0.5)
-  - Mixed headline (disaster), needs a human look
-  - https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/
-- **Gardaí recover stolen data following credit union breach** (RTÉ News, score 0.5)
-  - Mixed headline (breach, stolen), needs a human look
-  - https://www.rte.ie/news/2026/1204/1601740-credit-union-data/

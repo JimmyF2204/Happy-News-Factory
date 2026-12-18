@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Expertrådet varnar: Sverige skyddar sig för långsamt mot klimatförändringar** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (varnar), needs a human look
+  - https://www.sverigesradio.se/artikel/9367394
+- **Orlen Unipetrol restores fuel distribution following cyberattack** (Radio Prague International, score 0.5)
+  - Mixed headline (cyberattack), needs a human look
+  - https://english.radio.cz/orlen-unipetrol-restores-fuel-distribution-following-cyberattack-8905602
 - **Full recovery of Interior Ministry systems after cyberattack could take months** (Radio Prague International, score 0.5)
   - Mixed headline (cyberattack), needs a human look
   - https://english.radio.cz/full-recovery-interior-ministry-systems-after-cyberattack-could-take-months-8905598

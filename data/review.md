@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Rekordbeslag av pyroteknik – kan kopplas till hemmagjorda bomber** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (bomber), needs a human look
+  - https://www.sverigesradio.se/artikel/9368416
 - **Timberlake speaks of abuse as toddler in documentary** (RTÉ News, score 0.5)
   - Mixed headline (abuse), needs a human look
   - https://www.rte.ie/entertainment/2026/1218/1603408-timberlake-speaks-of-abuse-as-toddler-in-documentary/

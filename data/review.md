@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Förlöste trots förbud – polariserad debatt** (Aftonbladet, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.aftonbladet.se/nyheter/a/53nWVE/forloste-trots-forbud-polariserad-debatt?utm_medium=rss
 - **Expertrådet varnar: Sverige skyddar sig för långsamt mot klimatförändringar** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (varnar), needs a human look
   - https://www.sverigesradio.se/artikel/9367394
@@ -511,6 +514,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Estonian-born man sentenced to life in Russia after fighting for Ukraine** (ERR News, score 0.5)
   - Mixed headline (sentenced), needs a human look
   - https://news.err.ee/1610215633/estonian-born-man-sentenced-to-life-in-russia-after-fighting-for-ukraine
-- **Influencer Hit With Instant Karma After Dangerous Social Media Stunt In LA River Resulted In 100-Person Helicopter Rescue: “Absolute Moron”** (Bored Panda, score 0.5)
-  - Mixed headline (dangerous), needs a human look
-  - https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **"Music heals, explosions kill": Raving in a warzone** (France 24 Europe, score 0.5)
+  - Mixed headline (kill, explosions), needs a human look
+  - https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone
 - **Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause** (Euronews, score 0.5)
   - Mixed headline (death, blast), needs a human look
   - https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause
@@ -508,6 +511,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Man dömd för mord inspirerat av tv-serie** (Aftonbladet, score 0.5)
   - Mixed headline (mord, dömd), needs a human look
   - https://www.aftonbladet.se/nyheter/a/qOAXLg/man-domd-for-mord-inspirerat-av-tv-serie?utm_medium=rss
-- **Two people and dog rescued from fast moving floodwaters in Arizona** (BBC Science & Environment, score 0.5)
-  - Mixed headline (floodwaters), needs a human look
-  - https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss

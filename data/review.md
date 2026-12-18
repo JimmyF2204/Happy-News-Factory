@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Poland recovers first edition of groundbreaking Copernicus book stolen in 1998** (Notes from Poland, score 0.5)
+  - Mixed headline (stolen), needs a human look
+  - https://notesfrompoland.com/2026/12/18/poland-recovers-first-edition-of-groundbreaking-copernicus-book-stolen-in-1998/
 - **"Music heals, explosions kill": Raving in a warzone** (France 24 Europe, score 0.5)
   - Mixed headline (kill, explosions), needs a human look
   - https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone

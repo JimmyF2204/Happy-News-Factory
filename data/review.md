@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Full recovery of Interior Ministry systems after cyberattack could take months** (Radio Prague International, score 0.5)
+  - Mixed headline (cyberattack), needs a human look
+  - https://english.radio.cz/full-recovery-interior-ministry-systems-after-cyberattack-could-take-months-8905598
+- **Finland purchasing Israeli coastal artillery system, despite PM's opinion** (Yle News, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://yle.fi/a/74-20263065?origin=rss
+- **Rekordmånga smällare och fyrverkerier smugglas in** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (smugglas), needs a human look
+  - https://www.sverigesradio.se/artikel/9367635
 - **Trump sågas av de egna: Skyddar pedofiler** (Expressen, score 0.5)
   - Mixed headline (pedofiler), needs a human look
   - https://www.expressen.se/nyheter/varlden/trump-sagas-av-de-egna-skyddar-pedofiler/

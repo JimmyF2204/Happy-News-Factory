@@ -2,14 +2,14 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
+- **The Register**: no entries found (SAXParseException) (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -17,7 +17,7 @@
 - Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 155
+- Upworthy: 159
 - Bored Panda: 278
 - Laughing Squid: 36
 - UPI Odd News: 45
@@ -38,7 +38,7 @@
 - IEEE Spectrum: 9
 - Electrek: 123
 - Hackaday: 100
-- New Atlas: 80
+- New Atlas: 81
 - Rest of World: 4
 - Gadgets 360: 0
 - TechCabal: 52
@@ -60,7 +60,7 @@
 - France 24 Europe: 11
 - Euronews: 30
 - Yle News: 5
-- RTÉ News: 67
+- RTÉ News: 66
 - ERR News: 29
 - Radio Prague International: 20
 - Notes from Poland: 4

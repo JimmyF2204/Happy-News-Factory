@@ -520,6 +520,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours** (The Guardian Europe, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours
-- **Paramount sued for allegedly failing to protect employees from a data breach** (Engadget, score 0.5)
-  - Mixed headline (allegedly, breach, failing, sued), needs a human look
-  - https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/

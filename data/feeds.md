@@ -2,15 +2,12 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
-- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -18,38 +15,38 @@
 - Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 156
+- Upworthy: 152
 - Bored Panda: 278
 - Laughing Squid: 35
-- UPI Odd News: 45
+- UPI Odd News: 46
 - Sky News Offbeat: 1
 - Talent Recap: 22
 - Feber: 340
-- SweClockers: 59
+- SweClockers: 60
 - Ny Teknik: 0
 - M3: 37
 - BBC Technology: 24
-- The Guardian Technology: 41
-- The Register: 118
-- The Next Web: 272
+- The Guardian Technology: 40
+- The Register: 117
+- The Next Web: 274
 - Ars Technica: 0
-- TechCrunch: 152
-- Engadget: 334
+- TechCrunch: 153
+- Engadget: 335
 - The Verge: 40
 - IEEE Spectrum: 8
 - Electrek: 120
 - Hackaday: 100
-- New Atlas: 79
+- New Atlas: 80
 - Rest of World: 4
 - Gadgets 360: 0
 - TechCabal: 52
-- SVT Nyheter: 21
+- SVT Nyheter: 19
 - SVT Vetenskap: 0
 - SVT Kultur: 6
 - Expressen: 31
-- Aftonbladet: 35
-- Sveriges Radio Ekot: 22
-- Radio Sweden: 8
+- Aftonbladet: 36
+- Sveriges Radio Ekot: 21
+- Radio Sweden: 9
 - Forskning.se: 2
 - Sveriges Natur: 0
 - Warp News: 0
@@ -57,17 +54,17 @@
 - BBC Science & Environment: 11
 - The Guardian Europe: 20
 - The Guardian Science: 15
-- DW: 25
+- DW: 24
 - France 24 Europe: 11
 - Euronews: 30
 - Yle News: 5
-- RTÉ News: 64
+- RTÉ News: 65
 - ERR News: 29
 - Radio Prague International: 20
 - Notes from Poland: 4
 - DutchNews.nl: 5
 - The Brussels Times: 0
-- The Portugal News: 43
+- The Portugal News: 41
 - Positive News: 0
 - Squirrel News: 6
 - Good News from Finland: 0

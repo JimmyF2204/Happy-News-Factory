@@ -511,6 +511,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Gardaí recover stolen data following credit union breach** (RTÉ News, score 0.5)
   - Mixed headline (breach, stolen), needs a human look
   - https://www.rte.ie/news/2026/1204/1601740-credit-union-data/
-- **Man dömd för mord inspirerat av tv-serie** (Aftonbladet, score 0.5)
-  - Mixed headline (mord, dömd), needs a human look
-  - https://www.aftonbladet.se/nyheter/a/qOAXLg/man-domd-for-mord-inspirerat-av-tv-serie?utm_medium=rss

@@ -508,9 +508,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Minister: Estonia would help close Baltic Sea if Russia attacked EU, NATO** (ERR News, score 0.5)
   - Mixed headline (attacked), needs a human look
   - https://news.err.ee/1610215852/minister-estonia-would-help-close-baltic-sea-if-russia-attacked-eu-nato
-- **'I can't go home', Nepal flood survivor recalls** (BBC Science & Environment, score 0.5)
-  - Mixed headline (flood, recalls), needs a human look
-  - https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss
-- **Estonian-born man sentenced to life in Russia after fighting for Ukraine** (ERR News, score 0.5)
-  - Mixed headline (sentenced), needs a human look
-  - https://news.err.ee/1610215633/estonian-born-man-sentenced-to-life-in-russia-after-fighting-for-ukraine

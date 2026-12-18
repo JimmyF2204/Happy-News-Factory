@@ -4,12 +4,18 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Timberlake speaks of abuse as toddler in documentary** (RTÉ News, score 0.5)
+  - Mixed headline (abuse), needs a human look
+  - https://www.rte.ie/entertainment/2026/1218/1603408-timberlake-speaks-of-abuse-as-toddler-in-documentary/
 - **GPT-6.3 Astra helped find a theoretical attack on elliptic curve encryption** (The Next Web, score 0.5)
   - Mixed headline (attack), needs a human look
   - https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang
 - **AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’** (TechCrunch, score 0.5)
   - Mixed headline (concern), needs a human look
   - https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/
+- **Could inherited properties help solve Portugal’s housing crisis?** (The Portugal News, score 0.5)
+  - Mixed headline (crisis), needs a human look
+  - https://www.theportugalnews.com/news/2026-12-18/could-inherited-properties-help-solve-portugals-housing-crisis/1133124
 - **Kelly Clarkson shares honest advice on helping her kids grieve the loss of their dad during Christmas** (Upworthy, score 0.5)
   - Mixed headline (loss), needs a human look
   - https://www.upworthy.com/kelly-clarkson-shares-honest-advice-on-helping-her-kids-grieve-the-loss-of-their-dad-during-christmas/
@@ -511,6 +517,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Paramount sued for allegedly failing to protect employees from a data breach** (Engadget, score 0.5)
   - Mixed headline (allegedly, breach, failing, sued), needs a human look
   - https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/
-- **US Supreme Court won't halt Fort Hood shooter's execution** (RTÉ News, score 0.5)
-  - Mixed headline (execution, shooter, court), needs a human look
-  - https://www.rte.ie/news/us/2026/1204/1601761-us-execution/

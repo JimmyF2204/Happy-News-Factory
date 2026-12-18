@@ -2,8 +2,11 @@
 
 ## Feeds with problems
 
-- **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
+- **Ny Teknik**: no entries found (SAXParseException) (https://www.nyteknik.se/rss)
+- **The Register**: no entries found (SAXParseException) (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
@@ -27,7 +30,7 @@
 - M3: 40
 - BBC Technology: 25
 - The Guardian Technology: 40
-- The Register: 122
+- The Register: 121
 - The Next Web: 274
 - Ars Technica: 0
 - TechCrunch: 155
@@ -70,6 +73,6 @@
 - Good News from Finland: 0
 - Good News Network: 54
 - Reasons to be Cheerful: 9
-- The Optimist Daily: 19
-- The Better India: 70
+- The Optimist Daily: 21
+- The Better India: 71
 - Not All News Is Bad: 11

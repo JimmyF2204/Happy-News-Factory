@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Trump sågas av de egna: Skyddar pedofiler** (Expressen, score 0.5)
+  - Mixed headline (pedofiler), needs a human look
+  - https://www.expressen.se/nyheter/varlden/trump-sagas-av-de-egna-skyddar-pedofiler/
+- **Rekordmånga smällare smugglas in** (Aftonbladet, score 0.5)
+  - Mixed headline (smugglas), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/EbwzJG/rekordmanga-smallare-smugglas-in?utm_medium=rss
+- **Heath's restoration to 'cut fire and flood risk'** (BBC Science & Environment, score 0.5)
+  - Mixed headline (flood), needs a human look
+  - https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss
 - **Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area** (The Guardian Science, score 0.5)
   - Mixed headline (extinction, fears), needs a human look
   - https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa
@@ -490,9 +499,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Influencer Hit With Instant Karma After Dangerous Social Media Stunt In LA River Resulted In 100-Person Helicopter Rescue: “Absolute Moron”** (Bored Panda, score 0.5)
   - Mixed headline (dangerous), needs a human look
   - https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/
-- **At least 60 Narva residents need home help after Russian border closure** (ERR News, score 0.5)
-  - Mixed headline (closure), needs a human look
-  - https://news.err.ee/1610214271/at-least-60-narva-residents-need-home-help-after-russian-border-closure
-- **The survivor who still can't go home 100 days after Nepal flood** (BBC Science & Environment, score 0.5)
-  - Mixed headline (flood), needs a human look
-  - https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss

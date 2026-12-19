@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Kubas ledare om USA-hot: Helvetet väntar** (Aftonbladet, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.aftonbladet.se/nyheter/a/WmqxoL/kubas-ledare-om-usa-hot-helvetet-vantar?utm_medium=rss
+- **Erika Kirk Faces Backlash As Her Advice For Young Americans Goes Viral For All The Wrong Reasons: “Gross”** (Bored Panda, score 0.5)
+  - Mixed headline (backlash), needs a human look
+  - https://www.boredpanda.com/conservative-activist-erika-kirk-tells-americans-have-more-kids/
 - **US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud** (Engadget, score 0.5)
   - Mixed headline (convicted, fraud, soldier), needs a human look
   - https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/
@@ -511,6 +517,3 @@ To reject one or remove a published story, add its link to `block`.
 - **OpenAI and Anthropic say their discovery prompted US encryption warning** (BBC Technology, score 0.5)
   - Mixed headline (warning), needs a human look
   - https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss
-- **US official: China tested a new kind of space weapon nobody else has** (Ars Technica, score 0.5)
-  - Mixed headline (weapon), needs a human look
-  - https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/

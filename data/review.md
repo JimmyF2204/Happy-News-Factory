@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban** (TechCrunch, score 0.5)
+  - Mixed headline (surveillance), needs a human look
+  - https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/
 - **Kubas ledare om USA-hot: Helvetet väntar** (Aftonbladet, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.aftonbladet.se/nyheter/a/WmqxoL/kubas-ledare-om-usa-hot-helvetet-vantar?utm_medium=rss
@@ -514,6 +517,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Dunne is Formula 2 champion after main rival crashes** (RTÉ News, score 0.5)
   - Mixed headline (crashes), needs a human look
   - https://www.rte.ie/sport/motorsport/2026/1206/1601858-dunne-is-formula-2-champion-after-main-rival-crashes/
-- **OpenAI and Anthropic say their discovery prompted US encryption warning** (BBC Technology, score 0.5)
-  - Mixed headline (warning), needs a human look
-  - https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss

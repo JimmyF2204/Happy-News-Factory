@@ -49,6 +49,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Kelly Clarkson shares honest advice on helping her kids grieve the loss of their dad during Christmas** (Upworthy, score 0.5)
   - Mixed headline (loss), needs a human look
   - https://www.upworthy.com/kelly-clarkson-shares-honest-advice-on-helping-her-kids-grieve-the-loss-of-their-dad-during-christmas/
+- **Qatar celebrates National Day with military parade and flying soldiers** (Euronews, score 0.5)
+  - Mixed headline (military, soldiers), needs a human look
+  - https://www.euronews.com/2026/12/18/qatar-celebrates-national-day-with-military-parade-and-flying-soldiers
 - **Poland recovers first edition of groundbreaking Copernicus book stolen in 1998** (Notes from Poland, score 0.5)
   - Mixed headline (stolen), needs a human look
   - https://notesfrompoland.com/2026/12/18/poland-recovers-first-edition-of-groundbreaking-copernicus-book-stolen-in-1998/
@@ -514,6 +517,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Alleged Macron-Burnham call: What is Moscow trying to achieve?** (France 24 Europe, score 0.5)
   - Mixed headline (alleged), needs a human look
   - https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve
-- **Baltic states and France agree to boost cooperation against hybrid threats** (ERR News, score 0.5)
-  - Mixed headline (threats), needs a human look
-  - https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats

@@ -2,9 +2,10 @@
 
 ## Feeds with problems
 
-- **Ny Teknik**: HTTP 403 (https://www.nyteknik.se/rss)
-- **The Register**: HTTP 403 (https://www.theregister.com/headlines.atom)
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
+- **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
@@ -45,15 +46,15 @@
 - SVT Vetenskap: 0
 - SVT Kultur: 6
 - Expressen: 31
-- Aftonbladet: 35
-- Sveriges Radio Ekot: 21
+- Aftonbladet: 34
+- Sveriges Radio Ekot: 19
 - Radio Sweden: 9
 - Forskning.se: 2
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 4
 - BBC Science & Environment: 11
-- The Guardian Europe: 21
+- The Guardian Europe: 22
 - The Guardian Science: 16
 - DW: 24
 - France 24 Europe: 11

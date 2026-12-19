@@ -517,6 +517,3 @@ To reject one or remove a published story, add its link to `block`.
 - **More than 100 Estonian-born men killed fighting for Russia in Ukraine** (ERR News, score 0.5)
   - Mixed headline (killed), needs a human look
   - https://news.err.ee/1610216533/more-than-100-estonian-born-men-killed-fighting-for-russia-in-ukraine
-- **Europe pushes for Ukraine peace talks as Russia fuels new controversy** (France 24 Europe, score 0.5)
-  - Peace news with negative words (controversy)
-  - https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy

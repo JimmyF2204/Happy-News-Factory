@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Flooding hampers rescue at India mine after deadly blast** (RTÉ News, score 0.5)
+  - Mixed headline (deadly, blast, flooding), needs a human look
+  - https://www.rte.ie/news/world/2026/1219/1603480-india-mine-blast/
+- **De hyllar mördaren: ”Wow, det här är klasskamp”** (Aftonbladet, score 0.5)
+  - Mixed headline (mördaren), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/9BO2jw/mordet-forde-dem-samman-nu-ar-de-the-mangionistas-och-hyllar-luigi-mangione?utm_medium=rss
 - **In Ukraine, raving to survive the war** (France 24 Europe, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war
@@ -514,6 +520,3 @@ To reject one or remove a published story, add its link to `block`.
 - **‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US** (The Guardian Technology, score 0.5)
   - Mixed headline (fail, scandals), needs a human look
   - https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences
-- **Estonia's kindergartens must prepare crisis plans** (ERR News, score 0.5)
-  - Mixed headline (crisis), needs a human look
-  - https://news.err.ee/1610215939/estonia-s-kindergartens-must-prepare-crisis-plans

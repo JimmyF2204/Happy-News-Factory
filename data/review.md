@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **In Ukraine, raving to survive the war** (France 24 Europe, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war
 - **Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive** (Euronews, score 0.5)
   - Mixed headline (killing, prison, sentenced), needs a human look
   - https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive
@@ -514,6 +517,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Estonia's kindergartens must prepare crisis plans** (ERR News, score 0.5)
   - Mixed headline (crisis), needs a human look
   - https://news.err.ee/1610215939/estonia-s-kindergartens-must-prepare-crisis-plans
-- **Germany news: Wadephul urges Pakistan, China to help end Ukraine war** (DW, score 0.5)
-  - Mixed headline (war), needs a human look
-  - https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf

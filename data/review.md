@@ -19,6 +19,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive** (Euronews, score 0.5)
   - Mixed headline (killing, prison, sentenced), needs a human look
   - https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive
+- **Churchill's last surviving female spy tells how she smuggled secrets past the Nazis** (BBC News Europe, score 0.5)
+  - Mixed headline (smuggled, spy), needs a human look
+  - https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss
 - **Nya Epsteinfiler väcker hopp hos norska utredare** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (utredare), needs a human look
   - https://www.sverigesradio.se/artikel/9367799
@@ -514,6 +517,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Baltic states and France agree to boost cooperation against hybrid threats** (ERR News, score 0.5)
   - Mixed headline (threats), needs a human look
   - https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats
-- **More than 100 Estonian-born men killed fighting for Russia in Ukraine** (ERR News, score 0.5)
-  - Mixed headline (killed), needs a human look
-  - https://news.err.ee/1610216533/more-than-100-estonian-born-men-killed-fighting-for-russia-in-ukraine

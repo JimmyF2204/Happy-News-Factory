@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **62 Hilarious “Wife Bad” Posts From Husbands Who Blame Their Wives For Everything** (Bored Panda, score 0.5)
+  - Mixed headline (blame), needs a human look
+  - https://www.boredpanda.com/cringe-wife-bad-posts/
 - **Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban** (TechCrunch, score 0.5)
   - Mixed headline (surveillance), needs a human look
   - https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/

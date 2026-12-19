@@ -17,7 +17,8 @@
   "modified": "Thu, 13 Jan 2022 19:33:44 GMT"
  },
  "https://www.upworthy.com/feeds/feed.rss": {
-  "problem": "no entries found"
+  "etag": "W/\"d559d70c4dfe6972c3f74ca9c15b6ef1\"",
+  "modified": "Fri, 18 Dec 2026 22:35:23 GMT"
  },
  "https://www.boredpanda.com/feed/": {
   "etag": null,
@@ -29,7 +30,7 @@
  },
  "https://rss.upi.com/news/odd_news.rss": {
   "etag": null,
-  "modified": "Fri, 18 Dec 2026 23:41:44 GMT"
+  "modified": "Sat, 19 Dec 2026 01:13:02 GMT"
  },
  "https://feeds.skynews.com/feeds/rss/strange.xml": {
   "etag": "W/\"11df6e56a531471c5a6bafd3159ba8859f684f7fef1338ba86a0715cb4d3c5e7\"",
@@ -59,7 +60,7 @@
   "modified": null
  },
  "https://www.theguardian.com/technology/rss": {
-  "etag": "W/\"hash253929422413929856\"",
+  "etag": "W/\"hash-7183394681558459577\"",
   "modified": null
  },
  "https://www.theregister.com/headlines.atom": {
@@ -75,15 +76,15 @@
   "modified": "Fri, 18 Dec 2026 23:23:02 GMT"
  },
  "https://techcrunch.com/feed/": {
-  "etag": "W/\"4d35af50f5a1a077b80d688e1a9de596\"",
-  "modified": "Fri, 18 Dec 2026 23:08:52 GMT"
+  "etag": "W/\"358c1a557ab44d56eb997c0f2eb3a38e\"",
+  "modified": "Sat, 19 Dec 2026 01:10:26 GMT"
  },
  "https://www.engadget.com/rss.xml": {
-  "etag": "\"cdcf08fb92f291d883eb25dc0c70acbe\"",
-  "modified": "Fri, 18 Dec 2026 17:49:55 GMT"
+  "etag": "\"128d1fd947b82b300f7fe0ed6bfc7784\"",
+  "modified": "Fri, 18 Dec 2026 19:05:12 GMT"
  },
  "https://www.theverge.com/rss/index.xml": {
-  "etag": "W/\"504eaa2d59c448e81a1936c527f75e86\"",
+  "etag": "W/\"65cf92f7a955defcb724e0c875ea1bcb\"",
   "modified": null
  },
  "https://spectrum.ieee.org/feeds/feed.rss": {
@@ -95,16 +96,16 @@
   "modified": "Fri, 18 Dec 2026 22:58:20 GMT"
  },
  "https://hackaday.com/blog/feed/": {
-  "etag": "W/\"94d04d39536b33012de68dddf0ac0cf3\"",
-  "modified": "Fri, 18 Dec 2026 22:59:47 GMT"
+  "etag": "W/\"31bfef8bd721e62047d8db160a5be501\"",
+  "modified": "Sat, 19 Dec 2026 01:01:51 GMT"
  },
  "https://newatlas.com/index.rss": {
   "etag": null,
-  "modified": "Fri, 18 Dec 2026 23:39:17 GMT"
+  "modified": "Sat, 19 Dec 2026 01:13:52 GMT"
  },
  "https://restofworld.org/feed/latest/": {
   "etag": null,
-  "modified": "Fri, 18 Dec 2026 23:39:09 GMT"
+  "modified": "Sat, 19 Dec 2026 01:09:31 GMT"
  },
  "https://www.gadgets360.com/rss/feeds": {
   "problem": "HTTP 403"
@@ -126,7 +127,7 @@
   "modified": null
  },
  "https://feeds.expressen.se/nyheter/": {
-  "etag": "W/\"37bb-vogGJJu4uOBU8MoIpVirKGxsVh4\"",
+  "etag": "W/\"3973-ucxeljC8hMAIYCrqdBHSwuhlsxU\"",
   "modified": null
  },
  "https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/": {
@@ -142,7 +143,8 @@
   "modified": null
  },
  "https://www.forskning.se/feed/": {
-  "problem": "no entries found"
+  "etag": "\"7d5efc410957cdf8d95ff9b7255ac558\"",
+  "modified": "Fri, 18 Dec 2026 17:59:31 GMT"
  },
  "https://www.sverigesnatur.org/feed/": {
   "etag": "W/\"97f0fdb7510537432685dcfcccb1c49b\"",
@@ -160,11 +162,11 @@
   "modified": null
  },
  "https://www.theguardian.com/world/europe-news/rss": {
-  "etag": "W/\"hash-7121294018421626808\"",
+  "etag": "W/\"hash8145600077123824703\"",
   "modified": null
  },
  "https://www.theguardian.com/science/rss": {
-  "etag": "W/\"hash-6816626620445227138\"",
+  "etag": "W/\"hash-2721891410456307668\"",
   "modified": null
  },
  "https://rss.dw.com/rdf/rss-en-all": {
@@ -180,19 +182,19 @@
   "modified": "Fri, 18 Dec 2026 17:09:11 GMT"
  },
  "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS": {
-  "etag": "W/\"2934-om1+rUI9I/yGV3MCwngNn8Ke1T4\"",
+  "etag": "W/\"2934-b5A+n+ZD6aQhriDKSgbp+aWN6R0\"",
   "modified": null
  },
  "https://www.rte.ie/feeds/rss/?index=/news/": {
   "etag": null,
-  "modified": "Fri, 18 Dec 2026 22:34:42 GMT"
+  "modified": "Sat, 19 Dec 2026 00:48:33 GMT"
  },
  "https://news.err.ee/rss": {
   "problem": "HTTP 403"
  },
  "https://english.radio.cz/rcz-rss/en": {
-  "etag": "\"1797635951-1\"",
-  "modified": "Fri, 18 Dec 2026 23:19:11 GMT"
+  "etag": "\"1797641360-1\"",
+  "modified": "Sat, 19 Dec 2026 00:49:20 GMT"
  },
  "https://notesfrompoland.com/feed/": {
   "etag": "\"aa377ff9ca41e5d65bb1cfea17d24643-gzip\"",
@@ -232,8 +234,7 @@
   "modified": "Fri, 18 Dec 2026 00:00:51 GMT"
  },
  "https://www.thebetterindia.com/feed/": {
-  "etag": null,
-  "modified": "Fri, 18 Dec 2026 14:32:10 GMT"
+  "problem": "no entries found"
  },
  "https://notallnewsisbad.com/feed/": {
   "etag": null,

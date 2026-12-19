@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Nya Epsteinfiler väcker hopp hos norska utredare** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (utredare), needs a human look
+  - https://www.sverigesradio.se/artikel/9367799
 - **Luigi Mangione gets 35 years in prison over healthcare CEO killing** (DW, score 0.5)
   - Mixed headline (killing, prison), needs a human look
   - https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf

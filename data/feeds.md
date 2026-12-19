@@ -2,16 +2,13 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
-- **The Register**: no entries found (SAXParseException) (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
-- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -24,8 +21,8 @@
 - Laughing Squid: 36
 - UPI Odd News: 45
 - Sky News Offbeat: 1
-- Talent Recap: 21
-- Feber: 337
+- Talent Recap: 22
+- Feber: 338
 - SweClockers: 60
 - Ny Teknik: 0
 - M3: 37
@@ -34,13 +31,13 @@
 - The Register: 116
 - The Next Web: 277
 - Ars Technica: 0
-- TechCrunch: 151
-- Engadget: 345
-- The Verge: 37
+- TechCrunch: 150
+- Engadget: 346
+- The Verge: 36
 - IEEE Spectrum: 8
 - Electrek: 122
 - Hackaday: 100
-- New Atlas: 80
+- New Atlas: 79
 - Rest of World: 4
 - Gadgets 360: 0
 - TechCabal: 51
@@ -48,7 +45,7 @@
 - SVT Vetenskap: 0
 - SVT Kultur: 6
 - Expressen: 31
-- Aftonbladet: 35
+- Aftonbladet: 37
 - Sveriges Radio Ekot: 20
 - Radio Sweden: 9
 - Forskning.se: 2
@@ -63,7 +60,7 @@
 - Euronews: 26
 - Yle News: 5
 - RTÉ News: 64
-- ERR News: 30
+- ERR News: 31
 - Radio Prague International: 22
 - Notes from Poland: 4
 - DutchNews.nl: 5
@@ -72,7 +69,7 @@
 - Positive News: 0
 - Squirrel News: 6
 - Good News from Finland: 0
-- Good News Network: 53
+- Good News Network: 52
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 22
 - The Better India: 70

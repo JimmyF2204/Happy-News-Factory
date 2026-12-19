@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive** (Euronews, score 0.5)
+  - Mixed headline (killing, prison, sentenced), needs a human look
+  - https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive
 - **Nya Epsteinfiler väcker hopp hos norska utredare** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (utredare), needs a human look
   - https://www.sverigesradio.se/artikel/9367799
@@ -514,9 +517,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Germany news: Wadephul urges Pakistan, China to help end Ukraine war** (DW, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf
-- **The ousting of Spain’s socialists must alert the left in France and Italy to lessons of success and failure | Steve Bloomfield** (The Guardian Europe, score 0.5)
-  - Mixed headline (failure), needs a human look
-  - https://www.theguardian.com/commentisfree/2026/dec/05/spain-socialists-france-italy-progressives-pedro-sanchez
-- **Who killed Robert Boulin? Nearly 50 years on, family of French minister hopes to find out** (The Guardian Europe, score 0.5)
-  - Mixed headline (killed), needs a human look
-  - https://www.theguardian.com/world/2026/dec/05/who-killed-robert-boulin-50-years-on-family-hopes-to-find-out

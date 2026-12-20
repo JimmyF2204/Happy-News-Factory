@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Rikspolischefen: Lyckats reducera gängen kraftigt** (Aftonbladet, score 0.5)
+  - Mixed headline (gängen), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/6PkyAo/rikspolischefen-lyckats-reducera-gangen-kraftigt?utm_medium=rss
+- **India news: Army divers join rescue efforts at coal mine** (DW, score 0.5)
+  - Mixed headline (army), needs a human look
+  - https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf
 - **Krismöten i FN – har ingen ny ledare** (Aftonbladet, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.aftonbladet.se/nyheter/a/6PkyvQ/krismoten-i-fn-har-ingen-ny-ledare?utm_medium=rss

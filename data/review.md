@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukrainian Holodomor survivor, 102, remembers losing family to famine** (DW, score 0.5)
+  - Mixed headline (famine, losing), needs a human look
+  - https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf
 - **Israel: Eisenkot 'won't surrender' after violent far-right protests** (DW, score 0.5)
   - Mixed headline (protests, violent), needs a human look
   - https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf

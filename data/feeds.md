@@ -2,14 +2,21 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **SVT Nyheter**: HTTP 403 (https://www.svt.se/nyheter/rss.xml)
+- **SVT Vetenskap**: HTTP 403 (https://www.svt.se/nyheter/vetenskap/rss.xml)
+- **SVT Kultur**: HTTP 403 (https://www.svt.se/kultur/rss.xml)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
+- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
-- **ERR News**: HTTP 403 (https://news.err.ee/rss)
+- **France 24 Europe**: HTTP 403 (https://www.france24.com/en/europe/rss)
+- **DutchNews.nl**: could not be read (TimeoutError) (https://www.dutchnews.nl/feed/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
-- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
+- **Reasons to be Cheerful**: HTTP 403 (https://reasonstobecheerful.world/feed/)
 
 ## Published stories per feed
 
@@ -33,7 +40,7 @@
 - The Next Web: 278
 - Ars Technica: 0
 - TechCrunch: 152
-- Engadget: 338
+- Engadget: 336
 - The Verge: 36
 - IEEE Spectrum: 8
 - Electrek: 122
@@ -46,7 +53,7 @@
 - SVT Vetenskap: 0
 - SVT Kultur: 7
 - Expressen: 28
-- Aftonbladet: 32
+- Aftonbladet: 31
 - Sveriges Radio Ekot: 23
 - Radio Sweden: 9
 - Forskning.se: 2
@@ -70,7 +77,7 @@
 - Positive News: 0
 - Squirrel News: 6
 - Good News from Finland: 0
-- Good News Network: 50
+- Good News Network: 51
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 22
 - The Better India: 69

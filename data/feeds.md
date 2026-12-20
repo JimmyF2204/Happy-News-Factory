@@ -2,19 +2,14 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
-- **Ny Teknik**: no entries found (SAXParseException) (https://www.nyteknik.se/rss)
-- **The Register**: no entries found (SAXParseException) (https://www.theregister.com/headlines.atom)
+- **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **SVT Nyheter**: HTTP 403 (https://www.svt.se/nyheter/rss.xml)
-- **SVT Vetenskap**: HTTP 403 (https://www.svt.se/nyheter/vetenskap/rss.xml)
-- **SVT Kultur**: HTTP 403 (https://www.svt.se/kultur/rss.xml)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -24,7 +19,7 @@
 - Tank's Good News: 0
 - Upworthy: 162
 - Bored Panda: 273
-- Laughing Squid: 35
+- Laughing Squid: 36
 - UPI Odd News: 45
 - Sky News Offbeat: 1
 - Talent Recap: 21
@@ -33,25 +28,25 @@
 - Ny Teknik: 0
 - M3: 36
 - BBC Technology: 22
-- The Guardian Technology: 37
+- The Guardian Technology: 38
 - The Register: 115
 - The Next Web: 276
 - Ars Technica: 0
 - TechCrunch: 152
-- Engadget: 334
+- Engadget: 335
 - The Verge: 36
 - IEEE Spectrum: 8
 - Electrek: 123
 - Hackaday: 99
-- New Atlas: 80
+- New Atlas: 81
 - Rest of World: 4
 - Gadgets 360: 0
-- TechCabal: 52
+- TechCabal: 51
 - SVT Nyheter: 21
 - SVT Vetenskap: 0
 - SVT Kultur: 7
 - Expressen: 28
-- Aftonbladet: 34
+- Aftonbladet: 33
 - Sveriges Radio Ekot: 21
 - Radio Sweden: 9
 - Forskning.se: 2

@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Krismöten i FN – har ingen ny ledare** (Aftonbladet, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.aftonbladet.se/nyheter/a/6PkyvQ/krismoten-i-fn-har-ingen-ny-ledare?utm_medium=rss
+- **Trots terrorn – nu hyllas ”Järn-Felix” igen i Ryssland** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (terrorn), needs a human look
+  - https://www.sverigesradio.se/artikel/9368079
+- **Omar överlevde det brutala fängelset - återvände dit för första gången** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (fängelset), needs a human look
+  - https://www.sverigesradio.se/artikel/9368703
 - **62 Hilarious “Wife Bad” Posts From Husbands Who Blame Their Wives For Everything** (Bored Panda, score 0.5)
   - Mixed headline (blame), needs a human look
   - https://www.boredpanda.com/cringe-wife-bad-posts/

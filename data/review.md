@@ -4,6 +4,18 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Investigation reveals French students sent to help Israeli army** (France 24 Europe, score 0.5)
+  - Mixed headline (army, investigation), needs a human look
+  - https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army
+- **Putins ”stolthet och glädje” under attack – igen** (Expressen, score 0.5)
+  - Mixed headline (attack), needs a human look
+  - https://www.expressen.se/nyheter/varlden/putins-stolthet-och-gladje-under-attack-igen/
+- **Awkward, grainy video of high school in 1989 is flooding Gen Xers with the happiest memories** (Upworthy, score 0.5)
+  - Mixed headline (flooding), needs a human look
+  - https://www.upworthy.com/grainy-high-school-clip-from-1989-gen-x-happiest-memories-ex1/
+- **How embracing the ‘Empty Boat Theory’ can help you keep anger and anxiety in check** (Upworthy, score 0.5)
+  - Mixed headline (anger), needs a human look
+  - https://www.upworthy.com/how-embracing-the-empty-boat-theory-can-keep-anger-and-anxiety-in-check-ex1/
 - **Ukrainian Holodomor survivor, 102, remembers losing family to famine** (DW, score 0.5)
   - Mixed headline (famine, losing), needs a human look
   - https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf

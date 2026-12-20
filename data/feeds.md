@@ -2,21 +2,13 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **SVT Nyheter**: HTTP 403 (https://www.svt.se/nyheter/rss.xml)
-- **SVT Vetenskap**: HTTP 403 (https://www.svt.se/nyheter/vetenskap/rss.xml)
-- **SVT Kultur**: HTTP 403 (https://www.svt.se/kultur/rss.xml)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
-- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
-- **France 24 Europe**: HTTP 403 (https://www.france24.com/en/europe/rss)
-- **DutchNews.nl**: could not be read (TimeoutError) (https://www.dutchnews.nl/feed/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
-- **Reasons to be Cheerful**: HTTP 403 (https://reasonstobecheerful.world/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -24,13 +16,13 @@
 - Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 163
+- Upworthy: 162
 - Bored Panda: 273
 - Laughing Squid: 36
 - UPI Odd News: 45
 - Sky News Offbeat: 1
 - Talent Recap: 22
-- Feber: 343
+- Feber: 344
 - SweClockers: 61
 - Ny Teknik: 0
 - M3: 37
@@ -39,12 +31,12 @@
 - The Register: 115
 - The Next Web: 278
 - Ars Technica: 0
-- TechCrunch: 152
-- Engadget: 336
+- TechCrunch: 151
+- Engadget: 335
 - The Verge: 36
 - IEEE Spectrum: 8
 - Electrek: 122
-- Hackaday: 99
+- Hackaday: 98
 - New Atlas: 80
 - Rest of World: 4
 - Gadgets 360: 0

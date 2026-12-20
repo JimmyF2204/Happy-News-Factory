@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Serbia to seek international help over arms factory blast** (DW, score 0.5)
+  - Mixed headline (blast), needs a human look
+  - https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf
 - **Investigation reveals French students sent to help Israeli army** (France 24 Europe, score 0.5)
   - Mixed headline (army, investigation), needs a human look
   - https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army
@@ -19,6 +22,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Ukrainian Holodomor survivor, 102, remembers losing family to famine** (DW, score 0.5)
   - Mixed headline (famine, losing), needs a human look
   - https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf
+- **Mystery Good Samaritan Who Rushed To Help Tourist Brutally Beaten In Random West Hollywood Attack Turns Out To Be A Famous TV Heartthrob** (Bored Panda, score 0.5)
+  - Mixed headline (attack), needs a human look
+  - https://www.boredpanda.com/dating-show-star-cj-franco-saves-beaten-tourist-west-hollywood/
 - **Israel: Eisenkot 'won't surrender' after violent far-right protests** (DW, score 0.5)
   - Mixed headline (protests, violent), needs a human look
   - https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf

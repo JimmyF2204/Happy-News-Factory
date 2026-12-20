@@ -526,6 +526,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Sipri: Rekordår för världens vapenjättar** (Aftonbladet, score 0.5)
   - Mixed headline (vapenjättar), needs a human look
   - https://www.aftonbladet.se/nyheter/a/0vKJG0/sipri-rekordar-for-varldens-vapenjattar?utm_medium=rss
-- **Rescuers saved a baby walrus from certain death. Here’s why they can’t return him to the wild** (Upworthy, score 0.5)
-  - Mixed headline (death), needs a human look
-  - https://www.upworthy.com/rescuers-saved-a-baby-walrus-from-certain-death-heres-why-they-cant-return-him-to-the-wild/

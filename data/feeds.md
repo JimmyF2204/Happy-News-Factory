@@ -2,14 +2,14 @@
 
 ## Feeds with problems
 
-- **Ny Teknik**: HTTP 403 (https://www.nyteknik.se/rss)
-- **The Register**: HTTP 403 (https://www.theregister.com/headlines.atom)
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
+- **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
-- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -17,26 +17,26 @@
 - Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 162
-- Bored Panda: 272
+- Upworthy: 159
+- Bored Panda: 273
 - Laughing Squid: 36
 - UPI Odd News: 45
 - Sky News Offbeat: 1
 - Talent Recap: 22
-- Feber: 340
+- Feber: 342
 - SweClockers: 61
 - Ny Teknik: 0
-- M3: 36
+- M3: 37
 - BBC Technology: 22
 - The Guardian Technology: 37
 - The Register: 115
-- The Next Web: 275
+- The Next Web: 276
 - Ars Technica: 0
 - TechCrunch: 151
 - Engadget: 337
 - The Verge: 36
 - IEEE Spectrum: 8
-- Electrek: 123
+- Electrek: 122
 - Hackaday: 99
 - New Atlas: 80
 - Rest of World: 4
@@ -47,12 +47,12 @@
 - SVT Kultur: 7
 - Expressen: 28
 - Aftonbladet: 32
-- Sveriges Radio Ekot: 21
+- Sveriges Radio Ekot: 23
 - Radio Sweden: 9
 - Forskning.se: 2
 - Sveriges Natur: 0
 - Warp News: 0
-- BBC News Europe: 4
+- BBC News Europe: 3
 - BBC Science & Environment: 11
 - The Guardian Europe: 19
 - The Guardian Science: 16
@@ -70,7 +70,7 @@
 - Positive News: 0
 - Squirrel News: 6
 - Good News from Finland: 0
-- Good News Network: 49
+- Good News Network: 50
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 22
 - The Better India: 69

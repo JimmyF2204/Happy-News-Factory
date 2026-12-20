@@ -529,9 +529,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Government considering banning kratom sales, health minister says** (Radio Prague International, score 0.5)
   - Mixed headline (banning), needs a human look
   - https://english.radio.cz/government-considering-banning-kratom-sales-health-minister-says-8904528
-- **Steam's canceled Next Fest leaves indie developers scrambling to survive** (Ars Technica, score 0.5)
-  - Mixed headline (canceled), needs a human look
-  - https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/
-- **Serbiens förre ledare uppmanar till bojkott av presidentvalet** (Sveriges Radio Ekot, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://www.sverigesradio.se/artikel/9356899

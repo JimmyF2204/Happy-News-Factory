@@ -535,6 +535,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Serbiens förre ledare uppmanar till bojkott av presidentvalet** (Sveriges Radio Ekot, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.sverigesradio.se/artikel/9356899
-- **Dunne is Formula 2 champion after main rival crashes** (RTÉ News, score 0.5)
-  - Mixed headline (crashes), needs a human look
-  - https://www.rte.ie/sport/motorsport/2026/1206/1601858-dunne-is-formula-2-champion-after-main-rival-crashes/

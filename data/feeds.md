@@ -2,8 +2,15 @@
 
 ## Feeds with problems
 
-- **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
+- **Ny Teknik**: no entries found (SAXParseException) (https://www.nyteknik.se/rss)
+- **The Register**: no entries found (SAXParseException) (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **SVT Nyheter**: HTTP 403 (https://www.svt.se/nyheter/rss.xml)
+- **SVT Vetenskap**: HTTP 403 (https://www.svt.se/nyheter/vetenskap/rss.xml)
+- **SVT Kultur**: HTTP 403 (https://www.svt.se/kultur/rss.xml)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
+- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
@@ -17,11 +24,11 @@
 - Tank's Good News: 0
 - Upworthy: 162
 - Bored Panda: 273
-- Laughing Squid: 36
+- Laughing Squid: 35
 - UPI Odd News: 45
 - Sky News Offbeat: 1
-- Talent Recap: 22
-- Feber: 342
+- Talent Recap: 21
+- Feber: 341
 - SweClockers: 61
 - Ny Teknik: 0
 - M3: 36
@@ -31,7 +38,7 @@
 - The Next Web: 276
 - Ars Technica: 0
 - TechCrunch: 152
-- Engadget: 335
+- Engadget: 334
 - The Verge: 36
 - IEEE Spectrum: 8
 - Electrek: 123
@@ -43,7 +50,7 @@
 - SVT Nyheter: 21
 - SVT Vetenskap: 0
 - SVT Kultur: 7
-- Expressen: 29
+- Expressen: 28
 - Aftonbladet: 34
 - Sveriges Radio Ekot: 21
 - Radio Sweden: 9
@@ -60,16 +67,16 @@
 - Yle News: 5
 - RTÉ News: 62
 - ERR News: 30
-- Radio Prague International: 22
+- Radio Prague International: 21
 - Notes from Poland: 4
 - DutchNews.nl: 5
 - The Brussels Times: 0
-- The Portugal News: 51
+- The Portugal News: 50
 - Positive News: 0
 - Squirrel News: 6
 - Good News from Finland: 0
-- Good News Network: 51
+- Good News Network: 50
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 22
-- The Better India: 68
+- The Better India: 69
 - Not All News Is Bad: 11

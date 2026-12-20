@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Israel: Eisenkot 'won't surrender' after violent far-right protests** (DW, score 0.5)
+  - Mixed headline (protests, violent), needs a human look
+  - https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf
 - **Rikspolischefen: Lyckats reducera gängen kraftigt** (Aftonbladet, score 0.5)
   - Mixed headline (gängen), needs a human look
   - https://www.aftonbladet.se/nyheter/a/6PkyAo/rikspolischefen-lyckats-reducera-gangen-kraftigt?utm_medium=rss
@@ -526,6 +529,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Rescuers saved a baby walrus from certain death. Here’s why they can’t return him to the wild** (Upworthy, score 0.5)
   - Mixed headline (death), needs a human look
   - https://www.upworthy.com/rescuers-saved-a-baby-walrus-from-certain-death-heres-why-they-cant-return-him-to-the-wild/
-- **Government considering banning kratom sales, health minister says** (Radio Prague International, score 0.5)
-  - Mixed headline (banning), needs a human look
-  - https://english.radio.cz/government-considering-banning-kratom-sales-health-minister-says-8904528

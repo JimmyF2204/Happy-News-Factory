@@ -7,6 +7,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Rikspolischefen: Lyckats reducera gängen kraftigt** (Aftonbladet, score 0.5)
   - Mixed headline (gängen), needs a human look
   - https://www.aftonbladet.se/nyheter/a/6PkyAo/rikspolischefen-lyckats-reducera-gangen-kraftigt?utm_medium=rss
+- **‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams** (The Guardian Technology, score 0.5)
+  - Mixed headline (scams), needs a human look
+  - https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams
 - **India news: Army divers join rescue efforts at coal mine** (DW, score 0.5)
   - Mixed headline (army), needs a human look
   - https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf

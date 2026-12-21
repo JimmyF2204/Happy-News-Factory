@@ -4,12 +4,18 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **French pilot Killian Rousseau wins Drone Racing World Cup in Macau** (Euronews, score 0.5)
+  - Mixed headline (killian), needs a human look
+  - https://www.euronews.com/video/2026/12/21/french-pilot-killian-rousseau-wins-drone-racing-world-cup-in-macau
 - **Larm om tiotals döda i ras i guldgruva** (Aftonbladet, score 0.5)
   - Mixed headline (döda, larm), needs a human look
   - https://www.aftonbladet.se/nyheter/a/j3zXE0/larm-om-tiotals-doda-i-ras-i-guldgruva?utm_medium=rss
 - **The world is failing to protect children in conflict zones, warns education expert** (Euronews, score 0.5)
   - Mixed headline (conflict, failing, warns), needs a human look
   - https://www.euronews.com/2026/12/21/the-world-is-failing-to-protect-children-in-conflict-zones-warns-education-expert
+- **European investigators to help Serbia establish cause of deadly explosion** (BBC News Europe, score 0.5)
+  - Mixed headline (deadly, explosion, investigators), needs a human look
+  - https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss
 - **EU sends experts to Serbia to help investigate explosives factory blasts** (The Guardian Europe, score 0.5)
   - Mixed headline (blasts, explosives, investigate), needs a human look
   - https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts
@@ -532,9 +538,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Smugglade kokain till Malmö – hjälpte polisen** (Aftonbladet, score 0.5)
   - Mixed headline (smugglade), needs a human look
   - https://www.aftonbladet.se/nyheter/a/dJl81O/smugglade-kokain-till-malmo-hjalpte-polisen?utm_medium=rss
-- **The Beatles gave Ringo a little help on a song. The last note was the part he feared.** (Upworthy, score 0.5)
-  - Mixed headline (feared), needs a human look
-  - https://www.upworthy.com/the-beatles-gave-ringo-a-little-help-on-a-song-the-last-note-was-the-part-he-feared/
-- **Buschs ord om intrånget: ”Lyckades få ut honom”** (Expressen, score 0.5)
-  - Mixed headline (intrånget), needs a human look
-  - https://www.expressen.se/nyheter/politik/buschs-ord-om-intranget--lyckades-fa-ut-honom/

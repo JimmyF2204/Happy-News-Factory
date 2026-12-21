@@ -541,6 +541,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon** (Euronews, score 0.5)
   - Mixed headline (epidemics, fears, outbreak), needs a human look
   - https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon
-- **80 Wild Wedding Fails That Definitely Didn’t Make The Highlight Reel** (Bored Panda, score 0.5)
-  - Mixed headline (fails), needs a human look
-  - https://www.boredpanda.com/embarrassing-wedding-moments/

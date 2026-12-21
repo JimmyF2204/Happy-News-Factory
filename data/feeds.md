@@ -2,12 +2,16 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
+- **The Register**: no entries found (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **Reasons to be Cheerful**: HTTP 403 (https://reasonstobecheerful.world/feed/)
 
 ## Published stories per feed
 
@@ -16,18 +20,18 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 158
-- Bored Panda: 271
+- Bored Panda: 276
 - Laughing Squid: 36
 - UPI Odd News: 45
 - Sky News Offbeat: 1
 - Talent Recap: 22
-- Feber: 344
+- Feber: 342
 - SweClockers: 61
 - Ny Teknik: 0
-- M3: 37
+- M3: 36
 - BBC Technology: 21
-- The Guardian Technology: 37
-- The Register: 114
+- The Guardian Technology: 38
+- The Register: 113
 - The Next Web: 277
 - Ars Technica: 0
 - TechCrunch: 153
@@ -35,7 +39,7 @@
 - The Verge: 36
 - IEEE Spectrum: 8
 - Electrek: 123
-- Hackaday: 98
+- Hackaday: 99
 - New Atlas: 77
 - Rest of World: 4
 - Gadgets 360: 0
@@ -51,14 +55,14 @@
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 3
-- BBC Science & Environment: 11
-- The Guardian Europe: 21
+- BBC Science & Environment: 10
+- The Guardian Europe: 20
 - The Guardian Science: 16
 - DW: 24
 - France 24 Europe: 9
 - Euronews: 26
 - Yle News: 5
-- RTÉ News: 61
+- RTÉ News: 63
 - ERR News: 30
 - Radio Prague International: 20
 - Notes from Poland: 4

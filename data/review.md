@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Former hurler says uncle's abuse conviction 'biggest win'** (RTÉ News, score 0.5)
+  - Mixed headline (abuse, conviction), needs a human look
+  - https://www.rte.ie/news/courts/2026/1221/1603721-uncle-abuse/
+- **How the RAM crisis is destroying budget-friendly tech** (Engadget, score 0.5)
+  - Mixed headline (crisis, destroying), needs a human look
+  - https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/
 - **Krypto-vd: Så skyddar du dig mot rånarna** (Aftonbladet, score 0.5)
   - Mixed headline (rånarna), needs a human look
   - https://www.aftonbladet.se/nyheter/a/wd80gd/krypto-vd-sa-skyddar-du-dig-mot-ranarna?utm_medium=rss

@@ -544,9 +544,3 @@ To reject one or remove a published story, add its link to `block`.
 - **80 Wild Wedding Fails That Definitely Didn’t Make The Highlight Reel** (Bored Panda, score 0.5)
   - Mixed headline (fails), needs a human look
   - https://www.boredpanda.com/embarrassing-wedding-moments/
-- **‘No one is helping them’: parents fear for children’s future as French school protests continue** (The Guardian Europe, score 0.5)
-  - Mixed headline (fear, protests), needs a human look
-  - https://www.theguardian.com/world/2026/dec/07/parents-fear-children-future-french-school-protests
-- **Historisk utbyggnad av svenska fängelser – ska byggas mitt i bostadsområdet** (SVT Nyheter, score 0.5)
-  - Mixed headline (fängelser), needs a human look
-  - https://www.svt.se/nyheter/lokalt/smaland/historisk-utbyggnad-av-svenska-fangelser-ska-byggas-mitt-i-bostadsomradet

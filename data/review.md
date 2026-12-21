@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Krypto-vd: Så skyddar du dig mot rånarna** (Aftonbladet, score 0.5)
+  - Mixed headline (rånarna), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/wd80gd/krypto-vd-sa-skyddar-du-dig-mot-ranarna?utm_medium=rss
+- **How a common mineral could help Europe’s ski resorts hold off climate crisis** (The Guardian Europe, score 0.5)
+  - Mixed headline (crisis), needs a human look
+  - https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis
 - **Look: Second missing capybara recovered in Thailand** (UPI Odd News, score 0.5)
   - Mixed headline (missing), needs a human look
   - https://www.upi.com/Odd_News/2026/12/21/thailand-escaped-capybaras-found/3431797872419/

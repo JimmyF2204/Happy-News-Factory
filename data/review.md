@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Larm om tiotals döda i ras i guldgruva** (Aftonbladet, score 0.5)
+  - Mixed headline (döda, larm), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/j3zXE0/larm-om-tiotals-doda-i-ras-i-guldgruva?utm_medium=rss
+- **The world is failing to protect children in conflict zones, warns education expert** (Euronews, score 0.5)
+  - Mixed headline (conflict, failing, warns), needs a human look
+  - https://www.euronews.com/2026/12/21/the-world-is-failing-to-protect-children-in-conflict-zones-warns-education-expert
 - **EU sends experts to Serbia to help investigate explosives factory blasts** (The Guardian Europe, score 0.5)
   - Mixed headline (blasts, explosives, investigate), needs a human look
   - https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts

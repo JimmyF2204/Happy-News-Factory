@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **EU sends experts to Serbia to help investigate explosives factory blasts** (The Guardian Europe, score 0.5)
+  - Mixed headline (blasts, explosives, investigate), needs a human look
+  - https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts
 - **Pope urges Vatican to do more to help abuse survivors** (RTÉ News, score 0.5)
   - Mixed headline (abuse), needs a human look
   - https://www.rte.ie/news/world/2026/1221/1603637-pope-abuse-survivors/
@@ -529,6 +532,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Buschs ord om intrånget: ”Lyckades få ut honom”** (Expressen, score 0.5)
   - Mixed headline (intrånget), needs a human look
   - https://www.expressen.se/nyheter/politik/buschs-ord-om-intranget--lyckades-fa-ut-honom/
-- **Unga har mindre sex – larmet om lyckan** (Aftonbladet, score 0.5)
-  - Mixed headline (larmet), needs a human look
-  - https://www.aftonbladet.se/nyheter/a/8P6oLr/micael-dahlen-lyckoprofessor-om-att-unga-har-sex-senare-uppenbar-risk?utm_medium=rss

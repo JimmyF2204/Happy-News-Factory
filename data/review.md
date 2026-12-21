@@ -529,9 +529,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Ukraine: Facial prostheses help soldiers and civilians rebuild their lives** (Euronews, score 0.5)
   - Mixed headline (soldiers), needs a human look
   - https://www.euronews.com/video/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives
-- **40 Darkly Funny Comics By ‘War And Peas’ That Take Unexpected Turns (New Pics)** (Bored Panda, score 0.5)
-  - Mixed headline (war), needs a human look
-  - https://www.boredpanda.com/dark-funny-comics-unexpected-twists-war-and-peas-part-12/
-- **LG Energy Solution restarts seven US battery plants after cyberattack** (The Next Web, score 0.5)
-  - Mixed headline (cyberattack), needs a human look
-  - https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart

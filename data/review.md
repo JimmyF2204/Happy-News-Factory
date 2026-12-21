@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Pope urges Vatican to do more to help abuse survivors** (RTÉ News, score 0.5)
+  - Mixed headline (abuse), needs a human look
+  - https://www.rte.ie/news/world/2026/1221/1603637-pope-abuse-survivors/
+- **De ska rädda dig om kriget kommer** (Aftonbladet, score 0.5)
+  - Mixed headline (kriget), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/mM1aRE/de-ska-radda-dig-om-kriget-kommer?utm_medium=rss
 - **Björn hjälper till när Nepal bygger nytt efter katastrofen** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (katastrofen), needs a human look
   - https://www.sverigesradio.se/artikel/9368663
@@ -526,6 +532,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Unga har mindre sex – larmet om lyckan** (Aftonbladet, score 0.5)
   - Mixed headline (larmet), needs a human look
   - https://www.aftonbladet.se/nyheter/a/8P6oLr/micael-dahlen-lyckoprofessor-om-att-unga-har-sex-senare-uppenbar-risk?utm_medium=rss
-- **Ukraine: Facial prostheses help soldiers and civilians rebuild their lives** (Euronews, score 0.5)
-  - Mixed headline (soldiers), needs a human look
-  - https://www.euronews.com/video/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives

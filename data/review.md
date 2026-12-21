@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Live: Macron to visit French peacekeepers in Lebanon as tensions rise** (France 24 Europe, score 0.5)
+  - Mixed headline (tensions), needs a human look
+  - https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise
 - **First next-gen weight-loss drug of its kind hits US shelves within weeks** (New Atlas, score 0.5)
   - Mixed headline (loss), needs a human look
   - https://newatlas.com/diet-nutrition/first-next-gen-weight-loss-drug/

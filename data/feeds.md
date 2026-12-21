@@ -2,16 +2,14 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **The Register**: no entries found (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
-- **Reasons to be Cheerful**: HTTP 403 (https://reasonstobecheerful.world/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -20,30 +18,30 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 158
-- Bored Panda: 276
+- Bored Panda: 277
 - Laughing Squid: 36
 - UPI Odd News: 45
 - Sky News Offbeat: 1
 - Talent Recap: 22
-- Feber: 342
-- SweClockers: 61
+- Feber: 340
+- SweClockers: 60
 - Ny Teknik: 0
 - M3: 36
 - BBC Technology: 21
 - The Guardian Technology: 38
-- The Register: 113
-- The Next Web: 277
+- The Register: 112
+- The Next Web: 279
 - Ars Technica: 0
 - TechCrunch: 153
 - Engadget: 329
 - The Verge: 36
 - IEEE Spectrum: 8
 - Electrek: 123
-- Hackaday: 99
+- Hackaday: 100
 - New Atlas: 77
 - Rest of World: 4
 - Gadgets 360: 0
-- TechCabal: 51
+- TechCabal: 53
 - SVT Nyheter: 22
 - SVT Vetenskap: 0
 - SVT Kultur: 7
@@ -60,15 +58,15 @@
 - The Guardian Science: 16
 - DW: 24
 - France 24 Europe: 9
-- Euronews: 26
+- Euronews: 25
 - Yle News: 5
-- RTÉ News: 63
-- ERR News: 30
+- RTÉ News: 61
+- ERR News: 31
 - Radio Prague International: 20
 - Notes from Poland: 4
 - DutchNews.nl: 6
 - The Brussels Times: 0
-- The Portugal News: 50
+- The Portugal News: 49
 - Positive News: 0
 - Squirrel News: 6
 - Good News from Finland: 0

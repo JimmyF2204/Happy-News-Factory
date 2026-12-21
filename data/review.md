@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Björn hjälper till när Nepal bygger nytt efter katastrofen** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (katastrofen), needs a human look
+  - https://www.sverigesradio.se/artikel/9368663
 - **Live: Macron to visit French peacekeepers in Lebanon as tensions rise** (France 24 Europe, score 0.5)
   - Mixed headline (tensions), needs a human look
   - https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise
@@ -532,9 +535,3 @@ To reject one or remove a published story, add its link to `block`.
 - **LG Energy Solution restarts seven US battery plants after cyberattack** (The Next Web, score 0.5)
   - Mixed headline (cyberattack), needs a human look
   - https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart
-- **Feyenoord slump to sixth with defeat at Willem II, PSV win late** (DutchNews.nl, score 0.5)
-  - Mixed headline (slump), needs a human look
-  - https://www.dutchnews.nl/2026/12/feyenoord-slump-to-sixth-with-defeat-at-willem-ii-psv-stride-on/
-- **Court support service demand up as volunteers sought** (RTÉ News, score 0.5)
-  - Mixed headline (court), needs a human look
-  - https://www.rte.ie/news/2026/1207/1601912-victim-support-courts/

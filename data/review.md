@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Jensen Huang unveils an emergency succession plan as S&P cuts Nvidia** (The Next Web, score 0.5)
+  - Mixed headline (cuts, emergency), needs a human look
+  - https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade
+- **Couples share the most ‘unhinged, embarrassing’ hacks that saved their marriage** (Upworthy, score 0.5)
+  - Mixed headline (hacks), needs a human look
+  - https://www.upworthy.com/couples-share-the-most-unhinged-embarrassing-hacks-that-saved-their-marriage/
 - **Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire** (BBC News Europe, score 0.5)
   - Peace news with negative words (attacks)
   - https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss

@@ -8,6 +8,7 @@
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -16,7 +17,7 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 160
-- Bored Panda: 266
+- Bored Panda: 268
 - Laughing Squid: 39
 - UPI Odd News: 47
 - Sky News Offbeat: 1
@@ -28,15 +29,15 @@
 - BBC Technology: 18
 - The Guardian Technology: 37
 - The Register: 107
-- The Next Web: 265
+- The Next Web: 266
 - Ars Technica: 0
 - TechCrunch: 143
-- Engadget: 319
+- Engadget: 318
 - The Verge: 36
 - IEEE Spectrum: 10
 - Electrek: 124
-- Hackaday: 104
-- New Atlas: 79
+- Hackaday: 103
+- New Atlas: 80
 - Rest of World: 3
 - Gadgets 360: 20
 - TechCabal: 49

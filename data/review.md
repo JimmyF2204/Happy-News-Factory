@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Intensiva attacker mot Ukraina inför vapenvila** (Aftonbladet, score 0.5)
+  - Peace news with negative words (attacker, vapenvila)
+  - https://www.aftonbladet.se/nyheter/a/kM3Lbj/intensiva-attacker-mot-ukraina-infor-vapenvila?utm_medium=rss
 - **Ukraine claims first successful use of its own ballistic missile** (DW, score 0.5)
   - Mixed headline (missile), needs a human look
   - https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf

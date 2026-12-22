@@ -553,6 +553,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Herd of bison freed from swampy prison after heroic rescue mission in Poland** (The Guardian Europe, score 0.5)
   - Mixed headline (prison), needs a human look
   - https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland
-- **Czechia on the brink of flu epidemic, health institute warns** (Radio Prague International, score 0.5)
-  - Mixed headline (epidemic, warns), needs a human look
-  - https://english.radio.cz/czechia-brink-flu-epidemic-health-institute-warns-8904698

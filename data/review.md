@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Trump ökar tryck mot landet – uppges vara del av kampanj att ”avsätta ledare”** (Expressen, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.expressen.se/nyheter/varlden/trump-okar-tryck-mot-landet-uppges-vara-del-av-kampanj-att-avsatta-ledare/
+- **Beloved ‘Britain’s Got Talent’ Contestant Steven Hall Dies at Age 69** (Talent Recap, score 0.5)
+  - Mixed headline (dies), needs a human look
+  - https://talentrecap.com/britains-got-talent-steven-hall-dies-at-age-69/
 - **Former hurler says uncle's abuse conviction 'biggest win'** (RTÉ News, score 0.5)
   - Mixed headline (abuse, conviction), needs a human look
   - https://www.rte.ie/news/courts/2026/1221/1603721-uncle-abuse/
@@ -13,6 +19,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Krypto-vd: Så skyddar du dig mot rånarna** (Aftonbladet, score 0.5)
   - Mixed headline (rånarna), needs a human look
   - https://www.aftonbladet.se/nyheter/a/wd80gd/krypto-vd-sa-skyddar-du-dig-mot-ranarna?utm_medium=rss
+- **Portuguese app issues New Year’s Eve warning to protect pets from fireworks** (The Portugal News, score 0.5)
+  - Mixed headline (warning), needs a human look
+  - https://www.theportugalnews.com/news/2026-12-21/portuguese-app-issues-new-years-eve-warning-to-protect-pets-from-fireworks/1134533
 - **How a common mineral could help Europe’s ski resorts hold off climate crisis** (The Guardian Europe, score 0.5)
   - Mixed headline (crisis), needs a human look
   - https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis

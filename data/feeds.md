@@ -2,11 +2,10 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
-- **The Register**: no entries found (SAXParseException) (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
+- **ERR News**: HTTP 403 (https://news.err.ee/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
@@ -14,40 +13,40 @@
 ## Published stories per feed
 
 - Good News Network: Laughs: 1
-- Sunny Skyz: 10
+- Sunny Skyz: 9
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 162
-- Bored Panda: 266
-- Laughing Squid: 37
+- Bored Panda: 267
+- Laughing Squid: 36
 - UPI Odd News: 47
 - Sky News Offbeat: 1
 - Talent Recap: 21
-- Feber: 343
+- Feber: 345
 - SweClockers: 60
 - Ny Teknik: 0
 - M3: 37
 - BBC Technology: 18
-- The Guardian Technology: 37
-- The Register: 109
-- The Next Web: 267
+- The Guardian Technology: 36
+- The Register: 108
+- The Next Web: 270
 - Ars Technica: 0
-- TechCrunch: 150
-- Engadget: 322
+- TechCrunch: 149
+- Engadget: 324
 - The Verge: 35
 - IEEE Spectrum: 9
-- Electrek: 122
+- Electrek: 121
 - Hackaday: 103
 - New Atlas: 78
 - Rest of World: 3
 - Gadgets 360: 0
-- TechCabal: 49
+- TechCabal: 50
 - SVT Nyheter: 25
 - SVT Vetenskap: 0
 - SVT Kultur: 5
-- Expressen: 30
-- Aftonbladet: 32
-- Sveriges Radio Ekot: 25
+- Expressen: 31
+- Aftonbladet: 33
+- Sveriges Radio Ekot: 24
 - Radio Sweden: 8
 - Forskning.se: 1
 - Sveriges Natur: 0
@@ -58,9 +57,9 @@
 - The Guardian Science: 16
 - DW: 22
 - France 24 Europe: 8
-- Euronews: 25
+- Euronews: 26
 - Yle News: 5
-- RTÉ News: 57
+- RTÉ News: 56
 - ERR News: 29
 - Radio Prague International: 21
 - Notes from Poland: 3
@@ -73,5 +72,5 @@
 - Good News Network: 52
 - Reasons to be Cheerful: 9
 - The Optimist Daily: 22
-- The Better India: 71
+- The Better India: 70
 - Not All News Is Bad: 11

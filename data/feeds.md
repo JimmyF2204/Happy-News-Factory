@@ -3,13 +3,13 @@
 ## Feeds with problems
 
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
-- **The Register**: no entries found (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
-- **The Brussels Times**: HTTP 503 (https://www.brusselstimes.com/feed)
+- **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -45,7 +45,7 @@
 - SVT Nyheter: 25
 - SVT Vetenskap: 0
 - SVT Kultur: 4
-- Expressen: 32
+- Expressen: 34
 - Aftonbladet: 32
 - Sveriges Radio Ekot: 23
 - Radio Sweden: 8
@@ -57,8 +57,8 @@
 - The Guardian Europe: 14
 - The Guardian Science: 15
 - DW: 25
-- France 24 Europe: 7
-- Euronews: 25
+- France 24 Europe: 6
+- Euronews: 24
 - Yle News: 5
 - RTÉ News: 53
 - ERR News: 28

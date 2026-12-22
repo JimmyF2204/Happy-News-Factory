@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Russia strikes Kyiv ahead of Christmas ceasefire — mayor** (DW, score 0.5)
+  - Peace news with negative words (strikes)
+  - https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf
 - **Intensiva attacker mot Ukraina inför vapenvila** (Aftonbladet, score 0.5)
   - Peace news with negative words (attacker, vapenvila)
   - https://www.aftonbladet.se/nyheter/a/kM3Lbj/intensiva-attacker-mot-ukraina-infor-vapenvila?utm_medium=rss

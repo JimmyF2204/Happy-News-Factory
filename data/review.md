@@ -565,6 +565,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine** (BBC News Europe, score 0.5)
   - Mixed headline (killed, attack), needs a human look
   - https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss
-- **Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers** (TechCrunch, score 0.5)
-  - Mixed headline (dangers), needs a human look
-  - https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/

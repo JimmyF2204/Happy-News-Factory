@@ -553,6 +553,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Ulrich Siegmund: new far-right German state leader’s smiling image masks extremist agenda** (The Guardian Europe, score 0.5)
   - Mixed headline (extremist), needs a human look
   - https://www.theguardian.com/world/2026/dec/08/ulrich-siegmund-far-right-german-state-leader-afd-masks-extremist-agenda
-- **Herd of bison freed from swampy prison after heroic rescue mission in Poland** (The Guardian Europe, score 0.5)
-  - Mixed headline (prison), needs a human look
-  - https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland

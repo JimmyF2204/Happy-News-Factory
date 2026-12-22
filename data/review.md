@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **How to protect your devices before a power outage** (Engadget, score 0.5)
+  - Mixed headline (outage), needs a human look
+  - https://www.engadget.com/2347188/protect-your-devices-before-power-outage/
 - **Magdeburg: Fan protests, AfD cuts and a Bundesliga dream** (DW, score 0.5)
   - Mixed headline (cuts, protests), needs a human look
   - https://www.dw.com/en/magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf

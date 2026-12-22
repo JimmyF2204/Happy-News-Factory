@@ -2,15 +2,12 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
-- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -18,44 +15,44 @@
 - Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 162
-- Bored Panda: 268
+- Upworthy: 160
+- Bored Panda: 265
 - Laughing Squid: 37
 - UPI Odd News: 51
 - Sky News Offbeat: 1
 - Talent Recap: 21
-- Feber: 344
+- Feber: 342
 - SweClockers: 60
 - Ny Teknik: 0
 - M3: 38
 - BBC Technology: 18
 - The Guardian Technology: 36
-- The Register: 108
+- The Register: 109
 - The Next Web: 268
 - Ars Technica: 0
-- TechCrunch: 147
-- Engadget: 324
+- TechCrunch: 144
+- Engadget: 320
 - The Verge: 35
 - IEEE Spectrum: 10
-- Electrek: 121
+- Electrek: 122
 - Hackaday: 103
-- New Atlas: 78
+- New Atlas: 79
 - Rest of World: 3
 - Gadgets 360: 0
 - TechCabal: 49
 - SVT Nyheter: 25
 - SVT Vetenskap: 0
-- SVT Kultur: 5
-- Expressen: 31
-- Aftonbladet: 32
-- Sveriges Radio Ekot: 24
+- SVT Kultur: 4
+- Expressen: 32
+- Aftonbladet: 31
+- Sveriges Radio Ekot: 23
 - Radio Sweden: 8
 - Forskning.se: 1
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 4
 - BBC Science & Environment: 12
-- The Guardian Europe: 16
+- The Guardian Europe: 14
 - The Guardian Science: 15
 - DW: 23
 - France 24 Europe: 8
@@ -64,7 +61,7 @@
 - RTÉ News: 56
 - ERR News: 28
 - Radio Prague International: 20
-- Notes from Poland: 3
+- Notes from Poland: 2
 - DutchNews.nl: 6
 - The Brussels Times: 0
 - The Portugal News: 45

@@ -10,6 +10,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Beloved ‘Britain’s Got Talent’ Contestant Steven Hall Dies at Age 69** (Talent Recap, score 0.5)
   - Mixed headline (dies), needs a human look
   - https://talentrecap.com/britains-got-talent-steven-hall-dies-at-age-69/
+- **Här övar Ukraina attacker på Krimbron - med hjälp av replika** (Aftonbladet, score 0.5)
+  - Mixed headline (attacker), needs a human look
+  - https://tv.aftonbladet.se/video/412960?utm_medium=rss
 - **Former hurler says uncle's abuse conviction 'biggest win'** (RTÉ News, score 0.5)
   - Mixed headline (abuse, conviction), needs a human look
   - https://www.rte.ie/news/courts/2026/1221/1603721-uncle-abuse/

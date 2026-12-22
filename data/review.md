@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war** (France 24 Europe, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna
 - **Trump ökar tryck mot landet – uppges vara del av kampanj att ”avsätta ledare”** (Expressen, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.expressen.se/nyheter/varlden/trump-okar-tryck-mot-landet-uppges-vara-del-av-kampanj-att-avsatta-ledare/

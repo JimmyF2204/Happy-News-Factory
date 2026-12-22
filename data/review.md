@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Cyclist 'heartbroken' after medals stolen from car in UK** (RTÉ News, score 0.5)
+  - Mixed headline (stolen), needs a human look
+  - https://www.rte.ie/news/ireland/2026/1222/1603739-cyclist-alice-sharpe-medals/
 - **‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war** (France 24 Europe, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna

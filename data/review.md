@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine claims first successful use of its own ballistic missile** (DW, score 0.5)
+  - Mixed headline (missile), needs a human look
+  - https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf
 - **A stable home can change a family’s health, plans, and neighborhood. A new 22-country survey asks what happens when it’s out of reach.** (Upworthy, score 0.5)
   - Mixed headline (stable), needs a human look
   - https://www.upworthy.com/home-at-what-cost/

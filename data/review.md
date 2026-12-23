@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Fragile Christmas truce begins in Ukraine after deadly Russian strikes** (France 24 Europe, score 0.5)
+  - Peace news with negative words (deadly, strikes)
+  - https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes
 - **The Guardian view on the star of Bethlehem: modern humanity needs its guiding lights too. | Editorial** (The Guardian Science, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.theguardian.com/commentisfree/2026/dec/23/the-guardian-view-on-the-star-of-bethlehem-modern-humanity-needs-its-guiding-lights-too

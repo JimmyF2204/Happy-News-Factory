@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Karmen Joller: Our biggest problem is the shortage of healthcare workers** (ERR News, score 0.5)
+  - Mixed headline (shortage), needs a human look
+  - https://news.err.ee/1610232562/karmen-joller-our-biggest-problem-is-the-shortage-of-healthcare-workers
+- **'When will this finally end?': 19 killed in Ukraine hours before Christmas truce – video** (The Guardian Europe, score 0.5)
+  - Peace news with negative words (killed)
+  - https://www.theguardian.com/world/video/2026/dec/23/when-will-this-finally-end-10-killed-in-ukraine-hours-before-christmas-truce-video
 - **Ukraine: Volunteers evacuate residents from 'fortress belt' cities** (France 24 Europe, score 0.5)
   - Mixed headline (evacuate), needs a human look
   - https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities
@@ -595,6 +601,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Man Saves 2 Drowning Women in the Same Canal Where He Saved 2 Drowning Men in 2024** (Good News Network, score 0.5)
   - Mixed headline (drowning), needs a human look
   - https://www.goodnewsnetwork.org/man-saves-2-drowning-women-in-the-same-canal-where-he-saved-2-drowning-men-in-2024/
-- **‘I can’t believe you fell for that’: how to protect a vulnerable loved one from scams** (The Guardian Technology, score 0.5)
-  - Mixed headline (scams), needs a human look
-  - https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams

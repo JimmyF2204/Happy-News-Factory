@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Zelenskyj: Första lyckade attacken med egen robot** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (attacken), needs a human look
+  - https://www.sverigesradio.se/artikel/9370373
+- **Russian attacks kill 7 in Ukraine before Christmas truce** (RTÉ News, score 0.5)
+  - Peace news with negative words (kill, attacks)
+  - https://www.rte.ie/news/ukraine/2026/1223/1603864-ukraine-russia-world/
 - **Lost hiker broke into a cabin to survive a subzero night. The owner has a surprising reaction.** (Upworthy, score 0.5)
   - Mixed headline (lost), needs a human look
   - https://www.upworthy.com/pn-lost-hiker-breaks-into-cabin-mount-elbert-owner-reaction/

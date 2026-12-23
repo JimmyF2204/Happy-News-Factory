@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine: Volunteers evacuate residents from 'fortress belt' cities** (France 24 Europe, score 0.5)
+  - Mixed headline (evacuate), needs a human look
+  - https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities
 - **Nigel Farage accused of trying to revive his fortunes by demonising Albanians** (The Guardian Europe, score 0.5)
   - Mixed headline (accused), needs a human look
   - https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk

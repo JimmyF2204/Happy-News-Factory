@@ -598,6 +598,3 @@ To reject one or remove a published story, add its link to `block`.
 - **I look at the changes in my face and I wonder: has time done this, or four winters of war? | Diana Berg** (The Guardian Europe, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.theguardian.com/commentisfree/2026/dec/10/i-look-at-the-changes-in-my-face-and-i-wonder-has-time-done-this-or-four-winters-of-war
-- **Three lions have the most beautiful reaction to a man singing a Guns N’ Roses song to them** (Upworthy, score 0.5)
-  - Mixed headline (guns), needs a human look
-  - https://www.upworthy.com/lions-reaction-listen-to-guns-n-roses-ex1/

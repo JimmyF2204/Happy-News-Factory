@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Kenya: Ebola outbreak over, says Health Ministry** (DW, score 0.5)
+  - Mixed headline (outbreak), needs a human look
+  - https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf
+- **‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves** (France 24 Europe, score 0.5)
+  - Mixed headline (kill, explosions, soldier), needs a human look
+  - https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves
 - **Zelenskyj: Första lyckade attacken med egen robot** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (attacken), needs a human look
   - https://www.sverigesradio.se/artikel/9370373
@@ -571,9 +577,3 @@ To reject one or remove a published story, add its link to `block`.
 - **White House does not want Ukraine to win war, suggests Zelenskyy – Europe live** (The Guardian Europe, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates
-- **68 Medical DIY Disasters That Made Doctors Wonder What People Were Thinking** (Bored Panda, score 0.5)
-  - Mixed headline (disasters), needs a human look
-  - https://www.boredpanda.com/bizarre-home-remedies-doctors-stories/
-- **Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself** (The Guardian Technology, score 0.5)
-  - Mixed headline (attacks, hacked), needs a human look
-  - https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost

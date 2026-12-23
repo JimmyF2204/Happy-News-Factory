@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Myanmar military announces Christmas ceasefire** (DW, score 0.5)
+  - Peace news with negative words (military)
+  - https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf
+- **US Postal Service won’t say if hackers took data after gang’s claim** (The Next Web, score 0.5)
+  - Mixed headline (gang, hackers), needs a human look
+  - https://thenextweb.com/news/us-postal-service-cyber-incident-the-cabal-stolen-data-claim
+- **Professor accused of ‘Nobel-style’ medal hoax to stand trial in France** (The Guardian Europe, score 0.5)
+  - Mixed headline (accused), needs a human look
+  - https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france
 - **Karmen Joller: Our biggest problem is the shortage of healthcare workers** (ERR News, score 0.5)
   - Mixed headline (shortage), needs a human look
   - https://news.err.ee/1610232562/karmen-joller-our-biggest-problem-is-the-shortage-of-healthcare-workers

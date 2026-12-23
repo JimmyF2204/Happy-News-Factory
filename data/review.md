@@ -19,6 +19,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Russia strikes Kyiv ahead of Christmas ceasefire — mayor** (DW, score 0.5)
   - Peace news with negative words (strikes)
   - https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf
+- **Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire** (DW, score 0.5)
+  - Peace news with negative words (strikes)
+  - https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf
 - **Intensiva attacker mot Ukraina inför vapenvila** (Aftonbladet, score 0.5)
   - Peace news with negative words (attacker, vapenvila)
   - https://www.aftonbladet.se/nyheter/a/kM3Lbj/intensiva-attacker-mot-ukraina-infor-vapenvila?utm_medium=rss
@@ -574,6 +577,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself** (The Guardian Technology, score 0.5)
   - Mixed headline (attacks, hacked), needs a human look
   - https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost
-- **Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine** (BBC News Europe, score 0.5)
-  - Mixed headline (killed, attack), needs a human look
-  - https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss

@@ -601,9 +601,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Three lions have the most beautiful reaction to a man singing a Guns N’ Roses song to them** (Upworthy, score 0.5)
   - Mixed headline (guns), needs a human look
   - https://www.upworthy.com/lions-reaction-listen-to-guns-n-roses-ex1/
-- **Woolworths has no timeline to restore online shopping after new cyberattack** (The Next Web, score 0.5)
-  - Mixed headline (cyberattack), needs a human look
-  - https://thenextweb.com/news/woolworths-cyberattack-online-shopping-offline-no-timeline
-- **The Guardian view on Germany’s far-right breakthrough: a broken firewall is a political gamechanger | Editorial** (The Guardian Europe, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://www.theguardian.com/commentisfree/2026/dec/09/the-guardian-view-on-germany-far-right-breakthrough-a-broken-firewall-is-a-political-gamechanger

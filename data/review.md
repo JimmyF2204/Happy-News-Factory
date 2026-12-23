@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Nigel Farage accused of trying to revive his fortunes by demonising Albanians** (The Guardian Europe, score 0.5)
+  - Mixed headline (accused), needs a human look
+  - https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk
 - **Trumps hopp: Putins bomber får Ukraina att ge upp** (Expressen, score 0.5)
   - Mixed headline (bomber), needs a human look
   - https://www.expressen.se/nyheter/varlden/trumps-hopp-putins-bomber-far-ukraina-att-ge-upp/

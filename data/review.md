@@ -607,6 +607,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Squirrels blamed for stealing Christmas lights from Alberta festival** (UPI Odd News, score 0.5)
   - Mixed headline (blamed), needs a human look
   - https://www.upi.com/Odd_News/2026/12/09/canada-Airdrie-alberta-squirrels-christmas-lights/6211796839210/
-- **Man Saves 2 Drowning Women in the Same Canal Where He Saved 2 Drowning Men in 2024** (Good News Network, score 0.5)
-  - Mixed headline (drowning), needs a human look
-  - https://www.goodnewsnetwork.org/man-saves-2-drowning-women-in-the-same-canal-where-he-saved-2-drowning-men-in-2024/

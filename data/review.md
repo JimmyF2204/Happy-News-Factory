@@ -4,6 +4,18 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Trumps hopp: Putins bomber får Ukraina att ge upp** (Expressen, score 0.5)
+  - Mixed headline (bomber), needs a human look
+  - https://www.expressen.se/nyheter/varlden/trumps-hopp-putins-bomber-far-ukraina-att-ge-upp/
+- **Ukraine: Waves of Russian missiles launches hours before holiday ceasefire** (France 24 Europe, score 0.5)
+  - Peace news with negative words (missiles)
+  - https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire
+- **Russia strikes Ukraine ahead of truce** (France 24 Europe, score 0.5)
+  - Peace news with negative words (strikes)
+  - https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce
+- **Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal** (Euronews, score 0.5)
+  - Mixed headline (killed), needs a human look
+  - https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal
 - **Healthcare providers seek delay in planned reimbursement cuts** (ERR News, score 0.5)
   - Mixed headline (cuts, delay), needs a human look
   - https://news.err.ee/1610232508/healthcare-providers-seek-delay-in-planned-reimbursement-cuts
@@ -583,6 +595,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Rekordmånga cyberattacker mot Australien: Kopplas till AI** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (cyberattacker), needs a human look
   - https://www.sverigesradio.se/artikel/9358956
-- **White House does not want Ukraine to win war, suggests Zelenskyy – Europe live** (The Guardian Europe, score 0.5)
-  - Mixed headline (war), needs a human look
-  - https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates

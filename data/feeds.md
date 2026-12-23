@@ -2,11 +2,8 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
-- **The Register**: no entries found (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
@@ -19,15 +16,15 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 161
-- Bored Panda: 265
+- Bored Panda: 264
 - Laughing Squid: 39
 - UPI Odd News: 47
 - Sky News Offbeat: 1
 - Talent Recap: 21
-- Feber: 334
+- Feber: 337
 - SweClockers: 63
 - Ny Teknik: 0
-- M3: 36
+- M3: 37
 - BBC Technology: 17
 - The Guardian Technology: 37
 - The Register: 103
@@ -38,11 +35,11 @@
 - The Verge: 36
 - IEEE Spectrum: 10
 - Electrek: 123
-- Hackaday: 103
+- Hackaday: 102
 - New Atlas: 82
 - Rest of World: 3
 - Gadgets 360: 20
-- TechCabal: 45
+- TechCabal: 47
 - SVT Nyheter: 25
 - SVT Vetenskap: 0
 - SVT Kultur: 4
@@ -65,7 +62,7 @@
 - ERR News: 28
 - Radio Prague International: 20
 - Notes from Poland: 2
-- DutchNews.nl: 5
+- DutchNews.nl: 6
 - The Brussels Times: 0
 - The Portugal News: 46
 - Positive News: 0

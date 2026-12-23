@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Healthcare providers seek delay in planned reimbursement cuts** (ERR News, score 0.5)
+  - Mixed headline (cuts, delay), needs a human look
+  - https://news.err.ee/1610232508/healthcare-providers-seek-delay-in-planned-reimbursement-cuts
+- **How Estonia is helping Moldova fight back against AI-powered scams** (ERR News, score 0.5)
+  - Mixed headline (scams), needs a human look
+  - https://news.err.ee/1610231683/how-estonia-is-helping-moldova-fight-back-against-ai-powered-scams
+- **Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire** (BBC News Europe, score 0.5)
+  - Peace news with negative words (kill, strikes)
+  - https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss
 - **Kenya: Ebola outbreak over, says Health Ministry** (DW, score 0.5)
   - Mixed headline (outbreak), needs a human look
   - https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf

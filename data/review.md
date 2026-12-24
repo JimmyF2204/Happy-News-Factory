@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment** (BBC News Europe, score 0.5)
+  - Peace news with negative words (bombardment)
+  - https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss
+- **Live: Ukrainian drone strikes reportedly kill two overnight despite Christmas truce** (France 24 Europe, score 0.5)
+  - Peace news with negative words (kill, strikes)
+  - https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors
 - **US, China extend trade truce by six months amid AI chip tensions** (DW, score 0.5)
   - Peace news with negative words (tensions)
   - https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf

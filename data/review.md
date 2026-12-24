@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Peru: Rescuers search for 60 missing after landslide kills 61** (Euronews, score 0.5)
+  - Mixed headline (kills, missing), needs a human look
+  - https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61
 - **DR Congo: Christmas brings a rare moment of joy to war-hit Goma** (Euronews, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.euronews.com/video/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma
@@ -616,6 +619,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Auschwitz survivor Ginette Kolinka dies aged 101** (BBC News Europe, score 0.5)
   - Mixed headline (dies), needs a human look
   - https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss
-- **Billionaire Heiress Nicky Hilton’s Former Nanny Hilariously Trolls Her Over Lobster Salad Scandal** (Bored Panda, score 0.5)
-  - Mixed headline (scandal), needs a human look
-  - https://www.boredpanda.com/nicky-hilton-former-nanny-bethenny-frankel-trolls-lobster-salad-scandal/

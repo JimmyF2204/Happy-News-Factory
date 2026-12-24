@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine: The Christmas truce takes effect after days of intense strikes** (France 24 Europe, score 0.5)
+  - Peace news with negative words (strikes)
+  - https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes
+- **Mellanösterns kristna firar jul – trots oro** (Aftonbladet, score 0.5)
+  - Mixed headline (oro), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/9BEd29/mellanosterns-kristna-firar-jul-trots-oro?utm_medium=rss
 - **US and China extend trade truce until July 2027 despite tensions over chip restrictions** (Euronews, score 0.5)
   - Peace news with negative words (tensions)
   - https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions

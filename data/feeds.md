@@ -2,9 +2,13 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
+- **Sky News Offbeat**: HTTP 403 (https://feeds.skynews.com/feeds/rss/strange.xml)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
+- **Yle News**: no entries found (SAXParseException) (https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
@@ -16,10 +20,10 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 172
-- Bored Panda: 258
+- Bored Panda: 257
 - Laughing Squid: 38
 - UPI Odd News: 45
-- Sky News Offbeat: 1
+- Sky News Offbeat: 0
 - Talent Recap: 21
 - Feber: 320
 - SweClockers: 65
@@ -35,8 +39,8 @@
 - The Verge: 34
 - IEEE Spectrum: 10
 - Electrek: 120
-- Hackaday: 97
-- New Atlas: 81
+- Hackaday: 98
+- New Atlas: 82
 - Rest of World: 4
 - Gadgets 360: 20
 - TechCabal: 46

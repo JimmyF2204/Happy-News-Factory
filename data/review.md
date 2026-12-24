@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **US, China extend trade truce by six months amid AI chip tensions** (DW, score 0.5)
+  - Peace news with negative words (tensions)
+  - https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf
 - **Ukraine truce starts after day of massive Russian attacks** (RTÉ News, score 0.5)
   - Peace news with negative words (attacks)
   - https://www.rte.ie/news/ukraine/2026/1224/1603975-ukraine-russia-world/

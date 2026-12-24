@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **US and China extend trade truce until July 2027 despite tensions over chip restrictions** (Euronews, score 0.5)
+  - Peace news with negative words (tensions)
+  - https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions
 - **89 Hilarious Tweets That Bring Some Much-Needed Comedy To All The Chaos This Christmas** (Bored Panda, score 0.5)
   - Mixed headline (chaos), needs a human look
   - https://www.boredpanda.com/hilarious-christmas-tweets/
@@ -55,6 +58,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Karmen Joller: Our biggest problem is the shortage of healthcare workers** (ERR News, score 0.5)
   - Mixed headline (shortage), needs a human look
   - https://news.err.ee/1610232562/karmen-joller-our-biggest-problem-is-the-shortage-of-healthcare-workers
+- **Deadly strike on Kyiv damages homes and school ahead of ceasefire** (BBC News Europe, score 0.5)
+  - Peace news with negative words (deadly, damages, strike)
+  - https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss
 - **'When will this finally end?': 19 killed in Ukraine hours before Christmas truce – video** (The Guardian Europe, score 0.5)
   - Peace news with negative words (killed)
   - https://www.theguardian.com/world/video/2026/dec/23/when-will-this-finally-end-10-killed-in-ukraine-hours-before-christmas-truce-video

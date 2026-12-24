@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **89 Hilarious Tweets That Bring Some Much-Needed Comedy To All The Chaos This Christmas** (Bored Panda, score 0.5)
+  - Mixed headline (chaos), needs a human look
+  - https://www.boredpanda.com/hilarious-christmas-tweets/
 - **Peru: Rescuers search for 60 missing after landslide kills 61** (Euronews, score 0.5)
   - Mixed headline (kills, missing), needs a human look
   - https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61

@@ -4,12 +4,18 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Hon hjälpte hemlös – fick böter på tusentals kronor** (Expressen, score 0.5)
+  - Mixed headline (böter), needs a human look
+  - https://www.expressen.se/nyheter/varlden/hon-hjalpte-hemlos-fick-boter-pa-tusentals-kronor/
 - **Fragile Christmas truce begins in Ukraine after deadly Russian strikes** (France 24 Europe, score 0.5)
   - Peace news with negative words (deadly, strikes)
   - https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes
 - **The Guardian view on the star of Bethlehem: modern humanity needs its guiding lights too. | Editorial** (The Guardian Science, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.theguardian.com/commentisfree/2026/dec/23/the-guardian-view-on-the-star-of-bethlehem-modern-humanity-needs-its-guiding-lights-too
+- **Health Minister anticipates increase in emergency room visits after the holidays in Portugal** (The Portugal News, score 0.5)
+  - Mixed headline (emergency), needs a human look
+  - https://www.theportugalnews.com/news/2026-12-23/health-minister-anticipates-increase-in-emergency-room-visits-after-the-holidays-in-portugal/1135580
 - **Myanmar military announces Christmas ceasefire** (DW, score 0.5)
   - Peace news with negative words (military)
   - https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf

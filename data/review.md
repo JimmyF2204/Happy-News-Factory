@@ -613,6 +613,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Trump honours Israeli passenger who helped stop cockpit attack on Flydubai plane** (Euronews, score 0.5)
   - Mixed headline (attack), needs a human look
   - https://www.euronews.com/2026/12/10/trump-honours-israeli-passenger-who-helped-stop-cockpit-attack-on-flydubai-plane
-- **I look at the changes in my face and I wonder: has time done this, or four winters of war? | Diana Berg** (The Guardian Europe, score 0.5)
-  - Mixed headline (war), needs a human look
-  - https://www.theguardian.com/commentisfree/2026/dec/10/i-look-at-the-changes-in-my-face-and-i-wonder-has-time-done-this-or-four-winters-of-war

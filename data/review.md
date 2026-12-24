@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Både Ryssland och Ukraina anklagas för att bryta mot vapenvila** (Sveriges Radio Ekot, score 0.5)
+  - Peace news with negative words (anklagas, vapenvila)
+  - https://www.sverigesradio.se/artikel/9371403
 - **Ukraine: The Christmas truce takes effect after days of intense strikes** (France 24 Europe, score 0.5)
   - Peace news with negative words (strikes)
   - https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes

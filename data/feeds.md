@@ -2,10 +2,11 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
-- **ERR News**: HTTP 403 (https://news.err.ee/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
@@ -17,26 +18,26 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 172
-- Bored Panda: 252
+- Bored Panda: 253
 - Laughing Squid: 38
 - UPI Odd News: 45
 - Sky News Offbeat: 0
 - Talent Recap: 21
-- Feber: 321
-- SweClockers: 65
+- Feber: 319
+- SweClockers: 64
 - Ny Teknik: 0
 - M3: 34
-- BBC Technology: 19
+- BBC Technology: 18
 - The Guardian Technology: 37
-- The Register: 100
-- The Next Web: 266
+- The Register: 99
+- The Next Web: 265
 - Ars Technica: 0
 - TechCrunch: 128
-- Engadget: 317
+- Engadget: 318
 - The Verge: 34
 - IEEE Spectrum: 10
 - Electrek: 120
-- Hackaday: 98
+- Hackaday: 97
 - New Atlas: 82
 - Rest of World: 4
 - Gadgets 360: 20
@@ -44,9 +45,9 @@
 - SVT Nyheter: 26
 - SVT Vetenskap: 0
 - SVT Kultur: 4
-- Expressen: 29
-- Aftonbladet: 32
-- Sveriges Radio Ekot: 24
+- Expressen: 31
+- Aftonbladet: 31
+- Sveriges Radio Ekot: 25
 - Radio Sweden: 10
 - Forskning.se: 1
 - Sveriges Natur: 0
@@ -54,18 +55,18 @@
 - BBC News Europe: 4
 - BBC Science & Environment: 13
 - The Guardian Europe: 13
-- The Guardian Science: 14
+- The Guardian Science: 15
 - DW: 19
 - France 24 Europe: 6
 - Euronews: 23
 - Yle News: 4
 - RTÉ News: 54
-- ERR News: 27
+- ERR News: 29
 - Radio Prague International: 18
 - Notes from Poland: 2
 - DutchNews.nl: 6
 - The Brussels Times: 0
-- The Portugal News: 46
+- The Portugal News: 45
 - Positive News: 0
 - Squirrel News: 5
 - Good News from Finland: 0

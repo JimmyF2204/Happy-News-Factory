@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **DR Congo: Christmas brings a rare moment of joy to war-hit Goma** (Euronews, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.euronews.com/video/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma
+- **50 Hilarious ‘Lost Pet’ Posters People Found In The Wild** (Bored Panda, score 0.5)
+  - Mixed headline (lost), needs a human look
+  - https://www.boredpanda.com/funny-lost-pets-signs/
 - **Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment** (BBC News Europe, score 0.5)
   - Peace news with negative words (bombardment)
   - https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss
@@ -616,6 +622,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Health minister threatens cuts to immigrant-focused and LGBTQ+ organisations** (Yle News, score 0.5)
   - Mixed headline (cuts, threatens), needs a human look
   - https://yle.fi/a/74-20261681?origin=rss
-- **Trump honours Israeli passenger who helped stop cockpit attack on Flydubai plane** (Euronews, score 0.5)
-  - Mixed headline (attack), needs a human look
-  - https://www.euronews.com/2026/12/10/trump-honours-israeli-passenger-who-helped-stop-cockpit-attack-on-flydubai-plane

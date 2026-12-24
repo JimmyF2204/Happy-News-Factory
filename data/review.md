@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine truce starts after day of massive Russian attacks** (RTÉ News, score 0.5)
+  - Peace news with negative words (attacks)
+  - https://www.rte.ie/news/ukraine/2026/1224/1603975-ukraine-russia-world/
+- **Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect** (The Guardian Europe, score 0.5)
+  - Peace news with negative words (strikes, war)
+  - https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect
 - **Hon hjälpte hemlös – fick böter på tusentals kronor** (Expressen, score 0.5)
   - Mixed headline (böter), needs a human look
   - https://www.expressen.se/nyheter/varlden/hon-hjalpte-hemlos-fick-boter-pa-tusentals-kronor/

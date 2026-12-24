@@ -619,6 +619,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Billionaire Heiress Nicky Hilton’s Former Nanny Hilariously Trolls Her Over Lobster Salad Scandal** (Bored Panda, score 0.5)
   - Mixed headline (scandal), needs a human look
   - https://www.boredpanda.com/nicky-hilton-former-nanny-bethenny-frankel-trolls-lobster-salad-scandal/
-- **Health minister threatens cuts to immigrant-focused and LGBTQ+ organisations** (Yle News, score 0.5)
-  - Mixed headline (cuts, threatens), needs a human look
-  - https://yle.fi/a/74-20261681?origin=rss

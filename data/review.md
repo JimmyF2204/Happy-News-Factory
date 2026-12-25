@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Sudan's rival armies clash near Ethiopian border, both claim victory** (DW, score 0.5)
+  - Mixed headline (clash), needs a human look
+  - https://www.dw.com/en/sudan-s-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf
 - **Glädjebesked för jättevalen – inte lika hotad** (Aftonbladet, score 0.5)
   - Mixed headline (hotad), needs a human look
   - https://www.aftonbladet.se/nyheter/a/pMpjzX/gladjebesked-for-jattevalen-inte-lika-hotad?utm_medium=rss

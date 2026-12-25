@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Glädjebesked för jättevalen – inte lika hotad** (Aftonbladet, score 0.5)
+  - Mixed headline (hotad), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/pMpjzX/gladjebesked-for-jattevalen-inte-lika-hotad?utm_medium=rss
 - **Kristna firar jul i Nasaret – försöker lägga oron åt sidan** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (oron), needs a human look
   - https://www.sverigesradio.se/artikel/9371541
@@ -637,9 +640,3 @@ To reject one or remove a published story, add its link to `block`.
 - **The Guardian view on extending human embryo research: consensus is unlikely, but there is a way forward | Editorial** (The Guardian Science, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-extending-human-embryo-research-consensus-is-unlikely-but-there-is-a-way-forward
-- **SVT slutar sända Guldbaggegalan – ”En följd av SVT:s besparingar”** (SVT Kultur, score 0.5)
-  - Mixed headline (besparingar), needs a human look
-  - https://www.svt.se/kultur/svt-slutar-sanda-guldbaggegalan-en-foljd-av-svts-besparingar
-- **Man acquitted of murder of his friend in Dublin in 2022** (RTÉ News, score 0.5)
-  - Mixed headline (murder), needs a human look
-  - https://www.rte.ie/news/courts/2026/1211/1602635-murder-acquitted/

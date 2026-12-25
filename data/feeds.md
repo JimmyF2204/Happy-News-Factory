@@ -2,14 +2,18 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
-- **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
+- **Ny Teknik**: HTTP 403 (https://www.nyteknik.se/rss)
+- **The Register**: HTTP 403 (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
+- **SVT Nyheter**: HTTP 403 (https://www.svt.se/nyheter/rss.xml)
+- **SVT Vetenskap**: HTTP 403 (https://www.svt.se/nyheter/vetenskap/rss.xml)
+- **SVT Kultur**: HTTP 403 (https://www.svt.se/kultur/rss.xml)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
+- **France 24 Europe**: HTTP 403 (https://www.france24.com/en/europe/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -18,7 +22,7 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 165
-- Bored Panda: 235
+- Bored Panda: 241
 - Laughing Squid: 39
 - UPI Odd News: 48
 - Sky News Offbeat: 0
@@ -28,7 +32,7 @@
 - Ny Teknik: 0
 - M3: 31
 - BBC Technology: 16
-- The Guardian Technology: 38
+- The Guardian Technology: 39
 - The Register: 99
 - The Next Web: 252
 - Ars Technica: 0
@@ -37,11 +41,11 @@
 - The Verge: 32
 - IEEE Spectrum: 12
 - Electrek: 115
-- Hackaday: 95
+- Hackaday: 96
 - New Atlas: 80
 - Rest of World: 3
 - Gadgets 360: 20
-- TechCabal: 47
+- TechCabal: 46
 - SVT Nyheter: 27
 - SVT Vetenskap: 0
 - SVT Kultur: 4
@@ -55,12 +59,12 @@
 - BBC News Europe: 4
 - BBC Science & Environment: 13
 - The Guardian Europe: 13
-- The Guardian Science: 15
+- The Guardian Science: 16
 - DW: 22
 - France 24 Europe: 6
-- Euronews: 22
+- Euronews: 21
 - Yle News: 5
-- RTÉ News: 49
+- RTÉ News: 50
 - ERR News: 29
 - Radio Prague International: 17
 - Notes from Poland: 1
@@ -73,5 +77,5 @@
 - Good News Network: 54
 - Reasons to be Cheerful: 8
 - The Optimist Daily: 20
-- The Better India: 70
+- The Better India: 69
 - Not All News Is Bad: 11

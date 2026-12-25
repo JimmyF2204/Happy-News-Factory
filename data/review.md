@@ -631,6 +631,3 @@ To reject one or remove a published story, add its link to `block`.
 - **“What Do You Mean You’re Not Paying For This?”: Cake Decorator Shares The Wedding-Day Dispute That Left A Bride Furious** (Bored Panda, score 0.5)
   - Mixed headline (dispute, furious), needs a human look
   - https://www.boredpanda.com/cake-decorator-manila-bride-refuses-pay-wedding-cake-calls-security/
-- **Kinesisk robot hoppas kunna ersätta soldater** (Sveriges Radio Ekot, score 0.5)
-  - Mixed headline (soldater), needs a human look
-  - https://www.sverigesradio.se/artikel/9360557

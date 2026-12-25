@@ -628,6 +628,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Frank West gör comeback i Dead Rising Wreckoning** (Feber, score 0.5)
   - Mixed headline (dead), needs a human look
   - https://feber.se/spel/frank-west-gor-comeback-i-dead-rising-wreckoning/500721/?utm_source=rss&utm_medium=feed
-- **Council of Europe urges Portugal to improve anti-corruption measures** (The Portugal News, score 0.5)
-  - Mixed headline (corruption), needs a human look
-  - https://www.theportugalnews.com/news/2026-12-11/council-of-europe-urges-portugal-to-improve-anti-corruption-measures/1129359

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Libya reopens Tripoli airport after 12-year closure due to conflict** (DW, score 0.5)
+  - Mixed headline (closure, conflict), needs a human look
+  - https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf
 - **Både Ryssland och Ukraina anklagas för att bryta mot vapenvila** (Sveriges Radio Ekot, score 0.5)
   - Peace news with negative words (anklagas, vapenvila)
   - https://www.sverigesradio.se/artikel/9371403

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Kristna firar jul i Nasaret – försöker lägga oron åt sidan** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (oron), needs a human look
+  - https://www.sverigesradio.se/artikel/9371541
 - **The 5 Most Out-Of-Touch MAGA Holiday Posts This Year That Make You Wonder Who’s Really Waging The “War On Christmas”** (Bored Panda, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.boredpanda.com/out-of-touch-maga-holiday-posts-2026/
@@ -16,6 +19,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Kyiv, Moscow trade blame over ceasefire violations** (France 24 Europe, score 0.5)
   - Peace news with negative words (blame)
   - https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations
+- **Ukrainian families honour fallen soldiers in Lviv cemetery on Christmas Eve** (Euronews, score 0.5)
+  - Mixed headline (soldiers), needs a human look
+  - https://www.euronews.com/video/2026/12/25/ukrainian-families-honour-fallen-soldiers-in-lviv-cemetery-on-christmas-eve
 - **Portuguese university warns of the urgent need to protect the Iberian dolphin** (The Portugal News, score 0.5)
   - Mixed headline (warns), needs a human look
   - https://www.theportugalnews.com/news/2026-12-25/portuguese-university-warns-of-the-urgent-need-to-protect-the-iberian-dolphin/1136489

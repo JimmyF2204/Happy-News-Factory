@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **The 5 Most Out-Of-Touch MAGA Holiday Posts This Year That Make You Wonder Who’s Really Waging The “War On Christmas”** (Bored Panda, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.boredpanda.com/out-of-touch-maga-holiday-posts-2026/
 - **Pope Leo XIV marks Christmas with warning of AI, hope for peace** (DW, score 0.5)
   - Mixed headline (warning), needs a human look
   - https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-warning-of-ai-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf
@@ -634,6 +637,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Man acquitted of murder of his friend in Dublin in 2022** (RTÉ News, score 0.5)
   - Mixed headline (murder), needs a human look
   - https://www.rte.ie/news/courts/2026/1211/1602635-murder-acquitted/
-- **Oil price falls to lowest since August on US-Iran war peace hopes** (BBC Technology, score 0.5)
-  - Mixed headline (war), needs a human look
-  - https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss

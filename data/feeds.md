@@ -2,9 +2,9 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
@@ -17,11 +17,11 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 164
-- Bored Panda: 238
+- Bored Panda: 244
 - Laughing Squid: 39
 - UPI Odd News: 45
 - Sky News Offbeat: 0
-- Talent Recap: 22
+- Talent Recap: 23
 - Feber: 266
 - SweClockers: 59
 - Ny Teknik: 0
@@ -52,7 +52,7 @@
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 3
-- BBC Science & Environment: 12
+- BBC Science & Environment: 11
 - The Guardian Europe: 13
 - The Guardian Science: 14
 - DW: 20

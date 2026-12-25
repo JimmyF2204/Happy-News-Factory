@@ -4,9 +4,18 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Pope Leo XIV marks Christmas with warning of AI, hope for peace** (DW, score 0.5)
+  - Mixed headline (warning), needs a human look
+  - https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-warning-of-ai-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf
+- **Russian attacks kill two in Ukraine amid claims of Christmas truce violations** (The Guardian Europe, score 0.5)
+  - Peace news with negative words (kill, attacks)
+  - https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations
 - **Kyiv, Moscow trade blame over ceasefire violations** (France 24 Europe, score 0.5)
   - Peace news with negative words (blame)
   - https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations
+- **Portuguese university warns of the urgent need to protect the Iberian dolphin** (The Portugal News, score 0.5)
+  - Mixed headline (warns), needs a human look
+  - https://www.theportugalnews.com/news/2026-12-25/portuguese-university-warns-of-the-urgent-need-to-protect-the-iberian-dolphin/1136489
 - **Ukraine war live: four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce** (France 24 Europe, score 0.5)
   - Peace news with negative words (strikes, war, wounded)
   - https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce
@@ -628,6 +637,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Oil price falls to lowest since August on US-Iran war peace hopes** (BBC Technology, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss
-- **Frank West gör comeback i Dead Rising Wreckoning** (Feber, score 0.5)
-  - Mixed headline (dead), needs a human look
-  - https://feber.se/spel/frank-west-gor-comeback-i-dead-rising-wreckoning/500721/?utm_source=rss&utm_medium=feed

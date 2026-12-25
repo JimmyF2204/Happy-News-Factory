@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Kyiv, Moscow trade blame over ceasefire violations** (France 24 Europe, score 0.5)
+  - Peace news with negative words (blame)
+  - https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations
 - **Ukraine war live: four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce** (France 24 Europe, score 0.5)
   - Peace news with negative words (strikes, war, wounded)
   - https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce

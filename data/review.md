@@ -631,6 +631,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Council of Europe urges Portugal to improve anti-corruption measures** (The Portugal News, score 0.5)
   - Mixed headline (corruption), needs a human look
   - https://www.theportugalnews.com/news/2026-12-11/council-of-europe-urges-portugal-to-improve-anti-corruption-measures/1129359
-- **“What Do You Mean You’re Not Paying For This?”: Cake Decorator Shares The Wedding-Day Dispute That Left A Bride Furious** (Bored Panda, score 0.5)
-  - Mixed headline (dispute, furious), needs a human look
-  - https://www.boredpanda.com/cake-decorator-manila-bride-refuses-pay-wedding-cake-calls-security/

@@ -637,6 +637,3 @@ To reject one or remove a published story, add its link to `block`.
 - **59 Times People Received Such Pathetic Scam Messages, They Just Had To Laugh (New Pics)** (Bored Panda, score 0.5)
   - Mixed headline (scam), needs a human look
   - https://www.boredpanda.com/scam-texts-messages/
-- **The Guardian view on extending human embryo research: consensus is unlikely, but there is a way forward | Editorial** (The Guardian Science, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-extending-human-embryo-research-consensus-is-unlikely-but-there-is-a-way-forward

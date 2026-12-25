@@ -2,14 +2,15 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
-- **The Register**: no entries found (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -18,7 +19,7 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 165
-- Bored Panda: 245
+- Bored Panda: 242
 - Laughing Squid: 39
 - UPI Odd News: 48
 - Sky News Offbeat: 0
@@ -29,7 +30,7 @@
 - M3: 31
 - BBC Technology: 16
 - The Guardian Technology: 37
-- The Register: 101
+- The Register: 100
 - The Next Web: 252
 - Ars Technica: 0
 - TechCrunch: 117

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Christmas truce between Russia and Ukraine ends with no reports of major strikes** (BBC News Europe, score 0.5)
+  - Peace news with negative words (strikes)
+  - https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss
 - **Sudan's rival armies clash near Ethiopian border, both claim victory** (DW, score 0.5)
   - Mixed headline (clash), needs a human look
   - https://www.dw.com/en/sudan-s-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf

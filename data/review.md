@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends** (France 24 Europe, score 0.5)
+  - Peace news with negative words (kill, strikes, wound)
+  - https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends
 - **Syrian mother and toddler daughter deported from Germany** (DW, score 0.5)
   - Mixed headline (deported), needs a human look
   - https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf
@@ -649,6 +652,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Pennsylvania Man Accused Of Exposing Himself To Women Goes Viral Because Of His Unfortunately Fitting Name** (Bored Panda, score 0.5)
   - Mixed headline (accused), needs a human look
   - https://www.boredpanda.com/pennsylvania-man-accused-expose-self-women-viral-name/
-- **Genombrottet – kan lösa mordgåtan efter 35 år** (Expressen, score 0.5)
-  - Mixed headline (mordgåtan), needs a human look
-  - https://www.expressen.se/nyheter/varlden/genombrottet-kan-losa-mordgatan-efter-35-ar/

@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Syrian mother and toddler daughter deported from Germany** (DW, score 0.5)
+  - Mixed headline (deported), needs a human look
+  - https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf
 - **Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends** (France 24 Europe, score 0.5)
   - Peace news with negative words (killed, wounded)
   - https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends

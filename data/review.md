@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **US hospital group Orlando Health believes it has contained an AI attack** (The Next Web, score 0.5)
+  - Mixed headline (attack), needs a human look
+  - https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals
 - **Ukraine: Several Russian strikes reported after Christmas truce ends** (France 24 Europe, score 0.5)
   - Peace news with negative words (strikes)
   - https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends
@@ -646,6 +649,3 @@ To reject one or remove a published story, add its link to `block`.
 - **These settings can help stop your smart TV from spying on you** (Engadget, score 0.5)
   - Mixed headline (spying), needs a human look
   - https://www.engadget.com/2337944/settings-stop-smart-tv-spying-guide/
-- **Serbia explosion survivors describe waking to screams and blasts rocking homes** (BBC News Europe, score 0.5)
-  - Mixed headline (blasts, explosion), needs a human look
-  - https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss

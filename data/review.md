@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Jessica Buchanan överlevde kidnappningen – sedan började nästa mardröm** (Aftonbladet, score 0.5)
+  - Mixed headline (kidnappningen), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/WmbnjK/jessica-buchanan-overlevde-kidnappningen-sen-borjade-nasta-mardrom?utm_medium=rss
+- **Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor** (The Guardian Europe, score 0.5)
+  - Peace news with negative words (missiles)
+  - https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia
 - **Missiles strike Kyiv an hour after truce ends - mayor** (RTÉ News, score 0.5)
   - Peace news with negative words (missiles, strike)
   - https://www.rte.ie/news/2026/1226/1604044-missiles-kyiv-truce/

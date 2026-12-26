@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends** (France 24 Europe, score 0.5)
+  - Peace news with negative words (missiles, war)
+  - https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends
 - **Jessica Buchanan överlevde kidnappningen – sedan började nästa mardröm** (Aftonbladet, score 0.5)
   - Mixed headline (kidnappningen), needs a human look
   - https://www.aftonbladet.se/nyheter/a/WmbnjK/jessica-buchanan-overlevde-kidnappningen-sen-borjade-nasta-mardrom?utm_medium=rss

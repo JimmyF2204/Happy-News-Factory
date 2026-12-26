@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Firande går snett – gata exploderar** (Expressen, score 0.5)
+  - Mixed headline (exploderar), needs a human look
+  - https://www.expressen.se/tv/nyheter/varlden/firandet-gar-snett-hela-gatan-i-exploderar
 - **Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends** (France 24 Europe, score 0.5)
   - Peace news with negative words (kill, strikes, wound)
   - https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends

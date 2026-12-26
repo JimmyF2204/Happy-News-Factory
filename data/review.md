@@ -640,9 +640,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Anthony Joshua beats rival Tyson Fury to become 3-time heavyweight champion in long-awaited fight** (Euronews, score 0.5)
   - Mixed headline (fury), needs a human look
   - https://www.euronews.com/2026/12/12/anthony-joshua-beats-rival-tyson-fury-in-lackluster-bout-to-become-3-time-heavyweight-cham
-- **Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call** (The Guardian Europe, score 0.5)
-  - Peace news with negative words (prisoner, war)
-  - https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call
-- **59 Times People Received Such Pathetic Scam Messages, They Just Had To Laugh (New Pics)** (Bored Panda, score 0.5)
-  - Mixed headline (scam), needs a human look
-  - https://www.boredpanda.com/scam-texts-messages/

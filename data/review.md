@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Western public opinion towards AI defined by distrust, survey finds** (The Guardian Technology, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds
 - **Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends** (France 24 Europe, score 0.5)
   - Peace news with negative words (missiles, war)
   - https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends
@@ -646,6 +649,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Interior Ministry restores key public services following cyberattack** (Radio Prague International, score 0.5)
   - Mixed headline (cyberattack), needs a human look
   - https://english.radio.cz/interior-ministry-restores-key-public-services-following-cyberattack-8905072
-- **Anthony Joshua beats rival Tyson Fury to become 3-time heavyweight champion in long-awaited fight** (Euronews, score 0.5)
-  - Mixed headline (fury), needs a human look
-  - https://www.euronews.com/2026/12/12/anthony-joshua-beats-rival-tyson-fury-in-lackluster-bout-to-become-3-time-heavyweight-cham

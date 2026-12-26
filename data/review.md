@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends** (France 24 Europe, score 0.5)
+  - Peace news with negative words (killed, wounded)
+  - https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends
 - **US hospital group Orlando Health believes it has contained an AI attack** (The Next Web, score 0.5)
   - Mixed headline (attack), needs a human look
   - https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals
@@ -646,6 +649,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Genombrottet – kan lösa mordgåtan efter 35 år** (Expressen, score 0.5)
   - Mixed headline (mordgåtan), needs a human look
   - https://www.expressen.se/nyheter/varlden/genombrottet-kan-losa-mordgatan-efter-35-ar/
-- **These settings can help stop your smart TV from spying on you** (Engadget, score 0.5)
-  - Mixed headline (spying), needs a human look
-  - https://www.engadget.com/2337944/settings-stop-smart-tv-spying-guide/

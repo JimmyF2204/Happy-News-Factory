@@ -649,6 +649,3 @@ To reject one or remove a published story, add its link to `block`.
 - **'We lost everything': Survivors recount Serbia explosives plant blast – video** (The Guardian Europe, score 0.5)
   - Mixed headline (blast, explosives, lost), needs a human look
   - https://www.theguardian.com/world/video/2026/dec/12/we-lost-everything-survivors-recount-serbia-explosives-plant-blast-video
-- **Interior Ministry restores key public services following cyberattack** (Radio Prague International, score 0.5)
-  - Mixed headline (cyberattack), needs a human look
-  - https://english.radio.cz/interior-ministry-restores-key-public-services-following-cyberattack-8905072

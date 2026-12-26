@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine: Several Russian strikes reported after Christmas truce ends** (France 24 Europe, score 0.5)
+  - Peace news with negative words (strikes)
+  - https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends
 - **Western public opinion towards AI defined by distrust, survey finds** (The Guardian Technology, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds

@@ -25,6 +25,9 @@ To reject one or remove a published story, add its link to `block`.
 - **Sudan's rival armies clash near Ethiopian border, both claim victory** (DW, score 0.5)
   - Mixed headline (clash), needs a human look
   - https://www.dw.com/en/sudan-s-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf
+- **The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial** (The Guardian Technology, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human
 - **Glädjebesked för jättevalen – inte lika hotad** (Aftonbladet, score 0.5)
   - Mixed headline (hotad), needs a human look
   - https://www.aftonbladet.se/nyheter/a/pMpjzX/gladjebesked-for-jattevalen-inte-lika-hotad?utm_medium=rss

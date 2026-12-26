@@ -649,6 +649,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Serbia explosion survivors describe waking to screams and blasts rocking homes** (BBC News Europe, score 0.5)
   - Mixed headline (blasts, explosion), needs a human look
   - https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
-- **'We lost everything': Survivors recount Serbia explosives plant blast – video** (The Guardian Europe, score 0.5)
-  - Mixed headline (blast, explosives, lost), needs a human look
-  - https://www.theguardian.com/world/video/2026/dec/12/we-lost-everything-survivors-recount-serbia-explosives-plant-blast-video

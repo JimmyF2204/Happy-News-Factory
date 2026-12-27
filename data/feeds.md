@@ -2,16 +2,10 @@
 
 ## Feeds with problems
 
-- **Ny Teknik**: no entries found (SAXParseException) (https://www.nyteknik.se/rss)
-- **The Register**: no entries found (SAXParseException) (https://www.theregister.com/headlines.atom)
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
+- **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **SVT Nyheter**: HTTP 403 (https://www.svt.se/nyheter/rss.xml)
-- **SVT Vetenskap**: HTTP 403 (https://www.svt.se/nyheter/vetenskap/rss.xml)
-- **SVT Kultur**: HTTP 403 (https://www.svt.se/kultur/rss.xml)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
-- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
-- **France 24 Europe**: HTTP 403 (https://www.france24.com/en/europe/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
@@ -28,8 +22,8 @@
 - UPI Odd News: 45
 - Sky News Offbeat: 0
 - Talent Recap: 24
-- Feber: 264
-- SweClockers: 59
+- Feber: 265
+- SweClockers: 58
 - Ny Teknik: 0
 - M3: 29
 - BBC Technology: 15
@@ -50,7 +44,7 @@
 - SVT Nyheter: 27
 - SVT Vetenskap: 0
 - SVT Kultur: 4
-- Expressen: 31
+- Expressen: 30
 - Aftonbladet: 27
 - Sveriges Radio Ekot: 21
 - Radio Sweden: 9
@@ -58,7 +52,7 @@
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 3
-- BBC Science & Environment: 12
+- BBC Science & Environment: 13
 - The Guardian Europe: 12
 - The Guardian Science: 13
 - DW: 20
@@ -71,7 +65,7 @@
 - Notes from Poland: 1
 - DutchNews.nl: 6
 - The Brussels Times: 0
-- The Portugal News: 39
+- The Portugal News: 38
 - Positive News: 0
 - Squirrel News: 5
 - Good News from Finland: 0

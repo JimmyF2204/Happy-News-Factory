@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Varnar: Planerar massiv attack – innan vapenvila** (Aftonbladet, score 0.5)
+  - Peace news with negative words (attack, vapenvila, varnar)
+  - https://www.aftonbladet.se/nyheter/a/PvyJ5X/zelenskyj-varnar-for-massiva-ryska-attacker-infor-vapenvilan?utm_medium=rss
+- **The impact of failures in youth mental health services** (RTÉ News, score 0.5)
+  - Mixed headline (failures), needs a human look
+  - https://www.rte.ie/news/2026-in-review/2026/1227/1604039-camhs/
 - **Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire** (The Guardian Europe, score 0.5)
   - Peace news with negative words (attacks, war, warns)
   - https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks
@@ -643,6 +649,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Hård debatt om BBC:s framtid i Storbritannien** (Sveriges Radio Ekot, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.sverigesradio.se/artikel/9361621
-- **NHL: Czech goaltender Dobeš helps Montreal end losing streak** (Radio Prague International, score 0.5)
-  - Mixed headline (losing), needs a human look
-  - https://english.radio.cz/nhl-czech-goaltender-dobes-helps-montreal-end-losing-streak-8905104

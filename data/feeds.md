@@ -2,14 +2,19 @@
 
 ## Feeds with problems
 
-- **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
-- **The Register**: no entries found (SAXParseException) (https://www.theregister.com/headlines.atom)
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
+- **Ny Teknik**: HTTP 403 (https://www.nyteknik.se/rss)
+- **The Register**: HTTP 403 (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
+- **SVT Nyheter**: HTTP 403 (https://www.svt.se/nyheter/rss.xml)
+- **SVT Vetenskap**: HTTP 403 (https://www.svt.se/nyheter/vetenskap/rss.xml)
+- **SVT Kultur**: HTTP 403 (https://www.svt.se/kultur/rss.xml)
+- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
+- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -42,7 +47,7 @@
 - Rest of World: 3
 - Gadgets 360: 20
 - TechCabal: 42
-- SVT Nyheter: 28
+- SVT Nyheter: 27
 - SVT Vetenskap: 0
 - SVT Kultur: 4
 - Expressen: 31
@@ -64,7 +69,7 @@
 - ERR News: 30
 - Radio Prague International: 19
 - Notes from Poland: 1
-- DutchNews.nl: 5
+- DutchNews.nl: 6
 - The Brussels Times: 0
 - The Portugal News: 39
 - Positive News: 0

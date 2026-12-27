@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire** (The Guardian Europe, score 0.5)
+  - Peace news with negative words (attacks, war, warns)
+  - https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks
 - **Firande går snett – gata exploderar** (Expressen, score 0.5)
   - Mixed headline (exploderar), needs a human look
   - https://www.expressen.se/tv/nyheter/varlden/firandet-gar-snett-hela-gatan-i-exploderar

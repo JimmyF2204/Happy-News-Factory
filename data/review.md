@@ -646,6 +646,3 @@ To reject one or remove a published story, add its link to `block`.
 - **NHL: Czech goaltender Dobeš helps Montreal end losing streak** (Radio Prague International, score 0.5)
   - Mixed headline (losing), needs a human look
   - https://english.radio.cz/nhl-czech-goaltender-dobes-helps-montreal-end-losing-streak-8905104
-- **Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’** (The Guardian Technology, score 0.5)
-  - Mixed headline (attacks), needs a human look
-  - https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant

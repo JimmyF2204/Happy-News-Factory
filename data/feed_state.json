@@ -17,7 +17,8 @@
   "modified": "Thu, 13 Jan 2022 19:33:44 GMT"
  },
  "https://www.upworthy.com/feeds/feed.rss": {
-  "problem": "no entries found"
+  "etag": "W/\"ba02b31fb1bd6ae9c18742e092528617\"",
+  "modified": "Sat, 26 Dec 2026 22:04:03 GMT"
  },
  "https://www.boredpanda.com/feed/": {
   "etag": null,
@@ -29,7 +30,7 @@
  },
  "https://rss.upi.com/news/odd_news.rss": {
   "etag": null,
-  "modified": "Sun, 27 Dec 2026 09:51:03 GMT"
+  "modified": "Sun, 27 Dec 2026 10:46:20 GMT"
  },
  "https://feeds.skynews.com/feeds/rss/strange.xml": {
   "etag": "W/\"ea83bc770a57b9390acfefc205d6ddafa2fe8d1ee287816a188304cb86b181ed\"",
@@ -59,7 +60,7 @@
   "modified": null
  },
  "https://www.theguardian.com/technology/rss": {
-  "etag": "W/\"hash8232306000039791885\"",
+  "etag": "W/\"hash2730414819957938692\"",
   "modified": null
  },
  "https://www.theregister.com/headlines.atom": {
@@ -95,16 +96,16 @@
   "modified": "Sun, 27 Dec 2026 00:02:43 GMT"
  },
  "https://hackaday.com/blog/feed/": {
-  "etag": "W/\"a8d81341b65dc814abf677cac4097bfd\"",
-  "modified": "Sun, 27 Dec 2026 09:10:20 GMT"
+  "etag": "W/\"b10d39cd597a5443d1d23529ac85c8ac\"",
+  "modified": "Sun, 27 Dec 2026 09:57:12 GMT"
  },
  "https://newatlas.com/index.rss": {
   "etag": null,
-  "modified": "Sun, 27 Dec 2026 09:45:03 GMT"
+  "modified": "Sun, 27 Dec 2026 10:40:31 GMT"
  },
  "https://restofworld.org/feed/latest/": {
   "etag": null,
-  "modified": "Sun, 27 Dec 2026 09:49:37 GMT"
+  "modified": "Sun, 27 Dec 2026 10:44:50 GMT"
  },
  "https://www.gadgets360.com/rss/feeds": {
   "problem": "HTTP 403"
@@ -126,7 +127,7 @@
   "modified": null
  },
  "https://feeds.expressen.se/nyheter/": {
-  "etag": "W/\"35f1-HOLGK4RyAeIBRVJb1wMO/XK5sjQ\"",
+  "etag": "W/\"35e9-bEV6bhHx3d2PqkX4C4h06LptD2o\"",
   "modified": null
  },
  "https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/": {
@@ -142,8 +143,7 @@
   "modified": null
  },
  "https://www.forskning.se/feed/": {
-  "etag": "\"4b140e407bf568651e9c20625267178f\"",
-  "modified": "Wed, 23 Dec 2026 19:02:49 GMT"
+  "problem": "no entries found"
  },
  "https://www.sverigesnatur.org/feed/": {
   "etag": "W/\"9b9f0ede5595332c8b3e712c8bb80d25\"",
@@ -161,11 +161,11 @@
   "modified": null
  },
  "https://www.theguardian.com/world/europe-news/rss": {
-  "etag": "W/\"hash-7232843526811244145\"",
+  "etag": "W/\"hash-7040144304605322866\"",
   "modified": null
  },
  "https://www.theguardian.com/science/rss": {
-  "etag": "W/\"hash7659368645109778546\"",
+  "etag": "W/\"hash-8032251630754862848\"",
   "modified": null
  },
  "https://rss.dw.com/rdf/rss-en-all": {
@@ -181,28 +181,27 @@
   "modified": "Sun, 27 Dec 2026 09:49:17 GMT"
  },
  "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS": {
-  "etag": "W/\"2758-4KoOf0nhlU1SJiNMMLFp4a4FG2Q\"",
+  "etag": "W/\"2758-UZw7eixID67j9mwikC7RubZXCfU\"",
   "modified": null
  },
  "https://www.rte.ie/feeds/rss/?index=/news/": {
   "etag": null,
-  "modified": "Sun, 27 Dec 2026 09:49:36 GMT"
+  "modified": "Sun, 27 Dec 2026 10:45:03 GMT"
  },
  "https://news.err.ee/rss": {
-  "etag": null,
-  "modified": null
+  "problem": "HTTP 403"
  },
  "https://english.radio.cz/rcz-rss/en": {
-  "etag": "\"1798364835-1\"",
-  "modified": "Sun, 27 Dec 2026 09:47:15 GMT"
+  "etag": "\"1798368441-1\"",
+  "modified": "Sun, 27 Dec 2026 10:47:21 GMT"
  },
  "https://notesfrompoland.com/feed/": {
   "etag": "\"ca285d51439444a8ef4c5f06d7b26a75-gzip\"",
   "modified": "Thu, 24 Dec 2026 15:10:22 GMT"
  },
  "https://www.dutchnews.nl/feed/": {
-  "etag": "\"422e75d81067d04d8b8dac366e95f284-gzip\"",
-  "modified": "Sun, 27 Dec 2026 09:38:57 GMT"
+  "etag": "\"911d01aae71edd42b4544f916e21830e-gzip\"",
+  "modified": "Sun, 27 Dec 2026 10:07:38 GMT"
  },
  "https://www.brusselstimes.com/feed": {
   "problem": "no entries found (SAXParseException)"
@@ -235,7 +234,7 @@
  },
  "https://www.thebetterindia.com/feed/": {
   "etag": null,
-  "modified": "Sun, 27 Dec 2026 06:30:53 GMT"
+  "modified": "Sun, 27 Dec 2026 06:31:04 GMT"
  },
  "https://notallnewsisbad.com/feed/": {
   "etag": null,

@@ -634,9 +634,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold** (The Guardian Europe, score 0.5)
   - Mixed headline (war, warns), needs a human look
   - https://www.theguardian.com/world/2026/dec/14/ukraine-war-briefing-zelenskyy-warns-g20-leaders-against-welcoming-putin-back-into-the-fold
-- **Räddningsarbetet efter explosionerna: ”Söker efter döda kroppar”** (Sveriges Radio Ekot, score 0.5)
-  - Mixed headline (döda, explosionerna), needs a human look
-  - https://www.sverigesradio.se/artikel/9361822
-- **Serbia: Volunteer vets care for dogs rescued after deadly factory blasts** (Euronews, score 0.5)
-  - Mixed headline (deadly, blasts), needs a human look
-  - https://www.euronews.com/video/2026/12/13/serbia-volunteer-vets-care-for-dogs-rescued-after-deadly-factory-blasts

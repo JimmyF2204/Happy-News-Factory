@@ -4,6 +4,18 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire** (France 24 Europe, score 0.5)
+  - Peace news with negative words (kill, strikes)
+  - https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire
+- **Crowds in Miami's Little Havana celebrate US military strikes on Cuba** (Euronews, score 0.5)
+  - Mixed headline (military, strikes), needs a human look
+  - https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba
+- **Hollywood-style cyberattacks became a reality in 2026, thanks to AI** (The Register, score 0.5)
+  - Mixed headline (cyberattacks), needs a human look
+  - https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335
+- **Waiting times in emergency departments have improved in Portugal** (The Portugal News, score 0.5)
+  - Mixed headline (emergency), needs a human look
+  - https://www.theportugalnews.com/news/2026-12-28/wait-times-in-emergency-departments-have-improved-in-portugal/1137002
 - **People in Czechia increasingly successful in discrimination lawsuits** (Radio Prague International, score 0.5)
   - Mixed headline (lawsuits), needs a human look
   - https://english.radio.cz/people-czechia-increasingly-successful-discrimination-lawsuits-8906182
@@ -577,42 +589,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Will the Nvidia scandal help rival chip makers?** (BBC Technology, score 0.5)
   - Mixed headline (scandal), needs a human look
   - https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss
-- **Lucid (LCID) recalls nearly 28,000 Air EVs, and a software update won’t fix this one** (Electrek, score 0.5)
-  - Mixed headline (recalls), needs a human look
-  - https://electrek.co/2026/12/14/lucid-lcid-recalls-nearly-28000-air-evs-software-update-wont-fix-this-one/
-- **The Guardian view on Europe’s youthful far-right voters: mainstream political leaders must wake up | Editorial** (The Guardian Europe, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://www.theguardian.com/commentisfree/2026/dec/14/the-guardian-view-on-europes-youthful-far-right-voters-mainstream-political-leaders-must-wake-up
-- **Trolls exploit Xbox moderation to get players suspended over GTA VI achievement** (Ars Technica, score 0.5)
-  - Mixed headline (exploit), needs a human look
-  - https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/
-- **Rescuers race to reach more than 50 workers feared trapped after India mine blast** (Euronews, score 0.5)
-  - Mixed headline (blast, feared), needs a human look
-  - https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast
-- **Lyckad polisjakt i Piteå efter brott i Finland – tre gripna** (SVT Nyheter, score 0.5)
-  - Mixed headline (brott), needs a human look
-  - https://www.svt.se/nyheter/lokalt/norrbotten/lyckad-polisjakt-i-pitea-efter-brott-i-finland-tre-gripna
-- **China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions** (Euronews, score 0.5)
-  - Mixed headline (kills, earthquake), needs a human look
-  - https://www.euronews.com/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi
-- **S hoppas på SD-stöd för åtgärd mot våldsamma män** (Expressen, score 0.5)
-  - Mixed headline (våldsamma), needs a human look
-  - https://www.expressen.se/nyheter/politik/s-hoppas-pa-sd-stod-for-atgard-mot-valdsamma-man/
-- **Suing the Baltics could still deliver Russia a win even if it loses in court** (ERR News, score 0.5)
-  - Mixed headline (court, loses), needs a human look
-  - https://news.err.ee/1610224054/suing-the-baltics-could-still-deliver-russia-a-win-even-if-it-loses-in-court
-- **Rysslands militär bekräftar vapenvila i jul** (Aftonbladet, score 0.5)
-  - Peace news with negative words (militär, vapenvila)
-  - https://www.aftonbladet.se/nyheter/a/KLp3Py/rysslands-militar-bekraftar-vapenvila-i-jul?utm_medium=rss
-- **A Squirrel’s Unexpected Attack On An Owl Wins The 2026 Nikon Comedy Wildlife Awards (34 Pics)** (Bored Panda, score 0.5)
-  - Mixed headline (attack), needs a human look
-  - https://www.boredpanda.com/2026-winners-awards-comedywildlifephoto/
-- **Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan** (DW, score 0.5)
-  - Mixed headline (gunmen, kill), needs a human look
-  - https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf
-- **‘The Odyssey’ Sparks Fury After John Leguizamo Reveals He Threw Real Puppies Off A Cliff For Scene** (Bored Panda, score 0.5)
-  - Mixed headline (fury), needs a human look
-  - https://www.boredpanda.com/actor-john-leguizamo-threw-real-puppies-off-cliff-odyssey/
-- **AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20** (The Guardian Technology, score 0.5)
-  - Mixed headline (attacks), needs a human look
-  - https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks

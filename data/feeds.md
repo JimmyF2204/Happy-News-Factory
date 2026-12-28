@@ -11,65 +11,65 @@
 
 ## Published stories per feed
 
-- Good News Network: Laughs: 1
+- Good News Network: Laughs: 0
 - Sunny Skyz: 10
 - InspireMore: 0
 - Tank's Good News: 0
-- Upworthy: 161
-- Bored Panda: 232
-- Laughing Squid: 37
-- UPI Odd News: 45
+- Upworthy: 152
+- Bored Panda: 229
+- Laughing Squid: 39
+- UPI Odd News: 46
 - Sky News Offbeat: 0
 - Talent Recap: 24
-- Feber: 258
-- SweClockers: 58
+- Feber: 248
+- SweClockers: 59
 - Ny Teknik: 0
 - M3: 27
-- BBC Technology: 15
+- BBC Technology: 14
 - The Guardian Technology: 37
-- The Register: 88
-- The Next Web: 259
+- The Register: 85
+- The Next Web: 244
 - Ars Technica: 0
-- TechCrunch: 111
-- Engadget: 302
-- The Verge: 24
-- IEEE Spectrum: 12
-- Electrek: 109
-- Hackaday: 94
+- TechCrunch: 110
+- Engadget: 300
+- The Verge: 23
+- IEEE Spectrum: 13
+- Electrek: 113
+- Hackaday: 97
 - New Atlas: 79
 - Rest of World: 2
 - Gadgets 360: 20
-- TechCabal: 41
-- SVT Nyheter: 30
+- TechCabal: 42
+- SVT Nyheter: 29
 - SVT Vetenskap: 0
 - SVT Kultur: 4
-- Expressen: 28
-- Aftonbladet: 27
-- Sveriges Radio Ekot: 21
-- Radio Sweden: 9
+- Expressen: 26
+- Aftonbladet: 25
+- Sveriges Radio Ekot: 20
+- Radio Sweden: 10
 - Forskning.se: 1
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 4
 - BBC Science & Environment: 13
-- The Guardian Europe: 14
-- The Guardian Science: 13
-- DW: 19
+- The Guardian Europe: 13
+- The Guardian Science: 14
+- DW: 18
 - France 24 Europe: 7
 - Euronews: 15
 - Yle News: 5
-- RTÉ News: 44
-- ERR News: 31
-- Radio Prague International: 18
-- Notes from Poland: 1
+- RTÉ News: 45
+- ERR News: 32
+- Radio Prague International: 17
+- Notes from Poland: 0
 - DutchNews.nl: 7
 - The Brussels Times: 0
-- The Portugal News: 39
+- The Portugal News: 36
 - Positive News: 0
 - Squirrel News: 5
 - Good News from Finland: 0
-- Good News Network: 54
+- Good News Network: 55
 - Reasons to be Cheerful: 6
 - The Optimist Daily: 22
-- The Better India: 71
-- Not All News Is Bad: 11
+- The Better India: 70
+- Not All News Is Bad: 12

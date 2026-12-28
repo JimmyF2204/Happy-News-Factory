@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **People in Czechia increasingly successful in discrimination lawsuits** (Radio Prague International, score 0.5)
+  - Mixed headline (lawsuits), needs a human look
+  - https://english.radio.cz/people-czechia-increasingly-successful-discrimination-lawsuits-8906182
+- **Europeisk ledare i Moskva – sågar sanktioner** (Aftonbladet, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.aftonbladet.se/nyheter/a/Qrx6aW/europeisk-ledare-i-moskva-sagar-sanktioner?utm_medium=rss
 - **Varnar: Planerar massiv attack – innan vapenvila** (Aftonbladet, score 0.5)
   - Peace news with negative words (attack, vapenvila, varnar)
   - https://www.aftonbladet.se/nyheter/a/PvyJ5X/zelenskyj-varnar-for-massiva-ryska-attacker-infor-vapenvilan?utm_medium=rss
@@ -610,21 +616,3 @@ To reject one or remove a published story, add its link to `block`.
 - **AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20** (The Guardian Technology, score 0.5)
   - Mixed headline (attacks), needs a human look
   - https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
-- **Kritiken mot regeringens elbeslut: ”Hjälper inte”** (Expressen, score 0.5)
-  - Mixed headline (kritiken), needs a human look
-  - https://www.expressen.se/ekonomi/kritiken-mot-regeringens-elbeslut-hjalper-inte/
-- **Christmas tree recovered after theft from Co Down village** (RTÉ News, score 0.5)
-  - Mixed headline (theft), needs a human look
-  - https://www.rte.ie/news/2026/1214/1602827-down-christmas-tree-recovered/
-- **Kodak revives microfilm that hackers can't touch – and can last 500 years** (New Atlas, score 0.5)
-  - Mixed headline (hackers), needs a human look
-  - https://newatlas.com/technology/kodak-microfilm-genus-archival-storage/
-- **Germany news: Merz calls on Xi to help end Ukraine conflict** (DW, score 0.5)
-  - Mixed headline (conflict), needs a human look
-  - https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf
-- **Australian PM asks AI companies to help fight AI-driven cyberattacks** (The Next Web, score 0.5)
-  - Mixed headline (cyberattacks), needs a human look
-  - https://thenextweb.com/news/albanese-ai-chiefs-human-control-australia-cyberattacks
-- **87 Funny Pregnancy Fails And Struggles That Might Remind Parents Of Their Own Experience** (Bored Panda, score 0.5)
-  - Mixed headline (fails), needs a human look
-  - https://www.boredpanda.com/funny-pregnancy-struggle-humor/

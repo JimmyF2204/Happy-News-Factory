@@ -628,9 +628,3 @@ To reject one or remove a published story, add its link to `block`.
 - **87 Funny Pregnancy Fails And Struggles That Might Remind Parents Of Their Own Experience** (Bored Panda, score 0.5)
   - Mixed headline (fails), needs a human look
   - https://www.boredpanda.com/funny-pregnancy-struggle-humor/
-- **Beyond FIR: An IPS Officer’s Warmth Helped a 21-YO Abuse Survivor Heal. Her System Backs 17,000+** (The Better India, score 0.5)
-  - Mixed headline (abuse), needs a human look
-  - https://thebetterindia.com/governance/telangana-bharosa-centres-sexual-abuse-survivor-support-12899938
-- **Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold** (The Guardian Europe, score 0.5)
-  - Mixed headline (war, warns), needs a human look
-  - https://www.theguardian.com/world/2026/dec/14/ukraine-war-briefing-zelenskyy-warns-g20-leaders-against-welcoming-putin-back-into-the-fold

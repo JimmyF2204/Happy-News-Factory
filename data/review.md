@@ -4,6 +4,18 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Prosecutors won’t investigate arms maker Destinus over Ukraine** (DutchNews.nl, score 0.5)
+  - Mixed headline (investigate), needs a human look
+  - https://www.dutchnews.nl/2026/12/prosecutors-wont-investigate-arms-maker-destinus-over-ukraine/
+- **Death toll reaches 75,000 in Gaza, Hamas-run health authority says** (Euronews, score 0.5)
+  - Mixed headline (death), needs a human look
+  - https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority
+- **Bangladesh concerned India helped stage Hasina return bid** (RTÉ News, score 0.5)
+  - Mixed headline (concerned), needs a human look
+  - https://www.rte.ie/news/world/2026/1229/1604197-sheikh-hasina/
+- **98 Hilarious And Weird Things ‘Victims’ Texted Scammers To Throw Them Off Their Game** (Bored Panda, score 0.5)
+  - Mixed headline (scammers, victims), needs a human look
+  - https://www.boredpanda.com/funny-ways-scammers-got-caught/
 - **Vann pengar på attackerna** (Expressen, score 0.5)
   - Mixed headline (attackerna), needs a human look
   - https://www.expressen.se/nyheter/expressen-direkt/?post=7e1116c8-83b7-4ea2-b313-b04dcbd32315
@@ -574,21 +586,3 @@ To reject one or remove a published story, add its link to `block`.
 - **'Time to act is now': ICC urges EU to take action to protect it against US sanctions** (Euronews, score 0.5)
   - Mixed headline (sanctions), needs a human look
   - https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions
-- **International Criminal Court receives EU's Sakharov Prize** (DW, score 0.5)
-  - Mixed headline (court, criminal), needs a human look
-  - https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf
-- **ICC urges EU to act 'now' and protect it from looming US sanctions** (France 24 Europe, score 0.5)
-  - Mixed headline (sanctions), needs a human look
-  - https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions
-- **Fujifilm issues warning as vibe-coded firmware goes viral** (The Verge, score 0.5)
-  - Mixed headline (warning), needs a human look
-  - https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software
-- **China: Earthquake survivors struggle to stay warm in emergency shelters** (Euronews, score 0.5)
-  - Mixed headline (earthquake, emergency), needs a human look
-  - https://www.euronews.com/video/2026/12/15/china-earthquake-survivors-struggle-to-stay-warm-in-emergency-shelters
-- **EU-ledare till Serbien efter fabriksexplosion** (Aftonbladet, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://www.aftonbladet.se/nyheter/a/bkzzV5/eu-ledare-till-serbien-efter-fabriksexplosion?utm_medium=rss
-- **👨🏿‍🚀TechCabal Daily – A second opinion on Builders’ List** (TechCabal, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://techcabal.com/2026/12/15/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-second-opinion-on-builders-list/

@@ -2,9 +2,9 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
@@ -13,64 +13,64 @@
 ## Published stories per feed
 
 - Good News Network: Laughs: 0
-- Sunny Skyz: 10
+- Sunny Skyz: 9
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 151
-- Bored Panda: 231
+- Bored Panda: 226
 - Laughing Squid: 39
-- UPI Odd News: 46
+- UPI Odd News: 47
 - Sky News Offbeat: 0
 - Talent Recap: 23
-- Feber: 248
+- Feber: 245
 - SweClockers: 59
 - Ny Teknik: 0
-- M3: 27
-- BBC Technology: 15
-- The Guardian Technology: 37
-- The Register: 85
-- The Next Web: 242
+- M3: 28
+- BBC Technology: 14
+- The Guardian Technology: 36
+- The Register: 83
+- The Next Web: 236
 - Ars Technica: 0
-- TechCrunch: 108
+- TechCrunch: 105
 - Engadget: 297
 - The Verge: 23
-- IEEE Spectrum: 13
-- Electrek: 110
+- IEEE Spectrum: 12
+- Electrek: 107
 - Hackaday: 96
 - New Atlas: 81
 - Rest of World: 2
 - Gadgets 360: 20
-- TechCabal: 42
+- TechCabal: 35
 - SVT Nyheter: 30
 - SVT Vetenskap: 0
-- SVT Kultur: 4
+- SVT Kultur: 3
 - Expressen: 25
 - Aftonbladet: 26
-- Sveriges Radio Ekot: 20
-- Radio Sweden: 10
+- Sveriges Radio Ekot: 21
+- Radio Sweden: 9
 - Forskning.se: 1
 - Sveriges Natur: 0
 - Warp News: 0
-- BBC News Europe: 4
-- BBC Science & Environment: 13
-- The Guardian Europe: 13
+- BBC News Europe: 5
+- BBC Science & Environment: 14
+- The Guardian Europe: 12
 - The Guardian Science: 14
 - DW: 18
-- France 24 Europe: 7
+- France 24 Europe: 8
 - Euronews: 14
 - Yle News: 5
-- RTÉ News: 46
+- RTÉ News: 47
 - ERR News: 32
 - Radio Prague International: 17
 - Notes from Poland: 0
-- DutchNews.nl: 7
+- DutchNews.nl: 8
 - The Brussels Times: 0
 - The Portugal News: 39
 - Positive News: 0
 - Squirrel News: 5
 - Good News from Finland: 0
-- Good News Network: 54
-- Reasons to be Cheerful: 6
+- Good News Network: 53
+- Reasons to be Cheerful: 5
 - The Optimist Daily: 25
-- The Better India: 69
+- The Better India: 70
 - Not All News Is Bad: 12

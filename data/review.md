@@ -4,6 +4,24 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **By attacking Cuba, what is Trump trying to achieve?** (DW, score 0.5)
+  - Mixed headline (attacking), needs a human look
+  - https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf
+- **Pappa åtalades efter att ha skyddat sin son – frias** (Expressen, score 0.5)
+  - Mixed headline (åtalades), needs a human look
+  - https://www.expressen.se/nyheter/krim/pappa-atalades-efter-att-ha-skyddat-sin-son-frias/
+- **Can Iraq's crackdown on Kataib Hezbollah help Lebanon?** (DW, score 0.5)
+  - Mixed headline (crackdown), needs a human look
+  - https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf
+- **The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial** (The Guardian Europe, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.theguardian.com/commentisfree/2026/dec/29/the-guardian-view-on-russia-an-insecure-putin-will-rely-more-on-provocation
+- **Russia planning massive attack before New Year truce, Zelenskyy warns** (Euronews, score 0.5)
+  - Peace news with negative words (attack, warns)
+  - https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns
+- **Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire** (France 24 Europe, score 0.5)
+  - Peace news with negative words (kill, strikes)
+  - https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire
 - **Prosecutors won’t investigate arms maker Destinus over Ukraine** (DutchNews.nl, score 0.5)
   - Mixed headline (investigate), needs a human look
   - https://www.dutchnews.nl/2026/12/prosecutors-wont-investigate-arms-maker-destinus-over-ukraine/
@@ -574,15 +592,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Zelenskyj varnar Trump om Putin: ”Enormt historiskt misstag”** (Expressen, score 0.5)
   - Mixed headline (varnar), needs a human look
   - https://www.expressen.se/nyheter/varlden/zelenskyj-varnar-trump-om-putin-enormt-historiskt-misstag/
-- **A new kind of cyberattack is targeting coding agents** (TechCrunch, score 0.5)
-  - Mixed headline (cyberattack), needs a human look
-  - https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
-- **Michigan man with 'time to kill' wins $500,000 lottery prize** (UPI Odd News, score 0.5)
-  - Mixed headline (kill), needs a human look
-  - https://www.upi.com/Odd_News/2026/12/15/lotto-Michigan-lottery-time-to-kill/5931797350621/
-- **More than 50 injured in explosion during village festival in Colombia** (Euronews, score 0.5)
-  - Mixed headline (explosion, injured), needs a human look
-  - https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia
-- **'Time to act is now': ICC urges EU to take action to protect it against US sanctions** (Euronews, score 0.5)
-  - Mixed headline (sanctions), needs a human look
-  - https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions

@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Vann pengar på attackerna** (Expressen, score 0.5)
+  - Mixed headline (attackerna), needs a human look
+  - https://www.expressen.se/nyheter/expressen-direkt/?post=7e1116c8-83b7-4ea2-b313-b04dcbd32315
+- **Attacken mot Kuba hyllas i ”Lilla Havanna”** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (attacken), needs a human look
+  - https://www.sverigesradio.se/artikel/9372556
+- **Iran offered Brian Keenan help if Satanic Verses banned** (RTÉ News, score 0.5)
+  - Mixed headline (banned), needs a human look
+  - https://www.rte.ie/news/2026/1229/1603437-state-papers-satanic-verses/
 - **Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire** (France 24 Europe, score 0.5)
   - Peace news with negative words (kill, strikes)
   - https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire
@@ -583,9 +592,3 @@ To reject one or remove a published story, add its link to `block`.
 - **👨🏿‍🚀TechCabal Daily – A second opinion on Builders’ List** (TechCabal, score 0.5)
   - Possible opinion or sponsored piece
   - https://techcabal.com/2026/12/15/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-second-opinion-on-builders-list/
-- **Hjälpen när allt rasar: ”Elin hade inte levt”** (Expressen, score 0.5)
-  - Mixed headline (rasar), needs a human look
-  - https://www.expressen.se/nyheter/sverige/hjalpen-nar-allt-rasar-elin-hade-inte-levt/
-- **Will the Nvidia scandal help rival chip makers?** (BBC Technology, score 0.5)
-  - Mixed headline (scandal), needs a human look
-  - https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss

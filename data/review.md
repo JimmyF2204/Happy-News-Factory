@@ -4,6 +4,21 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire** (The Guardian Europe, score 0.5)
+  - Peace news with negative words (strikes, war)
+  - https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire
+- **Russian missile attack hits Kyiv hours before New Year ceasefire** (France 24 Europe, score 0.5)
+  - Peace news with negative words (attack, missile)
+  - https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire
+- **Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93** (The Guardian Europe, score 0.5)
+  - Mixed headline (dies), needs a human look
+  - https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93
+- **Adoption rights campaigner Philomena Lee dies aged 93** (RTÉ News, score 0.5)
+  - Mixed headline (dies), needs a human look
+  - https://www.rte.ie/news/ireland/2026/1229/1604290-adoption-rights-campaigner-philomena-lee-dies-aged-93/
+- **Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI** (The Guardian Technology, score 0.5)
+  - Mixed headline (accused), needs a human look
+  - https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai
 - **By attacking Cuba, what is Trump trying to achieve?** (DW, score 0.5)
   - Mixed headline (attacking), needs a human look
   - https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf
@@ -589,6 +604,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Why Europe’s protected areas are increasingly at risk of wildfire** (The Guardian Europe, score 0.5)
   - Mixed headline (wildfire), needs a human look
   - https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk
-- **Zelenskyj varnar Trump om Putin: ”Enormt historiskt misstag”** (Expressen, score 0.5)
-  - Mixed headline (varnar), needs a human look
-  - https://www.expressen.se/nyheter/varlden/zelenskyj-varnar-trump-om-putin-enormt-historiskt-misstag/

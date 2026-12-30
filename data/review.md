@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Russia attacks Kyiv ahead of New Year ceasefire** (DW, score 0.5)
+  - Peace news with negative words (attacks)
+  - https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf
 - **Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire** (The Guardian Europe, score 0.5)
   - Peace news with negative words (strikes, war)
   - https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire
@@ -598,9 +601,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Poland launches website to help public identify and report disinformation** (Notes from Poland, score 0.5)
   - Mixed headline (disinformation), needs a human look
   - https://notesfrompoland.com/2026/12/16/poland-launches-website-to-help-public-identify-and-report-disinformation/
-- **East India mine blast death toll rises to 18, as hopes fade for finding those missing** (Euronews, score 0.5)
-  - Mixed headline (death, blast, missing), needs a human look
-  - https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing
-- **Why Europe’s protected areas are increasingly at risk of wildfire** (The Guardian Europe, score 0.5)
-  - Mixed headline (wildfire), needs a human look
-  - https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk

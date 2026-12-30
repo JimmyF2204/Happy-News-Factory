@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **11-åringens raketkarriär – blir buddhistisk ledare** (Expressen, score 0.5)
+  - Possible opinion or sponsored piece
+  - https://www.expressen.se/nyheter/varlden/11-aringens-raketkarriar-blir-buddhistisk-ledare/
+- **Hollywood Hunk’s Wild Social Media Activity Ignites Mental Health Concerns As Fans Remain Divided** (Bored Panda, score 0.5)
+  - Mixed headline (concerns), needs a human look
+  - https://www.boredpanda.com/hollywood-hunk-social-media-activity-ignites-mental-health-concerns/
 - **Russia and Ukraine carry out deadly strikes ahead of new year ceasefire** (BBC News Europe, score 0.5)
   - Peace news with negative words (deadly, strikes)
   - https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss
@@ -601,15 +607,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Emily Blunt teared up explaining how John Krasinski helped her overcome panic attacks** (Upworthy, score 0.5)
   - Mixed headline (attacks, panic), needs a human look
   - https://www.upworthy.com/emily-blunt-teared-up-explaining-how-john-krasinski-helped-her-overcome-panic-attacks/
-- **Ukraine wants to boost mobilization despite war fatigue** (DW, score 0.5)
-  - Mixed headline (war), needs a human look
-  - https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf
-- **Serbia: Rescuers comb through shattered homes after deadly factory blasts** (Euronews, score 0.5)
-  - Mixed headline (deadly, blasts), needs a human look
-  - https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts
-- **Israeli strike on UN site in Syria kills two Nepalese peacekeepers and injures a dozen others** (Euronews, score 0.5)
-  - Mixed headline (kills, injures, strike), needs a human look
-  - https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth
-- **Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered** (The Register, score 0.5)
-  - Mixed headline (stolen, theft), needs a human look
-  - https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105

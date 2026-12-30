@@ -4,6 +4,42 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Russia and Ukraine carry out deadly strikes ahead of new year ceasefire** (BBC News Europe, score 0.5)
+  - Peace news with negative words (deadly, strikes)
+  - https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss
+- **Ukraine hit by huge missile and drone attack as Trump says Putin wants peace** (The Guardian Europe, score 0.5)
+  - Mixed headline (attack, missile), needs a human look
+  - https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire
+- **China revives EV subsidies of nearly $2,000 and cuts off gas cars** (Electrek, score 0.5)
+  - Mixed headline (cuts), needs a human look
+  - https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/
+- **Man Spots Drowning Fisherman as Boat Circles Unmanned, Then Makes Daring Rescue** (Sunny Skyz, score 0.5)
+  - Mixed headline (drowning), needs a human look
+  - https://www.sunnyskyz.com/good-news/6388/Man-Spots-Drowning-Fisherman-as-Boat-Circles-Unmanned-Then-Makes-Daring-Rescue
+- **Government approves healthcare funding changes despite doctors' concerns** (ERR News, score 0.5)
+  - Mixed headline (concerns), needs a human look
+  - https://news.err.ee/1610236786/government-approves-healthcare-funding-changes-despite-doctors-concerns
+- **Family thank search teams following Mayo drowning tragedy** (RTÉ News, score 0.5)
+  - Mixed headline (drowning, tragedy), needs a human look
+  - https://www.rte.ie/news/2026/1230/1604330-mayo-drowning-death-identified/
+- **Brno researchers explore new ways of processing freshwater fish to try to raise consumption, Protesters challenge Prague’s Ray of Peace** (Radio Prague International, score 0.5)
+  - Mixed headline (protesters), needs a human look
+  - https://english.radio.cz/brno-researchers-explore-new-ways-processing-freshwater-fish-try-raise-8906397
+- **Rescuers end search after German apartment block blast** (RTÉ News, score 0.5)
+  - Mixed headline (blast), needs a human look
+  - https://www.rte.ie/news/2026/1230/1604323-explosion-leverkusen-possibly-deliberate/
+- **Protesters challenge Prague’s Ray of Peace over its impact on wildlife and residents** (Radio Prague International, score 0.5)
+  - Mixed headline (protesters), needs a human look
+  - https://english.radio.cz/protesters-challenge-pragues-ray-peace-over-its-impact-wildlife-and-residents-8906388
+- **When glaciers collapse, minutes matter. Can AI improve disaster warnings?** (Rest of World, score 0.5)
+  - Mixed headline (collapse, disaster, warnings), needs a human look
+  - https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
+- **'I'm proud of you': Boxing champion Usyk sends message to Ukrainian troops from World Sports Summit in Dubai** (Euronews, score 0.5)
+  - Mixed headline (troops), needs a human look
+  - https://www.euronews.com/2026/12/30/im-proud-of-you-boxing-champion-usyk-sends-message-to-ukrainian-troops-from-world-sports-s
+- **Widespread power cuts as Russia strikes ahead of truce** (France 24 Europe, score 0.5)
+  - Peace news with negative words (cuts, strikes)
+  - https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce
 - **Russia attacks Kyiv ahead of New Year ceasefire** (DW, score 0.5)
   - Peace news with negative words (attacks)
   - https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf
@@ -577,27 +613,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered** (The Register, score 0.5)
   - Mixed headline (stolen, theft), needs a human look
   - https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105
-- **"People need reliable information to make their own opinion based on facts"** (France 24 Europe, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://www.france24.com/en/europe/20261216-people-need-reliable-information-to-make-their-own-opinion-based-on-facts
-- **Two UN peacekeepers killed in Syria after Israeli strike** (RTÉ News, score 0.5)
-  - Mixed headline (killed, strike), needs a human look
-  - https://www.rte.ie/news/world/2026/1216/1603162-un-syria-peacekeepers/
-- **UN peacekeepers from Nepal killed in Israeli strike in Syria** (DW, score 0.5)
-  - Mixed headline (killed, strike), needs a human look
-  - https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf
-- **Lycksele kommun räddar djurparken – skjuter till en miljon kronor** (SVT Nyheter, score 0.5)
-  - Mixed headline (skjuter), needs a human look
-  - https://www.svt.se/nyheter/lokalt/vasterbotten/lycksele-kommun-raddar-djurparken-skjuter-till-en-miljon-kronor
-- **Over $200 million of stolen Nvidia chips recovered from cargo heist** (The Verge, score 0.5)
-  - Mixed headline (stolen), needs a human look
-  - https://www.theverge.com/tech/1057430/nvidia-chip-theft-california
-- **Shield AI Andrew Reiter says the real win is a war that never starts** (The Next Web, score 0.5)
-  - Mixed headline (war), needs a human look
-  - https://thenextweb.com/news/shield-ai-andrew-reiter-interview-war-never-starts
-- **Anger after French far-right party says it will attend tribute to Holocaust survivor** (The Guardian Europe, score 0.5)
-  - Mixed headline (anger), needs a human look
-  - https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka
-- **Poland launches website to help public identify and report disinformation** (Notes from Poland, score 0.5)
-  - Mixed headline (disinformation), needs a human look
-  - https://notesfrompoland.com/2026/12/16/poland-launches-website-to-help-public-identify-and-report-disinformation/

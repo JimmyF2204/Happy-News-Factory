@@ -4,6 +4,36 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Rysk drönarattack dödade barn – trots vapenvila** (Sveriges Radio Ekot, score 0.5)
+  - Peace news with negative words (dödade, vapenvila)
+  - https://www.sverigesradio.se/artikel/9374135
+- **Letters to loved ones to fill Brussels square in proposed European memorial to victims of totalitarianism** (The Guardian Europe, score 0.5)
+  - Mixed headline (victims), needs a human look
+  - https://www.theguardian.com/world/2026/dec/31/never-break-love-into-crumbs-an-extraordinary-letter-from-a-mother-to-her-daughter-on-the-eve-of-her-execution
+- **Barn dödat i rysk drönarattack – trots vapenvila** (Aftonbladet, score 0.5)
+  - Peace news with negative words (dödat, vapenvila)
+  - https://www.aftonbladet.se/nyheter/a/9BE5rd/barn-dodat-i-rysk-dronarattack-trots-vapenvila?utm_medium=rss
+- **Challenging states, datacentres and fossil fuel offenders: a year of climate court wins** (The Guardian Europe, score 0.5)
+  - Mixed headline (court), needs a human look
+  - https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026
+- **Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends** (The Guardian Europe, score 0.5)
+  - Peace news with negative words (attacks, outages, threat)
+  - https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends
+- **Ukrainians welcome 48-hour New Year truce but fear what comes next** (France 24 Europe, score 0.5)
+  - Peace news with negative words (fear)
+  - https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next
+- **She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?** (The Guardian Technology, score 0.5)
+  - Mixed headline (invasion, kris), needs a human look
+  - https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai
+- **Google, Meta and TikTok fail to block California social media law intended to protect kids** (Engadget, score 0.5)
+  - Mixed headline (fail), needs a human look
+  - https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/
+- **Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy** (France 24 Europe, score 0.5)
+  - Mixed headline (tragedy), needs a human look
+  - https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy
+- **Live: Ukraine says Russia struck Kharkiv during New Year ceasefire, killing child** (France 24 Europe, score 0.5)
+  - Peace news with negative words (killing)
+  - https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors
 - **Dead deer discovery at Áras left Robinson's staff baffled** (RTÉ News, score 0.5)
   - Mixed headline (dead), needs a human look
   - https://www.rte.ie/news/ireland/2026/1231/1604243-phoenix-park-deer/
@@ -583,15 +613,3 @@ To reject one or remove a published story, add its link to `block`.
 - **India coal mine explosion kills at least 33 as rescuers hunt for missing workers** (Euronews, score 0.5)
   - Mixed headline (kills, explosion, missing), needs a human look
   - https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers
-- **British survivor of Kraków terror shooting seeks heroic Polish man who saved his life** (Notes from Poland, score 0.5)
-  - Mixed headline (shooting, terror), needs a human look
-  - https://notesfrompoland.com/2026/12/17/british-survivor-of-krakow-terror-shooting-seeks-heroic-polish-man-who-saved-his-life/
-- **Criminal Code overhaul would expand scope of self-defence in home protection, introduce other changes** (Radio Prague International, score 0.5)
-  - Mixed headline (criminal), needs a human look
-  - https://english.radio.cz/criminal-code-overhaul-would-expand-scope-self-defence-home-protection-introduce-8905526
-- **Strike on UN peacekeepers 'unacceptable' - Nepali PM** (RTÉ News, score 0.5)
-  - Mixed headline (strike), needs a human look
-  - https://www.rte.ie/news/world/2026/1217/1603214-nepal-un-israel-syria/
-- **Russian attack on Ukrainian museum destroys three priceless 18th-century warships** (The Guardian Europe, score 0.5)
-  - Mixed headline (attack, destroys), needs a human look
-  - https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships

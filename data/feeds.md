@@ -2,11 +2,12 @@
 
 ## Feeds with problems
 
-- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
+- **The Register**: HTTP 403 (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
+- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
-- **ERR News**: HTTP 403 (https://news.err.ee/rss)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
@@ -14,64 +15,64 @@
 ## Published stories per feed
 
 - Good News Network: Laughs: 0
-- Sunny Skyz: 9
+- Sunny Skyz: 8
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 145
-- Bored Panda: 208
-- Laughing Squid: 39
+- Bored Panda: 205
+- Laughing Squid: 37
 - UPI Odd News: 47
 - Sky News Offbeat: 0
 - Talent Recap: 24
-- Feber: 226
-- SweClockers: 57
+- Feber: 209
+- SweClockers: 53
 - Ny Teknik: 0
-- M3: 26
-- BBC Technology: 10
-- The Guardian Technology: 36
-- The Register: 76
-- The Next Web: 224
+- M3: 24
+- BBC Technology: 9
+- The Guardian Technology: 34
+- The Register: 71
+- The Next Web: 210
 - Ars Technica: 0
-- TechCrunch: 86
-- Engadget: 290
+- TechCrunch: 84
+- Engadget: 288
 - The Verge: 18
-- IEEE Spectrum: 14
-- Electrek: 110
+- IEEE Spectrum: 15
+- Electrek: 109
 - Hackaday: 95
-- New Atlas: 82
-- Rest of World: 2
+- New Atlas: 81
+- Rest of World: 1
 - Gadgets 360: 20
 - TechCabal: 32
 - SVT Nyheter: 27
 - SVT Vetenskap: 0
 - SVT Kultur: 2
 - Expressen: 24
-- Aftonbladet: 26
-- Sveriges Radio Ekot: 23
-- Radio Sweden: 7
+- Aftonbladet: 23
+- Sveriges Radio Ekot: 22
+- Radio Sweden: 4
 - Forskning.se: 0
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 4
-- BBC Science & Environment: 14
+- BBC Science & Environment: 13
 - The Guardian Europe: 11
 - The Guardian Science: 13
-- DW: 20
+- DW: 17
 - France 24 Europe: 5
-- Euronews: 14
+- Euronews: 16
 - Yle News: 6
-- RTÉ News: 37
-- ERR News: 29
-- Radio Prague International: 19
+- RTÉ News: 38
+- ERR News: 27
+- Radio Prague International: 17
 - Notes from Poland: 0
 - DutchNews.nl: 6
 - The Brussels Times: 0
-- The Portugal News: 39
+- The Portugal News: 38
 - Positive News: 0
 - Squirrel News: 5
 - Good News from Finland: 0
-- Good News Network: 55
+- Good News Network: 56
 - Reasons to be Cheerful: 4
-- The Optimist Daily: 26
+- The Optimist Daily: 31
 - The Better India: 70
 - Not All News Is Bad: 11

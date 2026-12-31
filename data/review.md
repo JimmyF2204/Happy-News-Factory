@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Dead deer discovery at Áras left Robinson's staff baffled** (RTÉ News, score 0.5)
+  - Mixed headline (dead), needs a human look
+  - https://www.rte.ie/news/ireland/2026/1231/1604243-phoenix-park-deer/
 - **11-åringens raketkarriär – blir buddhistisk ledare** (Expressen, score 0.5)
   - Possible opinion or sponsored piece
   - https://www.expressen.se/nyheter/varlden/11-aringens-raketkarriar-blir-buddhistisk-ledare/
@@ -592,18 +595,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Russian attack on Ukrainian museum destroys three priceless 18th-century warships** (The Guardian Europe, score 0.5)
   - Mixed headline (attack, destroys), needs a human look
   - https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships
-- **Lost in Wilma: Foreign parents turn to AI for help** (Yle News, score 0.5)
-  - Mixed headline (lost), needs a human look
-  - https://yle.fi/a/74-20262731?origin=rss
-- **‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war** (The Guardian Europe, score 0.5)
-  - Mixed headline (death, died, war), needs a human look
-  - https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war
-- **UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote** (Euronews, score 0.5)
-  - Mixed headline (fails), needs a human look
-  - https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-
-- **Redis recovering after attackers creamed creds, boosted backups** (The Register, score 0.5)
-  - Mixed headline (attackers), needs a human look
-  - https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186
-- **Emily Blunt teared up explaining how John Krasinski helped her overcome panic attacks** (Upworthy, score 0.5)
-  - Mixed headline (attacks, panic), needs a human look
-  - https://www.upworthy.com/emily-blunt-teared-up-explaining-how-john-krasinski-helped-her-overcome-panic-attacks/

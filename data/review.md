@@ -4,6 +4,9 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire** (France 24 Europe, score 0.5)
+  - Peace news with negative words (prisoners)
+  - https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire
 - **Rysk drönarattack dödade barn – trots vapenvila** (Sveriges Radio Ekot, score 0.5)
   - Peace news with negative words (dödade, vapenvila)
   - https://www.sverigesradio.se/artikel/9374135
@@ -598,18 +601,3 @@ To reject one or remove a published story, add its link to `block`.
 - **The Kinks’ joyous 1982 hit ‘Come Dancing’ was inspired by a heartbreaking death 25 years earlier** (Upworthy, score 0.5)
   - Mixed headline (death), needs a human look
   - https://www.upworthy.com/the-kinks-joyous-1982-hit-come-dancing-was-inspired-by-a-heartbreaking-death-25-years-earlier/
-- **People are going viral turning GPT-6.3 Astra into a surveillance machine** (The Verge, score 0.5)
-  - Mixed headline (surveillance), needs a human look
-  - https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
-- **The Guardian view on the final demise of the Paris Métro ticket: a thin strip of slimline chic that will be missed | Editorial** (The Guardian Europe, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-the-final-demise-of-the-paris-metro-ticket-a-thin-strip-of-slimline-chic-that-will-be-missed
-- **Two runners set aside their own races to help collapsed marathoner finish in Sacramento** (Upworthy, score 0.5)
-  - Mixed headline (collapsed), needs a human look
-  - https://www.upworthy.com/pn-strangers-carry-collapsed-runner-marathon-finish-line/
-- **First ever climate loss and damage funds handed to five countries** (BBC Science & Environment, score 0.5)
-  - Mixed headline (damage, loss), needs a human look
-  - https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss
-- **India coal mine explosion kills at least 33 as rescuers hunt for missing workers** (Euronews, score 0.5)
-  - Mixed headline (kills, explosion, missing), needs a human look
-  - https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers

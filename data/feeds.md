@@ -2,9 +2,11 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
+- **The Register**: no entries found (https://www.theregister.com/headlines.atom)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
-- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
+- **Sveriges Natur**: no entries found (URLError) (https://www.sverigesnatur.org/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
@@ -17,51 +19,51 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 145
-- Bored Panda: 204
+- Bored Panda: 200
 - Laughing Squid: 37
 - UPI Odd News: 48
 - Sky News Offbeat: 0
 - Talent Recap: 25
-- Feber: 207
-- SweClockers: 53
+- Feber: 197
+- SweClockers: 50
 - Ny Teknik: 0
-- M3: 23
+- M3: 22
 - BBC Technology: 8
-- The Guardian Technology: 34
-- The Register: 72
-- The Next Web: 196
+- The Guardian Technology: 35
+- The Register: 69
+- The Next Web: 199
 - Ars Technica: 0
 - TechCrunch: 71
-- Engadget: 281
+- Engadget: 280
 - The Verge: 14
 - IEEE Spectrum: 16
 - Electrek: 99
-- Hackaday: 95
-- New Atlas: 81
+- Hackaday: 97
+- New Atlas: 80
 - Rest of World: 1
 - Gadgets 360: 20
-- TechCabal: 35
+- TechCabal: 31
 - SVT Nyheter: 27
 - SVT Vetenskap: 0
 - SVT Kultur: 2
-- Expressen: 27
+- Expressen: 26
 - Aftonbladet: 28
-- Sveriges Radio Ekot: 25
+- Sveriges Radio Ekot: 24
 - Radio Sweden: 4
 - Forskning.se: 0
 - Sveriges Natur: 0
 - Warp News: 0
 - BBC News Europe: 4
 - BBC Science & Environment: 14
-- The Guardian Europe: 13
-- The Guardian Science: 13
-- DW: 16
+- The Guardian Europe: 15
+- The Guardian Science: 12
+- DW: 17
 - France 24 Europe: 5
-- Euronews: 18
+- Euronews: 19
 - Yle News: 6
-- RTÉ News: 37
-- ERR News: 26
-- Radio Prague International: 17
+- RTÉ News: 38
+- ERR News: 24
+- Radio Prague International: 18
 - Notes from Poland: 0
 - DutchNews.nl: 6
 - The Brussels Times: 0
@@ -69,7 +71,7 @@
 - Positive News: 0
 - Squirrel News: 5
 - Good News from Finland: 0
-- Good News Network: 55
+- Good News Network: 56
 - Reasons to be Cheerful: 4
 - The Optimist Daily: 29
 - The Better India: 70

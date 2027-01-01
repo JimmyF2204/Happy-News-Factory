@@ -4,6 +4,21 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Russia and Ukraine exchange 700 prisoners of war in New Year truce** (Euronews, score 0.5)
+  - Peace news with negative words (prisoners, war)
+  - https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce
+- **15 injured since ceasefire began on December 30, Kyiv says** (France 24 Europe, score 0.5)
+  - Peace news with negative words (injured)
+  - https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says
+- **Strikes in Gaza kill 10 including 2 children - rescuers** (RTÉ News, score 0.5)
+  - Mixed headline (kill, strikes), needs a human look
+  - https://www.rte.ie/news/2027/0101/1604450-gaza-middle-east/
+- **Trump revives anti-communist Cold War law** (DW, score 0.5)
+  - Mixed headline (war), needs a human look
+  - https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf
+- **Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire** (France 24 Europe, score 0.5)
+  - Mixed headline (deadly), needs a human look
+  - https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire
 - **Skräcksiffrorna efter Putins segertal – förlorade nästan 100 000 fler soldater i år** (Aftonbladet, score 0.5)
   - Mixed headline (förlorade, soldater), needs a human look
   - https://www.aftonbladet.se/nyheter/a/ezPAVM/skracksiffrorna-efter-putins-segertal-forlorade-nastan-100-000-fler-soldater-i-ar?utm_medium=rss
@@ -574,33 +589,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Block to pay $964M after Cash App executives called fraud a ‘boost’** (The Next Web, score 0.5)
   - Mixed headline (fraud), needs a human look
   - https://thenextweb.com/news/block-cash-app-settlement-964m-doj-money-laundering
-- **Förlöste trots förbud – polariserad debatt** (Aftonbladet, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://www.aftonbladet.se/nyheter/a/53nWVE/forloste-trots-forbud-polariserad-debatt?utm_medium=rss
-- **Expertrådet varnar: Sverige skyddar sig för långsamt mot klimatförändringar** (Sveriges Radio Ekot, score 0.5)
-  - Mixed headline (varnar), needs a human look
-  - https://www.sverigesradio.se/artikel/9367394
-- **Orlen Unipetrol restores fuel distribution following cyberattack** (Radio Prague International, score 0.5)
-  - Mixed headline (cyberattack), needs a human look
-  - https://english.radio.cz/orlen-unipetrol-restores-fuel-distribution-following-cyberattack-8905602
-- **Full recovery of Interior Ministry systems after cyberattack could take months** (Radio Prague International, score 0.5)
-  - Mixed headline (cyberattack), needs a human look
-  - https://english.radio.cz/full-recovery-interior-ministry-systems-after-cyberattack-could-take-months-8905598
-- **Finland purchasing Israeli coastal artillery system, despite PM's opinion** (Yle News, score 0.5)
-  - Possible opinion or sponsored piece
-  - https://yle.fi/a/74-20263065?origin=rss
-- **Rekordmånga smällare och fyrverkerier smugglas in** (Sveriges Radio Ekot, score 0.5)
-  - Mixed headline (smugglas), needs a human look
-  - https://www.sverigesradio.se/artikel/9367635
-- **Trump sågas av de egna: Skyddar pedofiler** (Expressen, score 0.5)
-  - Mixed headline (pedofiler), needs a human look
-  - https://www.expressen.se/nyheter/varlden/trump-sagas-av-de-egna-skyddar-pedofiler/
-- **Rekordmånga smällare smugglas in** (Aftonbladet, score 0.5)
-  - Mixed headline (smugglas), needs a human look
-  - https://www.aftonbladet.se/nyheter/a/EbwzJG/rekordmanga-smallare-smugglas-in?utm_medium=rss
-- **Heath's restoration to 'cut fire and flood risk'** (BBC Science & Environment, score 0.5)
-  - Mixed headline (flood), needs a human look
-  - https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss
-- **Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area** (The Guardian Science, score 0.5)
-  - Mixed headline (extinction, fears), needs a human look
-  - https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa

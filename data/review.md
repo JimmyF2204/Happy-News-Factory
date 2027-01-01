@@ -4,6 +4,30 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **UN peacekeepers begin withdrawal from Lebanon amid security tensions** (DW, score 0.5)
+  - Mixed headline (tensions), needs a human look
+  - https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf
+- **Russia, Ukraine accuse each other of ceasefire violations** (France 24 Europe, score 0.5)
+  - Peace news with negative words (accuse)
+  - https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations
+- **'Every step we take is a victory': One year on from deadly Swiss ski resort fire** (BBC News Europe, score 0.5)
+  - Mixed headline (deadly), needs a human look
+  - https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss
+- **As war drags on, what are Russians' hopes and fears for 2027?** (BBC News Europe, score 0.5)
+  - Mixed headline (fears, war), needs a human look
+  - https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss
+- **Efter jobbet hjälper Eric, 23, till att hitta försvunna** (Aftonbladet, score 0.5)
+  - Mixed headline (försvunna), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/pMp42R/eric-23-jobbar-gratis-for-att-hitta-forsvunna?utm_medium=rss
+- **Love, death and money: exiled novelist explores impact of Ukraine war on Russian society** (The Guardian Europe, score 0.5)
+  - Mixed headline (death, war), needs a human look
+  - https://www.theguardian.com/world/2027/jan/01/russia-dmitry-glukhovsky-registration-ukraine-war
+- **Russia violated new year ceasefire killing six people, says Ukraine** (The Guardian Europe, score 0.5)
+  - Peace news with negative words (killing)
+  - https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine
+- **Six civilians killed in Ukraine truce** (France 24 Europe, score 0.5)
+  - Peace news with negative words (killed)
+  - https://www.france24.com/en/six-civilians-killed-in-ukraine-truce
 - **Russia and Ukraine exchange 700 prisoners of war in New Year truce** (Euronews, score 0.5)
   - Peace news with negative words (prisoners, war)
   - https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce
@@ -553,39 +577,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Rekordbeslag av pyroteknik – kan kopplas till hemmagjorda bomber** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (bomber), needs a human look
   - https://www.sverigesradio.se/artikel/9368416
-- **Timberlake speaks of abuse as toddler in documentary** (RTÉ News, score 0.5)
-  - Mixed headline (abuse), needs a human look
-  - https://www.rte.ie/entertainment/2026/1218/1603408-timberlake-speaks-of-abuse-as-toddler-in-documentary/
-- **GPT-6.3 Astra helped find a theoretical attack on elliptic curve encryption** (The Next Web, score 0.5)
-  - Mixed headline (attack), needs a human look
-  - https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang
-- **AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’** (TechCrunch, score 0.5)
-  - Mixed headline (concern), needs a human look
-  - https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/
-- **Could inherited properties help solve Portugal’s housing crisis?** (The Portugal News, score 0.5)
-  - Mixed headline (crisis), needs a human look
-  - https://www.theportugalnews.com/news/2026-12-18/could-inherited-properties-help-solve-portugals-housing-crisis/1133124
-- **Kelly Clarkson shares honest advice on helping her kids grieve the loss of their dad during Christmas** (Upworthy, score 0.5)
-  - Mixed headline (loss), needs a human look
-  - https://www.upworthy.com/kelly-clarkson-shares-honest-advice-on-helping-her-kids-grieve-the-loss-of-their-dad-during-christmas/
-- **Qatar celebrates National Day with military parade and flying soldiers** (Euronews, score 0.5)
-  - Mixed headline (military, soldiers), needs a human look
-  - https://www.euronews.com/2026/12/18/qatar-celebrates-national-day-with-military-parade-and-flying-soldiers
-- **Poland recovers first edition of groundbreaking Copernicus book stolen in 1998** (Notes from Poland, score 0.5)
-  - Mixed headline (stolen), needs a human look
-  - https://notesfrompoland.com/2026/12/18/poland-recovers-first-edition-of-groundbreaking-copernicus-book-stolen-in-1998/
-- **"Music heals, explosions kill": Raving in a warzone** (France 24 Europe, score 0.5)
-  - Mixed headline (kill, explosions), needs a human look
-  - https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone
-- **Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause** (Euronews, score 0.5)
-  - Mixed headline (death, blast), needs a human look
-  - https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause
-- **FDA clears cancer blood test, but survival proof is missing** (DW, score 0.5)
-  - Mixed headline (missing), needs a human look
-  - https://www.dw.com/en/fda-clears-cancer-blood-test-but-survival-proof-is-missing/a-80255380?maca=en-rss-en-all-1573-rdf
-- **Innate expression or a trick for treats? Study investigates when ‘puppy-dog eyes’ develop** (The Guardian Science, score 0.5)
-  - Mixed headline (investigates), needs a human look
-  - https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes
-- **Block to pay $964M after Cash App executives called fraud a ‘boost’** (The Next Web, score 0.5)
-  - Mixed headline (fraud), needs a human look
-  - https://thenextweb.com/news/block-cash-app-settlement-964m-doj-money-laundering

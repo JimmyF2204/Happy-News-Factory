@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Skräcksiffrorna efter Putins segertal – förlorade nästan 100 000 fler soldater i år** (Aftonbladet, score 0.5)
+  - Mixed headline (förlorade, soldater), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/ezPAVM/skracksiffrorna-efter-putins-segertal-forlorade-nastan-100-000-fler-soldater-i-ar?utm_medium=rss
+- **The dinosaur footsteps in ‘Jurassic Park’ shook a glass of water. A guitar helped make the shot.** (Upworthy, score 0.5)
+  - Mixed headline (shot), needs a human look
+  - https://www.upworthy.com/the-dinosaur-footsteps-in-jurassic-park-shook-a-glass-of-water-a-guitar-helped-make-the-shot/
 - **Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire** (France 24 Europe, score 0.5)
   - Peace news with negative words (prisoners)
   - https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire
@@ -598,6 +604,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area** (The Guardian Science, score 0.5)
   - Mixed headline (extinction, fears), needs a human look
   - https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa
-- **The Kinks’ joyous 1982 hit ‘Come Dancing’ was inspired by a heartbreaking death 25 years earlier** (Upworthy, score 0.5)
-  - Mixed headline (death), needs a human look
-  - https://www.upworthy.com/the-kinks-joyous-1982-hit-come-dancing-was-inspired-by-a-heartbreaking-death-25-years-earlier/

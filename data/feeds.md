@@ -2,13 +2,14 @@
 
 ## Feeds with problems
 
+- **Upworthy**: no entries found (https://www.upworthy.com/feeds/feed.rss)
 - **Ny Teknik**: HTTP 404 (https://www.nyteknik.se/rss)
 - **Gadgets 360**: HTTP 403 (https://www.gadgets360.com/rss/feeds)
+- **Forskning.se**: no entries found (https://www.forskning.se/feed/)
 - **Warp News**: HTTP 404 (https://www.warpnews.se/rss/)
 - **The Brussels Times**: no entries found (SAXParseException) (https://www.brusselstimes.com/feed)
 - **Positive News**: HTTP 403 (https://www.positive.news/feed/)
 - **Good News from Finland**: no entries found (SAXParseException) (https://www.goodnewsfinland.com/feed/)
-- **The Better India**: no entries found (https://www.thebetterindia.com/feed/)
 
 ## Published stories per feed
 
@@ -17,27 +18,27 @@
 - InspireMore: 0
 - Tank's Good News: 0
 - Upworthy: 140
-- Bored Panda: 198
+- Bored Panda: 195
 - Laughing Squid: 36
 - UPI Odd News: 43
 - Sky News Offbeat: 0
 - Talent Recap: 25
-- Feber: 188
+- Feber: 187
 - SweClockers: 51
 - Ny Teknik: 0
 - M3: 24
 - BBC Technology: 7
-- The Guardian Technology: 35
+- The Guardian Technology: 36
 - The Register: 65
 - The Next Web: 195
 - Ars Technica: 0
-- TechCrunch: 68
+- TechCrunch: 67
 - Engadget: 267
 - The Verge: 13
 - IEEE Spectrum: 14
 - Electrek: 87
 - Hackaday: 95
-- New Atlas: 79
+- New Atlas: 78
 - Rest of World: 1
 - Gadgets 360: 20
 - TechCabal: 31
@@ -53,24 +54,24 @@
 - Warp News: 0
 - BBC News Europe: 4
 - BBC Science & Environment: 14
-- The Guardian Europe: 15
+- The Guardian Europe: 13
 - The Guardian Science: 9
 - DW: 18
 - France 24 Europe: 4
 - Euronews: 20
 - Yle News: 5
-- RTÉ News: 35
+- RTÉ News: 34
 - ERR News: 24
-- Radio Prague International: 18
+- Radio Prague International: 16
 - Notes from Poland: 0
 - DutchNews.nl: 6
 - The Brussels Times: 0
-- The Portugal News: 35
+- The Portugal News: 36
 - Positive News: 0
 - Squirrel News: 4
 - Good News from Finland: 0
 - Good News Network: 56
 - Reasons to be Cheerful: 4
 - The Optimist Daily: 28
-- The Better India: 69
+- The Better India: 68
 - Not All News Is Bad: 10

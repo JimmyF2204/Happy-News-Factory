@@ -4,6 +4,15 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Rekordmånga vargar kan skjutas – nu inleds jakten** (Aftonbladet, score 0.5)
+  - Mixed headline (skjutas), needs a human look
+  - https://www.aftonbladet.se/nyheter/a/Oy3L7l/rekordmanga-vargar-kan-skjutas-nu-inleds-jakten?utm_medium=rss
+- **Trump efter nya attackerna mot Iran: Vill ha seger** (Sveriges Radio Ekot, score 0.5)
+  - Mixed headline (attackerna), needs a human look
+  - https://www.sverigesradio.se/artikel/9374453
+- **‘Exactly what Putin hopes for’: Ukraine fears loss of key allies as far right ascends in Europe** (The Guardian Europe, score 0.5)
+  - Mixed headline (fears, loss), needs a human look
+  - https://www.theguardian.com/world/2027/jan/02/ukraine-fears-loss-key-allies-far-right-ascends-europe
 - **Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends** (The Guardian Europe, score 0.5)
   - Peace news with negative words (accuse, war)
   - https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends
@@ -13,6 +22,9 @@ To reject one or remove a published story, add its link to `block`.
 - **UN peacekeepers begin withdrawal from Lebanon amid security tensions** (DW, score 0.5)
   - Mixed headline (tensions), needs a human look
   - https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf
+- **Healthcare workers in Portugal predict further strikes** (The Portugal News, score 0.5)
+  - Mixed headline (strikes), needs a human look
+  - https://www.theportugalnews.com/news/2027-01-01/healthcare-workers-in-portugal-predict-further-strikes/1138747
 - **Russia, Ukraine accuse each other of ceasefire violations** (France 24 Europe, score 0.5)
   - Peace news with negative words (accuse)
   - https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations
@@ -565,12 +577,3 @@ To reject one or remove a published story, add its link to `block`.
 - **In Ukraine, raving to survive the war** (France 24 Europe, score 0.5)
   - Mixed headline (war), needs a human look
   - https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war
-- **Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive** (Euronews, score 0.5)
-  - Mixed headline (killing, prison, sentenced), needs a human look
-  - https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive
-- **Churchill's last surviving female spy tells how she smuggled secrets past the Nazis** (BBC News Europe, score 0.5)
-  - Mixed headline (smuggled, spy), needs a human look
-  - https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss
-- **Nya Epsteinfiler väcker hopp hos norska utredare** (Sveriges Radio Ekot, score 0.5)
-  - Mixed headline (utredare), needs a human look
-  - https://www.sverigesradio.se/artikel/9367799

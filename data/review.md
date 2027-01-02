@@ -4,6 +4,12 @@ Open each story and check it is positive and free to read in full.
 To publish one, add its link to `approve` in `overrides.json`.
 To reject one or remove a published story, add its link to `block`.
 
+- **Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends** (The Guardian Europe, score 0.5)
+  - Peace news with negative words (accuse, war)
+  - https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends
+- **Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends** (France 24 Europe, score 0.5)
+  - Peace news with negative words (accuse)
+  - https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends
 - **UN peacekeepers begin withdrawal from Lebanon amid security tensions** (DW, score 0.5)
   - Mixed headline (tensions), needs a human look
   - https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf
@@ -568,12 +574,3 @@ To reject one or remove a published story, add its link to `block`.
 - **Nya Epsteinfiler väcker hopp hos norska utredare** (Sveriges Radio Ekot, score 0.5)
   - Mixed headline (utredare), needs a human look
   - https://www.sverigesradio.se/artikel/9367799
-- **Luigi Mangione gets 35 years in prison over healthcare CEO killing** (DW, score 0.5)
-  - Mixed headline (killing, prison), needs a human look
-  - https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf
-- **Luigi Mangione sentenced to 35 years over healthcare CEO killing** (DW, score 0.5)
-  - Mixed headline (killing, sentenced), needs a human look
-  - https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf
-- **Rekordbeslag av pyroteknik – kan kopplas till hemmagjorda bomber** (Sveriges Radio Ekot, score 0.5)
-  - Mixed headline (bomber), needs a human look
-  - https://www.sverigesradio.se/artikel/9368416
